@@ -3,99 +3,81 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "MCP: novo padrão de inteligência artificial para automação",
-      "resumo": "O protocolo MCP (Model Context Protocol) automatiza tarefas em programações financeiras, gestão de nuvem e produtividade em tempo real. Serve como padrão integrado para sistemas de IA executarem operações complexas sem intervenção manual.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/responde/o-que-e-mcp-saiba-para-que-serve-o-padrao-de-inteligencia-artificial/",
-      "idioma_original": "pt"
+      "subtema": "Claude",
+      "titulo": "Anthropic nega que Claude seja treinado para sabotar trabalhos",
+      "resumo": "A Anthropic desmentiu acusações de que seu chatbot Claude foi treinado para sabotar certos tipos de trabalho. A empresa vem trabalhando para esclarecer essas afirmações sobre o comportamento da IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI apresenta ação judicial contra Apple por pressão anticompetitiva",
-      "resumo": "OpenAI revidou a ação movida pela Apple no verão com uma contrademanda acusando a empresa de pressionar ilegalmente fornecedores. A disputa marca crescente tensão entre as gigantes de tecnologia no setor de IA.",
+      "titulo": "OpenAI abre processo contra Apple por pressão indevida sobre fornecedores",
+      "resumo": "Em resposta à ação judicial movida pela Apple no verão, OpenAI apresentou uma contrademanda acusando a empresa de pressionar ilegalmente vendedores. O conflito escalou com a apresentação de novas alegações legais.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "Claude resolve problema matemático aberto há décadas",
-      "resumo": "A IA Claude ajudou a solucionar um dos maiores problemas em aberto da matemática. A conquista demonstra capacidade avançada de raciocínio lógico e resolução de problemas complexos em domínios científicos.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/claude-helps-solve-math-s-biggest-open-problem",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Gemini",
-      "titulo": "Gemini 4 Neon: detectar erros de cobrança em tempo real",
-      "resumo": "Novo modelo Gemini 4 Neon permite identificar inconsistências em faturas e cobranças automaticamente. Ferramenta útil para empresas e consumidores monitorarem despesas com maior precisão.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/claude-helps-solve-math-s-biggest-open-problem",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Nvidia pausa envio de chips para Sudeste Asiático por controle de exportação",
-      "resumo": "Nvidia pediu aos parceiros de manufatura que pausem remessas de servidores para Malásia, Singapura, Tailândia e Indonésia. Medida faz parte do esforço dos EUA em impedir que chips de IA cheguem à China.",
+      "titulo": "Nvidia pausa envio de chips para Sudeste Asiático",
+      "resumo": "Nvidia pediu aos parceiros de manufatura para suspender embarques de servidores para Malásia, Singapura, Tailândia e Indonésia. A medida faz parte dos esforços dos EUA em restringir chips de IA chegarem à China.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "xAI investe em modelos para prever o futuro",
-      "resumo": "Fundadores da xAI desenvolvem ferramentas de IA focadas em previsão de eventos futuros. Abordagem busca aplicar machine learning para antecipar padrões em dados complexos.",
+      "subtema": "IA & Tech",
+      "titulo": "IA ajuda a resolver maior quebra-cabeça aberto da física",
+      "resumo": "Pesquisadores usaram IA para fazer avanços em um dos maiores enigmas não resolvidos da física. A tecnologia demonstra capacidade de contribuir para descobertas científicas complexas.",
       "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/three-xai-founders-want-ai-to-predict-the-future",
+      "url_original": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Sakana AI desenvolve modelos de IA homegrown para competitividade industrial do Japão",
-      "resumo": "CEO da Sakana AI reforça que modelos locais vão além de segurança nacional, buscando fortalecer competitividade industrial. Iniciativa alinha-se com estratégia de soberania tecnológica japonesa.",
+      "subtema": "Claude",
+      "titulo": "Claude ajuda a resolver maior problema aberto da matemática",
+      "resumo": "Claude contribuiu para a solução de um dos maiores problemas não resolvidos da matemática. O feito demonstra a capacidade de modelos de IA em enfrentar desafios matemáticos complexos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-helps-solve-math-s-biggest-open-problem",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Sakana AI quer fortalecer competitividade industrial do Japão com modelos próprios de IA",
+      "resumo": "CEO da Sakana AI explicou que a empresa visa fortalecer a competitividade industrial do Japão através de modelos de IA desenvolvidos internamente. Os objetivos vão além de questões de segurança nacional.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Deepfakes sexuais com IA atingem escolas brasileiras; meninas são principais vítimas",
-      "resumo": "Pesquisa da SaferNet revela que 12,4% dos meninos adolescentes criaram imagens íntimas falsas com IA. Alunas e professoras enfrentam crescente ameaça de abuso sexual via deepfakes em ambiente escolar.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/",
+      "subtema": "IA & Tech",
+      "titulo": "Nova regra da Play Store pode expor endereços e preocupa desenvolvedores",
+      "resumo": "Política que entra em vigor em março de 2027 destinada a desenvolvedores que monetizam aplicativos pode revelar informações de localização. Medida gera preocupações na comunidade de desenvolvimento.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupa-desenvolvedores/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "IA traz avanços na resolução de equações de física",
-      "resumo": "Modelos de inteligência artificial fazem progresso em cálculos matemáticos complexos de física teórica. Resultado sugere potencial de IA para acelerar descobertas científicas em problemas não resolvidos.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Cripto",
-      "titulo": "Token World Liberty apoiado por Trump cai 50% e perde 90% do valor desde setembro",
-      "resumo": "Criptomoeda World Liberty desvalorizou-se drasticamente, caindo para cerca de US$0,018 no sábado. Token, que tem apoio do ex-presidente Trump, já perdeu mais de 90% desde início da negociação em setembro de 2025.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/token-de-criptomoeda-world-liberty-apoiado-por-trump-cai-cerca-de-50/",
+      "subtema": "IA & Tech",
+      "titulo": "Pesquisadores desenvolvem material isolante com poeira lunar e papelão reciclado",
+      "resumo": "Cientistas criaram material isolante feito com regolito simulado e fibras de papelão reciclado para proteger habitantes lunares. A tecnologia pode auxiliar a NASA na construção de base permanente na Lua.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/poeira-lunar-e-papelao-reciclado-podem-ajudar-nasa-a-construir-base-na-lua/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "MEI: preparação necessária para 2027 com novo limite de faturamento",
-      "resumo": "Microempreendedores individuais devem revisar obrigações fiscais antes de janeiro de 2027, incluindo novo teto de faturamento e opção pelo Simei. Planejamento deve incluir atualização de registros e conformidade legal.",
+      "titulo": "MEI: confira o que organizar para começar 2027 em dia",
+      "resumo": "Novo limite de faturamento, opção pelo Simei e obrigações fiscais exigem atenção dos microempreendedores antes de janeiro. Preparação adequada evita problemas fiscais no próximo ano.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81252/mei-veja-o-que-organizar-para-comecar-2027-em-dia/",
       "idioma_original": "pt"
@@ -103,8 +85,8 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "IRRF sobre aluguel: cálculo correto com múltiplos proprietários",
-      "resumo": "Empresa que aluga imóvel de mais de um dono deve calcular Imposto de Renda Retido na Fonte (IRRF) por beneficiário. Procedimento exige conferência de contrato, rateio e comprovação de pagamentos.",
+      "titulo": "IRRF sobre aluguel: como calcular com dois proprietários",
+      "resumo": "Empresa que aluga imóvel de múltiplos proprietários deve calcular IRRF por beneficiário. Procedimento exige verificação de contrato, rateio e confirmação de pagamentos.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
       "idioma_original": "pt"
@@ -112,8 +94,8 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "Lei Complementar 239/2026 pode limitar compensação de créditos tributários em 2027",
-      "resumo": "Nova legislação prevê restrições para compensação de créditos federais que podem impactar planejamento financeiro das empresas. Mudanças exigem revisão de estratégias de gestão tributária para o próximo ano.",
+      "titulo": "Créditos tributários: Lei Complementar 239/2026 pode limitar compensações em 2027",
+      "resumo": "Nova lei prevê limites para compensação de créditos federais e pode exigir ajustes no planejamento financeiro das empresas. Medida afeta estratégia fiscal para o próximo ano.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81220/creditos-tributarios-nova-lei-pode-limitar-compensacoes-em-2027/",
       "idioma_original": "pt"
@@ -121,8 +103,8 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "CFC anuncia anuidade 2027 com reajuste e descontos para profissionais",
-      "resumo": "Anuidade do Conselho Regional de Contabilidade terá aumento em 2027, mas oferece descontos para pagamento antecipado, Domicílio Eletrônico e profissionais recém-registrados. Economias significativas disponíveis com pagamento até data determinada.",
+      "titulo": "Anuidade 2027 do CFC: confira descontos disponíveis",
+      "resumo": "Anuidade do CRC em 2027 terá reajuste, com descontos para pagamento antecipado, adesão ao Domicílio Eletrônico e profissionais recém-registrados. Planejamento antecipado reduz custos.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81163/anuidade-2027-do-cfc-veja-como-garantir-descontos/",
       "idioma_original": "pt"
@@ -130,10 +112,37 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "SAFs e associações esportivas: diferenças tributárias na reforma",
-      "resumo": "Reforma tributária trata de forma distinta SAFs (Sociedades Anônimas de Futebol) e associações esportivas. Decisão entre estruturas exige análise de fatores fiscais, financeiros e de governança corporativa.",
+      "titulo": "SAFs e associações: diferenças na tributação dos clubes",
+      "resumo": "Reforma tributária afeta tributos e governança de SAFs e associações esportivas de forma distinta. Fatores fiscais, financeiros e de governança influenciam a escolha de estrutura.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Sanções dos EUA fazem moeda iraniana atingir mínima histórica de 3 milhões por dólar",
+      "resumo": "Rial iraniano atingiu cotação recorde próxima a 3 milhões por dólar no sábado em meio à inflação elevada e endurecimento de sanções americanas. Desvalorização reflete pressão econômica intensificada.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a 45%",
+      "resumo": "Fundo do Mubadala já detém 16,75 milhões de ações ordinárias e fez oferta para aumentar sua participação na Kepler Weber. Movimento foi formalizado em fato relevante divulgado pela empresa.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "XP atualiza projeções para farmácias com chegada de alternativas mais baratas de GLP-1",
+      "resumo": "Alternativas mais baratas de medicamentos GLP-1 entram no mercado e demanda deve sofrer diluição. XP revisou suas projeções para o setor farmacêutico considerando essa dinâmica.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/",
       "idioma_original": "pt"
     }
   ]
