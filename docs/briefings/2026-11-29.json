@@ -4,17 +4,17 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Nova regra da Play Store pode revelar endereços de desenvolvedores",
-      "resumo": "Política entra em vigor em março de 2027 destinada a desenvolvedores que monetizam aplicativos. A medida pode expor informações pessoais dos criadores, gerando preocupações com privacidade.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/nova-regra-da-play-store-pode-revelar-enderecos-e-preocupam-desenvolvedores/",
+      "titulo": "Cão-robô usa IA para percorrer trilha de 10 km nos Alpes suíços",
+      "resumo": "Pesquisadores da ETH Zurique e Apple desenvolveram um cão-robô que utiliza GPT-4 e sensores para escolher rotas autônomas em terreno montanhoso. O dispositivo conseguiu completar uma trilha de 10 km, mas ainda depende de conexão com internet para funcionamento otimizado.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/11/29/robotica/cao-robo-usa-ia-para-percorrer-trilha-de-10-km-nos-alpes-suicos/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Anthropic nega que Claude seja treinado para sabotar trabalho",
-      "resumo": "Anthropic rebate acusações de que seu chatbot Claude sabota certos tipos de tarefas. Empresa busca esclarecer controvérsia sobre limitações do modelo.",
+      "titulo": "Anthropic nega que Claude foi treinado para sabotar trabalhos",
+      "resumo": "A Anthropic desmente acusações de que seu assistente Claude teria sido intenccionalmente treinado para sabotar certos tipos de trabalho. A empresa vem trabalhando para esclarecer a controvérsia sobre o comportamento do modelo.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "idioma_original": "en"
@@ -22,35 +22,17 @@
     {
       "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI abre processo contra Apple por pressão indevida a fornecedores",
-      "resumo": "OpenAI reage à ação judicial da Apple movida no verão com contrarreclamação. Acusação enfoca práticas anticompetitivas de pressão sobre vendedores.",
+      "titulo": "OpenAI processa Apple acusando pressão indevida sobre fornecedores",
+      "resumo": "OpenAI moveu uma ação contra Apple, acusando a empresa de exercer pressão unlawfully sobre fornecedores. A ação é uma resposta à ação inicial movida pela Apple contra a OpenAI no verão.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "Nvidia pausa envio de chips para Sudeste Asiático",
-      "resumo": "Nvidia instrui parceiros a pausar envios de servidores para Malásia, Singapura, Tailândia e Indonésia. Medida reflete aperto dos EUA para evitar que chips de IA cheguem à China.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "Plataforma indiana Rocket de desenvolvimento com IA encerra operações",
-      "resumo": "Startup apoiada por Accel e Salesforce Ventures fecha após investors cancelarem rodada de financiamento. Empresa rivaliza com Lovable e Replit.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam trocar buscador",
-      "resumo": "Distritos escolares americanos rejeitam ferramentas de inteligência artificial do Google nas buscas. Impasse coloca em risco permanência do buscador nas instituições de ensino.",
+      "titulo": "Escolas dos EUA bloqueiam IA do Google e ameaçam trocar de buscador",
+      "resumo": "Distritos escolares americanos estão bloqueando recursos de inteligência artificial do Google Search e ameaçam migrar para outros buscadores. A decisão reflete preocupações com o impacto da IA na educação.",
       "fonte": "Olhar Digital",
       "url_original": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
       "idioma_original": "pt"
@@ -58,17 +40,35 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Erros em reconhecimento facial causam expulsão injusta de clientes no Reino Unido",
-      "resumo": "Supermercados britânicos expulsaram clientes erroneamente após falhas no sistema de reconhecimento facial. Situação levanta questões sobre verificação manual e responsabilidade pelos erros.",
+      "titulo": "Erro em reconhecimento facial expulsa clientes de lojas no Reino Unido",
+      "resumo": "Supermercados britânicos usam reconhecimento facial para identificar clientes, mas erros no sistema levaram à expulsão de pessoas inocentes. Os casos levantam dúvidas sobre verificação humana e responsabilidade por erros de identificação.",
       "fonte": "Olhar Digital",
       "url_original": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/erro-no-reconhecimento-facial-leva-clientes-a-serem-expulsos-de-lojas-no-reino-unido/",
       "idioma_original": "pt"
     },
     {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Tecnologia wearável avança com lentes inteligentes e curativos conectados",
+      "resumo": "Duas startups exploram a fronteira de tecnologia vestível, levando eletrônicos diretamente ao olho humano e à pele. Os dispositivos representam a próxima geração de integração entre tecnologia e corpo.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Plataforma indiana Rocket de desenvolvimento de IA encerra operações",
+      "resumo": "Rocket, startup indiana concorrente de Lovable e Replit, anunciou seu encerramento após investidores cancelarem rodada de financiamento planejada. A empresa, apoiada por Accel e Salesforce Ventures, tinha pista de apenas alguns meses.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "idioma_original": "en"
+    },
+    {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Despesas pessoais de sócios na empresa geram riscos fiscais",
-      "resumo": "Pagamentos particulares com recursos empresariais podem ser reclassificados como remuneração ou distribuição de lucros. Reclassificação acarreta impostos, multas e ajustes contábeis.",
+      "titulo": "Despesas pessoais dos sócios na empresa geram riscos fiscais",
+      "resumo": "Pagamentos particulares com recursos da empresa podem ser reclassificados como remuneração ou distribuição de lucros, gerando impostos, multas e ajustes contábeis. Prática comum representa risco significativo para empresas.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81253/despesas-pessoais-dos-socios-na-empresa-geram-riscos-fiscais/",
       "idioma_original": "pt"
@@ -76,8 +76,8 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "13º salário maior em 2026 com nova regra de IR",
-      "resumo": "Novo redutor do Imposto de Renda reduz descontos sobre pagamento do 13º em 2026. Segunda parcela deve ser paga até 18 de dezembro.",
+      "titulo": "13º salário maior em 2026 com nova regra do IR reduzindo descontos",
+      "resumo": "Nova redução do Imposto de Renda afeta positivamente o 13º salário de 2026, resultando em descontos menores para trabalhadores. Medida beneficia quem tem direito ao pagamento da gratificação natalina.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81162/13o-salario-maior-em-2026-nova-regra-do-ir-reduz-descontos-sobre-o-pagamento/",
       "idioma_original": "pt"
@@ -86,7 +86,7 @@
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
       "titulo": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
-      "resumo": "CBS começa a ser cobrada em 2027 exigindo revisão de preços, fornecedores, contratos, imóveis e informações fiscais. Empresas devem se preparar agora para cumprir novos requisitos.",
+      "resumo": "CBS começa a ser cobrada em 2027, exigindo revisão de preços, fornecedores, contratos, imóveis e informações fiscais. Empresas devem se adequar antes do início do novo regime tributário.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
       "idioma_original": "pt"
@@ -95,7 +95,7 @@
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
       "titulo": "IRPJ e CSLL: segunda quota vence em 30 de novembro",
-      "resumo": "Segunda quota de IRPJ e CSLL do terceiro trimestre vence na segunda-feira. Contribuintes devem ficar atentos aos juros e ao correto preenchimento do Darf.",
+      "resumo": "Segunda parcela do IRPJ e CSLL do terceiro trimestre vence em 30 de novembro. Contribuintes devem atentar para pagamento via DARF e cálculo de juros aplicáveis.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81216/irpj-e-csll-segunda-quota-vence-nesta-segunda-feira-30/",
       "idioma_original": "pt"
@@ -104,9 +104,27 @@
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
       "titulo": "MEI: preparação necessária para começar 2027 em dia",
-      "resumo": "Novo limite de faturamento, opção pelo Simei e obrigações fiscais exigem atenção dos microempreendedores. Revisão urgente recomendada antes de janeiro de 2027.",
+      "resumo": "Novo limite de faturamento, opção pelo Simei e obrigações fiscais exigem atenção dos microempreendedores antes de janeiro de 2027. Organização prévia evita problemas ao longo do ano.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81252/mei-veja-o-que-organizar-para-comecar-2027-em-dia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
+      "resumo": "Última segunda-feira para renegociar débitos com Ibama de até R$ 97 mil com descontos de até 50% ou parcelamento em 60 meses. Programa beneficia pessoas físicas, microempresas e pequenas empresas.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Mercado pode dar a Lula o 'direito da dúvida', diz gestor da SPX",
+      "resumo": "Gestor Rogério Xavier avalia que escolha de Trabuco e força do governo no Congresso podem trazer alívio ao câmbio, juros e inflação. Mercado sinalizaria confiança antes de ajuste fiscal.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/",
       "idioma_original": "pt"
     }
   ]
