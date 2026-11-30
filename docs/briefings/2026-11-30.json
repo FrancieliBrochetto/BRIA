@@ -1,0 +1,149 @@
+{
+  "data": "2026-11-30",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Anthropic adia treinamento de próximo modelo por segurança",
+      "resumo": "Anthropic postergou em pelo menos seis semanas o pré-treinamento de seu próximo modelo de IA. A empresa implementa espera de 14 dias antes de usar cada nova versão para desenvolver a versão seguinte, visando evitar aceleração descontrolada do desenvolvimento.",
+      "fonte": "Tecnoblog / G1 Economia",
+      "url_original": "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI propõe limites para avanço da superinteligência artificial",
+      "resumo": "OpenAI acompanha movimento da Anthropic propondo limites progressivos para superinteligência e padrões de segurança para modelos avançados. Diferencia-se por não especificar papel governamental ou mecanismos de fiscalização nas propostas.",
+      "fonte": "Olhar Digital / TechCrunch",
+      "url_original": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/openai-segue-anthropic-e-propoe-limites-para-avanco-da-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "IA descobre reação química comercialmente relevante e aponta futuro de laboratórios automatizados",
+      "resumo": "Google e Molecule.one usaram IA para descobrir nova reação química comercialmente relevante. Demonstra potencial de laboratórios automatizados revolucionarem descoberta de drogas e ciência de materiais.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google recua em política controversa de treinamento de IA",
+      "resumo": "Google reversa política controversa de treinamento de IA após críticas de defensores de consumidores e investigação de escritório jurídico. Decisão segue pressão pública sobre práticas da empresa.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Modelo de OpenAI decifra mistério histórico ao identificar nobre francês anônimo",
+      "resumo": "Modelo mais recente da OpenAI localizou o nobre francês obscuro por trás de um caderno de esboços anônimo de 1808. Resultado levanta questões sobre capacidades de IA na identificação e privacidade.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Cripto",
+      "titulo": "Bitcoin acumula queda de 24% e tem pior mês desde crise de 2022",
+      "resumo": "Bitcoin perdeu US$ 350 bilhões em valor de mercado este mês, registrando pior desempenho mensal desde a crise das criptomoedas de 2022. Criptomoeda segue trajetória de queda significativa.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/bitcoin-perde-us-350-bilhoes-e-tem-pior-mes-desde-a-crise-das-criptomoedas-de-2022/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Magazine Luiza sobe mais de 50% e lidera destaque do Ibovespa em novembro",
+      "resumo": "Magazine Luiza foi destaque de alta do Ibovespa em novembro com valorização acima de 50%. Petroleiras registraram as maiores quedas do mês no índice.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/4-acoes-sobem-mais-de-50-e-4-caem-mais-de-10-os-destaques-do-ibovespa-em-novembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Selic",
+      "titulo": "Dívida pública federal atinge R$ 9,5 trilhões em outubro com crescimento de R$ 117 bilhões",
+      "resumo": "Dívida pública federal cresceu R$ 117,62 bilhões em outubro de 2026, alta de 1,25%, atingindo R$ 9,5 trilhões. Comparado a dezembro de 2025, crescimento acumulado foi entre R$ 1,065 trilhão e R$ 1,665 trilhão.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Selic",
+      "titulo": "Dívida bruta do setor público sobe para 83,7% do PIB, maior nível em cinco anos",
+      "resumo": "Dívida bruta consolidada atingiu 83,7% do PIB (R$ 11,3 trilhões) em outubro, aumento de 0,8 ponto percentual frente a setembro. É o maior percentual dos últimos cinco anos, segundo Banco Central.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Brasil registra pior outubro em geração de empregos durante governo Lula",
+      "resumo": "Brasil criou apenas 3.271 novas vagas de emprego em outubro de 2026, o pior desempenho do mês durante governo Lula. Dados divulgados pelo Ministério do Trabalho e Emprego.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Classificação tributária de alimentos muda com CBS e IBS: o caso da casquinha",
+      "resumo": "Caso do McDonald's ilustra como composição, NCM e enquadramento legal alteram carga tributária com CBS e IBS. Empresas devem revisar cadastros fiscais para novo regime.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "CBS 2027: estoques específicos geram crédito presumido a partir de 2027",
+      "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar regras de elegibilidade para aproveitar crédito presumido.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Cessão de crédito terá novas regras para fintechs a partir de 2027",
+      "resumo": "Novas regras do Banco Central e CMN mudam prazos para cessão de crédito por fintechs e exigem retenção de parte do risco a partir de 2027. Regulamentação fortalece prudência no setor.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81324/cessao-de-credito-tera-novas-regras-para-fintechs/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Confaz exclui 13 empresas de regime especial de ICMS",
+      "resumo": "Ato COTEPE/ICMS nº 126/2026 atualiza cadastro de prestadoras de telecomunicações e revoga 13 registros de regime especial, com efeitos a partir de janeiro de 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81292/confaz-exclui-13-empresas-de-regime-especial-de-icms/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Instabilidade em sistemas dificulta abertura e alteração de empresas em SP",
+      "resumo": "Contadores relatam erros no acesso à Redesim SP, demora na análise de viabilidade e falhas na integração com VRE Digital. Problemas técnicos afetam processos de constituição empresarial.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81332/instabilidade-na-jucesp-e-na-redesim-dificulta-abertura-e-alteracao-de-empresas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Agência alemã investiga se padrão de criptografia RSA-2048 foi comprometido",
+      "resumo": "Escritório Federal de Segurança da Informação da Alemanha (BSI) investiga alegações de que RSA-2048, padrão utilizado para proteção de dados bancários, teria sido quebrado. Especialistas analisam possível comprometimento de segurança.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
+      "idioma_original": "pt"
+    }
+  ]
+}
