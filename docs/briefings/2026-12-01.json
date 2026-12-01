@@ -1,0 +1,149 @@
+{
+  "data": "2026-12-01",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Anthropic adia treinamento de próximo modelo por segurança",
+      "resumo": "A Anthropic postergou em pelo menos seis semanas o pré-treinamento de seu próximo modelo de IA. A decisão reflete preocupações com segurança no desenvolvimento de sistemas de inteligência artificial.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/anthropic-adia-treinamento-de-proximo-modelo-de-ia-por-seguranca/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI pede limites à superinteligência mas sem detalhes de implementação",
+      "resumo": "Sam Altman e Greg Brockman chamaram por limites ao desenvolvimento de superinteligência, porém sem propor papel governamental ou mecanismos de fiscalização. Posição menos específica que a da Anthropic sobre regulação de IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Modelo da OpenAI decifra mistério histórico em esboço anônimo de 1808",
+      "resumo": "Último modelo da OpenAI identificou o nobre francês obscuro por trás de um caderno de esboços anônimo de 1808. Feito demonstra capacidades de análise histórica, mas levanta questões sobre privacidade futura.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Google e Molecule.one usam IA para descobrir reação química comercialmente relevante",
+      "resumo": "Google e Molecule.one utilizaram IA para descobrir uma reação química inédita com aplicação comercial. Resultado mostra potencial de laboratórios automatizados revolucionarem descoberta de fármacos e ciência de materiais.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google recua em política controversa de treinamento de IA",
+      "resumo": "Google reverte posição após críticas de defensores de direitos do consumidor e investigação de firma especializada. Mudança reflete pressão pública sobre práticas de uso de dados para treinamento de modelos.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Nvidia reforça controle de chips com novas contratações e rastreamento",
+      "resumo": "Nvidia intensifica medidas contra contrabando e desvio de seus semicondutores, incluindo novos funcionários e sistemas de rastreamento. Empresa afirma estar em diálogo com Congress e governo para combater tráfico ilegal.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Aplicativo espião permaneceu 6 meses na App Store disfarçado de ferramenta",
+      "resumo": "Malware foi distribuído pela loja oficial da Apple como ferramenta de diagnóstico, enquanto sua variante Android circulava em sites fraudulentos. Descoberta expõe brecha nos processos de verificação de segurança das lojas de apps.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/11/30/internet-e-redes-sociais/aplicativo-espiao-ficou-seis-meses-na-app-store-disfarcado-de-ferramenta-de-diagnostico/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Nvidia avalia reformular conselho após turbulência envolvendo Jensen Huang",
+      "resumo": "Empresa estuda ampliar ou substituir membros do conselho após críticas sobre gestão do afastamento e recondução do CEO. Movimentação ocorre em contexto de pressões corporativas no setor de chips.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/11/30/pro/nvidia-avalia-reformular-conselho-apos-turbulencia-envolvendo-jensen-huang/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "FIIs",
+      "titulo": "FII HGLG11 divulga novos dividendos para dezembro",
+      "resumo": "Fundo imobiliário HGLG11 anuncia distribuição de rendimentos isentos de Imposto de Renda para pessoa física em dezembro. Investidores devem consultar valor e yield informados pela administradora.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Cessão de crédito terá novas regras para fintechs a partir de 2027",
+      "resumo": "Banco Central e CMN estabelecem novos prazos para cessão de crédito por fintechs e exigem retenção parcial de risco. Mudanças entram em vigor em 2027 e afetam operações de empresas de tecnologia financeira.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81324/cessao-de-credito-tera-novas-regras-para-fintechs/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Instabilidade em Jucesp e Redesim prejudica abertura e alteração de empresas",
+      "resumo": "Contadores relatam erros de acesso à Redesim SP, demoras na análise de viabilidade e falhas na integração com VRE Digital. Problemas impedem a continuidade de processos de abertura e alteração de empresas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81332/instabilidade-na-jucesp-e-na-redesim-dificulta-abertura-e-alteracao-de-empresas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Classificação tributária de alimentos muda com CBS e IBS — caso da casquinha",
+      "resumo": "Caso do McDonald's ilustra como composição, NCM e enquadramento legal alteram carga tributária com nova reforma. Empresas precisam revisar cadastros fiscais para adaptação à CBS e IBS.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "CBS 2027: estoques específicos podem gerar crédito presumido",
+      "resumo": "Crédito de abertura da CBS aplica-se a estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar regras de elegibilidade. Medida afeta planejamento tributário para 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Confaz exclui 13 empresas de regime especial de ICMS",
+      "resumo": "Ato COTEPE/ICMS nº 126/2026 revoga registros de 13 prestadoras de telecomunicações do regime especial com efeitos em janeiro de 2027. Mudança afeta enquadramento tributário dessas empresas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81292/confaz-exclui-13-empresas-de-regime-especial-de-icms/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Aposentadoria em 2027: novas exigências na reforma da previdência",
+      "resumo": "Reforma de 2019 prevê mudanças graduais anuais nos requisitos; 2027 trará novas exigências para trabalhadores que contribuíam antes da reforma. Regras de transição se tornam mais rigorosas ano a ano.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Governo reduz contenção de despesas em R$ 3,43 bilhões",
+      "resumo": "Governo federal reduziu volume retido no Orçamento de 2026 em R$ 3,43 bilhões, levando contenção total de R$ 16,06 bi para R$ 12,63 bi. Decreto de Programação Orçamentária encerra faseamento de despesas.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
+      "idioma_original": "pt"
+    }
+  ]
+}
