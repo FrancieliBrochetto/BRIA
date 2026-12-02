@@ -1,0 +1,176 @@
+{
+  "data": "2026-12-02",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude agora disponível no Apple Watch via app dedicado",
+      "resumo": "Novo app do Claude para Apple Watch permite interagir com o chatbot através de comandos de voz. Usuários podem acessar a IA diretamente do relógio inteligente sem necessidade do iPhone.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI implementa controles de custo e vozes atualizadas no ChatGPT",
+      "resumo": "ChatGPT recebe recursos de controle de custos para usuários e novas opções de voz atualizada. Medidas visam otimizar consumo de tokens e melhorar experiência de áudio.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Comércio agentico emerge como novo paradigma de compras online",
+      "resumo": "Comércio agentico redefine o papel da IA: em vez de focar apenas na compra, IA atua como parceiro que resolve problemas e constrói carrinhos automaticamente. Meta identifica grande oportunidade neste modelo.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "IA da Anthropic identifica fragilidades em sistemas de criptografia avançados",
+      "resumo": "Pesquisadores da Anthropic descobriram que IA consegue encontrar vulnerabilidades em criptografias modernas. Levanta questões sobre segurança de dados em era da IA.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/01/colunistas/fala-ai-ia-da-anthropic-encontra-fragilidades-em-criptografias-avancadas-e-agora/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Roboticista compartilham dados abertos em crescimento acelerado",
+      "resumo": "Relatório do Hugging Face mostra aumento significativo em dados de código aberto compartilhados por desenvolvedores de robótica. Trend indica mobilização da comunidade em torno de projetos colaborativos.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Após 4 anos, ChatGPT questiona se tornou as pessoas mais produtivas ou dependentes",
+      "resumo": "Análise examina impacto real do ChatGPT na rotina dos usuários desde seu lançamento. Especialistas debatem se ferramenta aumentou produtividade ou criou dependência de IA.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/apos-4-anos-de-chatgpt-estamos-mais-inteligentes-ou-so-mais-dependentes-da-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "AI Act da UE amplia restrições e exige transparência em conteúdo gerado",
+      "resumo": "União Europeia expande regulações do AI Act: obriga marcação técnica de fornecedores e divulgação de deepfakes e conteúdos gerados de interesse público. Medida visa aumentar transparência.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/02/inteligencia-artificial/uniao-europeia-amplia-restricoes-a-inteligencia-artificial-nesta-quarta-feira/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Buffett revia crenças e abandona evitar tech: a lição sobre investimentos",
+      "resumo": "Análise pós-morte de Warren Buffett destaca sua capacidade de mudar de ideia: deixou análise técnica, rompeu com mentor Ben Graham e comprou Apple após evitar tecnologia. Principal aprendizado: revisar convicções.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/business/global/analise-o-segredo-de-buffett-nos-investimentos-saber-como-e-quando-mudar-de-ideia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Buffett deixa 99,5% da fortuna para filantropia; testamento determina doações",
+      "resumo": "Testamento de Warren Buffett, falecido aos 96 anos, destina aproximadamente 99,5% de seu patrimônio de US$ 157,5 bilhões a instituições filantrópicas. Apenas 0,5% vai para herdeiros.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/02/heranca-warren-buffett.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Buffett acelerou doações bilionárias nos últimos meses de vida",
+      "resumo": "Warren Buffett aumentou ritmo de doações filantrópicas antes de sua morte. Com fortuna de US$ 157,5 bilhões, investidor priorizou garantir destinação de riqueza à filantropia.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/business/global/buffett-acelerou-doacoes-bilionarias-nos-ultimos-meses-de-vida-entenda-por-que/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Banco de horas: prazo até 15 de dezembro para compensação antes de redução",
+      "resumo": "Portaria MTE nº 2.041/2026 estabelece regras para compensar ou pagar horas acumuladas até 15 de dezembro, anterior à redução da jornada semanal. Prazo é obrigatório para empresas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81367/banco-de-horas-veja-regra-para-saldo-acumulado-ate-dezembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Contabilidade",
+      "titulo": "Licenças remuneradas exigem reconhecimento contábil antecipado",
+      "resumo": "Normas contábeis determinam que empresas reconheçam obrigações por licenças remuneradas acumuláveis conforme empregados adquirem direito, mesmo antes do afastamento.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81365/licencas-remuneradas-exigem-reconhecimento-contabil-antecipado/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "PL contra venda casada em crédito rural avança na Câmara",
+      "resumo": "PL 523/2026 prevê punições a bancos que condicionarem financiamentos rurais à contratação de produtos e serviços sem relação com operação. Projeto busca coibir prática abusiva.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81364/projeto-contra-venda-casada-no-credito-rural-avanca-na-camara/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Bahia oferece até 95% de desconto em dívidas tributárias até 18 de dezembro",
+      "resumo": "Estado da Bahia lança programa de transação tributária com descontos de até 95% em multas para contribuintes. Adesão é possível até 18 de dezembro, com parcelamento em até seis vezes.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81363/bahia-oferece-ate-95-de-desconto-em-dividas-tributarias/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "SPED",
+      "titulo": "e-BEF: prazo até 31 de dezembro para envio de formulário à Receita",
+      "resumo": "Entrega do e-BEF (Formulário de Informações sobre Beneficiários Finais) à Receita Federal é obrigatória até 31 de dezembro para empresas enquadradas. Requer identificação e validação de beneficiários.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81362/e-bef-empresas-tem-ate-31-de-dezembro-para-enviar-formulario/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "13º salário, PLR e férias: direitos do trabalhador ao fim do ano",
+      "resumo": "13º salário é único benefício de fim de ano obrigatório por lei; PLR e férias coletivas são decididos por empresas. Governo orienta trabalhadores sobre direitos em dezembro.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/02/o-que-e-direito-do-trabalhador-no-fim-do-ano.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Banco do Brasil e Google bloqueiam 77 mil ligações fraudulentas",
+      "subtema": "Segurança",
+      "titulo": "Banco do Brasil e Google barram 77 mil ligações falsas em uma semana",
+      "resumo": "Parceria entre BB e Google combate golpe da falsa central telefônica. Bloqueio de 77 mil chamadas fraudulentas em uma semana demonstra efetividade da cooperação.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/banco-do-brasil-e-google-barram-77-mil-ligacoes-falsas-em-uma-semana/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Ataque hacker à Estapar compromete dados de cartões e documentos",
+      "resumo": "Plataforma de estacionamento Estapar confirmou acesso não autorizado a dados de clientes. Empresa recomenda cancelamento de cartões ainda válidos e emissão de novos.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/01/seguranca/ataque-hacker-a-estapar-compromete-dados-de-cartoes-e-documentos-de-clientes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Novo app Caixa unifica contas e revela saldos desconhecidos em contas antigas",
+      "resumo": "Novo App Caixa concentra contas e benefícios em único ambiente. Funcionalidade permite clientes identificarem saldos esquecidos em contas antigas.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/novo-app-da-caixa-revela-dinheiro-esquecido-por-clientes/",
+      "idioma_original": "pt"
+    }
+  ]
+}
