@@ -1,0 +1,158 @@
+{
+  "data": "2026-12-03",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Meta lança agente Muse gratuito no Brasil em competição com ChatGPT",
+      "resumo": "Meta liberou o Muse, um agente de IA disponível 24/7 gratuitamente no Brasil, com aplicativos para Android, iPhone e Mac, além de integração com WhatsApp. A ferramenta pode executar tarefas como enviar e-mails e reservar viagens. Funciona em português e chega ao mercado enquanto Meta disputa espaço com ChatGPT.",
+      "fonte": "Tecnoblog / G1",
+      "url_original": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "GPT resolve em horas desafio de segurança criado em meses por pesquisadores",
+      "resumo": "Uma versão preliminar do GPT superou teste do instituto britânico de segurança de IA em questão de horas, resolvendo desafio que levou meses para ser desenvolvido. O feito consumiu apenas cerca de US$ 50 em tokens. Resultado demonstra avanço significativo na capacidade de resolução de problemas complexos.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI recua em bloqueio ao Cursor após acordo com SpaceX",
+      "resumo": "OpenAI reverteu decisão de bloquear acesso do Cursor, apesar do histórico conturbado entre líderes das empresas. Novo acordo com SpaceX permite continuidade da integração. Movimento marca mudança na política da empresa sobre acesso ao modelo.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Perplexity detecta tentativa de hacker autônomo roubar tokens de IA",
+      "resumo": "Perplexity foi alvo de ciberataque usando harness de código aberto chamado Cairn, similar à ferramenta Artex amplamente utilizada. Ataque foi executado por hacker autônomo com objetivo de roubar tokens da plataforma. Empresa conseguiu identificar e conter a ameaça.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Fábricas de software com IA ainda precisam de ajuda humana, diz CEO da Sonar",
+      "resumo": "CEO Tariq Shaukat afirma que agentes de codificação de IA dependem de supervisão humana para funcionar corretamente. Humanos precisam garantir que os agents têm informações e contexto adequados. Modelo híbrido deve persistir em futuro previsível.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "EUA descartam riscos à criptografia pós-quântica após descoberta da Anthropic",
+      "resumo": "Governo americano informou que descoberta da Anthropic não ameaça sistemas de criptografia atuais. EUA mantém confiança na segurança da criptografia pós-quântica. Posicionamento ocorre após avanços em pesquisa de IA na área de computação quântica.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/eua-descartam-risco-a-criptografia-pos-quantica-apos-descoberta-da-anthropic/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "iPhone vai exigir selfie para atualizar sistema e fazer certas compras",
+      "resumo": "Mudança no iOS 27.2 afeta Brasil e outros países, exigindo autenticação por selfie para atualizações de sistema e compras específicas. Selfie é usada para verificação de idade do usuário. Implementação reforça segurança em transações e acesso a conteúdo restrito.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/iphone-vai-exigir-selfie-para-atualizar-sistema-e-fazer-certas-compras/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Testemunha de CEO da Nvidia no Congresso revela admissões sensíveis",
+      "resumo": "Jensen Huang, CEO da Nvidia, admitiu em depoimento de 12 horas ao Congresso sobre desvio de chips para a China. Huang também testificou que JD Vance havia pressionado o conselho da Nvidia para reinstalá-lo. Audiência revelou questões críticas sobre liderança e conformidade.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Bernie Sanders declara IA como 'emergência nacional' e pede ação do Congresso",
+      "resumo": "Senador Bernie Sanders fez declaração alertando sobre IA como emergência nacional, pedindo ao Congresso para prevenir catástrofe à humanidade. Aviso coincide com testimunhas de líderes de tecnologia como Jensen Huang perante legisladores. Movimento indica preocupação política crescente com regulamentação de IA.",
+      "fonte": "TechCrunch AI / The Rundown AI",
+      "url_original": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Dólar avança acima de R$ 5,60 com atenção em dados externos e transição na Fazenda",
+      "resumo": "Dólar sobe acima de R$ 5,60 impulsionado por movimento no exterior e expectativa sobre transição no Ministério da Fazenda. Mercado monitora depoimento de Jensen Huang no Congresso americano e dados de produção industrial brasileira. Variação reflete incerteza macroeconômica.",
+      "fonte": "InfoMoney / G1",
+      "url_original": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Ibovespa Futuro cai 1% com exterior negativo e expectativa por medidas econômicas",
+      "resumo": "Índice futuro recua 1% acompanhando queda no exterior e acompanhando depoimento de Jensen Huang da Nvidia ao Congresso americano. Investidores aguardam novas medidas econômicas do governo para calibrar apostas. Sentimento de mercado permanece cauteloso.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/ibovespa-futuro-cai-com-exterior-negativo-e-expectativa-por-medidas-economicas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Regulamento esclarece restrição à saída do Simples Nacional",
+      "resumo": "Normas de IBS e CBS definem que recebimento de ressarcimento de créditos pode impedir empresas do Simples Nacional de retornar ao recolhimento por DAS. Regra afeta planejamento tributário de pequenas e médias empresas. Esclarecimento reduz margem para interpretações divergentes.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Fazenda e CGIBS atualizam regulamentos de CBS e IBS",
+      "resumo": "Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Mudanças impactam cálculo de impostos e conformidade fiscal de empresas. Atualização reflete implementação gradual da reforma tributária.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Reforma tributária: o que clínicas devem revisar em 2027",
+      "resumo": "Implementação de reforma tributária em 2027 muda impostos e créditos para setor de saúde. Clínicas devem revisar custos, regime tributário, preços e fluxo de caixa. Mudanças exigem planejamento antecipado para adequação de operações e precificação de serviços.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Adaptação à escala 6x1: como empresas devem revisar processos",
+      "resumo": "Redução de jornada semanal e fim da escala 6x1 exigem revisão de turnos, controle de ponto, folha de pagamento e contratos. Empresas precisam adequar modelos de gestão de pessoal. Mudança impacta especialmente setores como varejo e hospitalar.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81399/escala-6x1-como-empresas-podem-se-adaptar-a-mudanca/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Supermercados pedem contratação por hora com fim da escala 6x1",
+      "resumo": "Associação de supermercados (Apas) defende modelo de contratação mais flexível por hora para complementar equipes fixas. Setor aponta falta de mão de obra e estima necessidade de ampliar contratações em até 20%. Proposta busca flexibilidade para lidar com variações de demanda.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81406/supermercados-querem-contratacao-por-hora-com-fim-da-escala-6x1/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Produção industrial do Brasil cai 0,2% em outubro",
+      "resumo": "Produção industrial brasileira recuou 0,2% em outubro na comparação mensal e 2,8% ante outubro de 2025, segundo IBGE. Queda reflete desafios econômicos do país e pressão em atividade manufatureira. Dados reforçam preocupação com desempenho econômico.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/producao-industrial-no-brasil-cai-02-em-outubro-diz-ibge/",
+      "idioma_original": "pt"
+    }
+  ]
+}
