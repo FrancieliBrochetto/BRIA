@@ -1,0 +1,158 @@
+{
+  "data": "2026-12-04",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Infraestrutura e Modelos",
+      "titulo": "Custo computacional pode ser obstáculo para proliferação descontrolada de IA",
+      "resumo": "Encontrar e pagar pela capacidade computacional necessária para agentes de IA é um obstáculo surpreendentemente prático que pode frear sua disseminação descontrolada. Os preços de aluguel de GPUs permanecem estáveis enquanto o mercado avalia o estado da Nvidia.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Política e Regulação",
+      "titulo": "CEO da Nvidia enfrenta questionamentos do Senado sobre credibilidade",
+      "resumo": "Senadores de ambos os partidos desafiaram a credibilidade de Jensen Huang em audiência, pressionando-o sobre contrabando de chips para a China, relacionamento com Trump e questões pessoais. Senadora Elizabeth Warren pediu investigação de possível perjúrio.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Desenvolvimento de Modelos",
+      "titulo": "WhatsApp começa a permitir grupos com usuários de outros aplicativos",
+      "resumo": "Plataforma ativa integração com Bluesky, permitindo conversas em grupo com pessoas de diferentes mensageiros. Mudança atende a exigências de legislação europeia sobre interoperabilidade.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/04/internet-e-redes-sociais/whatsapp-comeca-a-permitir-grupos-com-pessoas-de-outros-mensageiros/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Segurança e Criptografia",
+      "titulo": "Descobertas em IA disparam alarmes sobre criptografia em Big Tech",
+      "resumo": "Avanços em inteligência artificial levantam preocupações sobre a segurança de sistemas de criptografia atuais. Especialistas alertam que IA pode se tornar o próximo alvo em desafios matemáticos de segurança.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Política e Regulação",
+      "titulo": "Bernie Sanders declara IA como 'emergência nacional'",
+      "resumo": "Senador americano classifica o desenvolvimento descontrolado de IA como questão de segurança nacional. Declaração ressalta preocupações crescentes com governança e controle de sistemas de IA avançados.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Infraestrutura e Modelos",
+      "titulo": "Amazon se posiciona como laboratorio de modelos de pesos abertos",
+      "resumo": "Amazon intensifica estratégia de desenvolvimento e oferecimento de modelos de IA com pesos abertos. Movimento posiciona empresa como alternativa para desenvolvedores que buscam independência de grandes laboratórios de IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI divulga manifestos sobre direção futura",
+      "resumo": "OpenAI publica documentos detalhando sua visão e princípios para desenvolvimento futuro de IA. Manifestos abordam questões de alinhamento e segurança em modelos de linguagem.",
+      "fonte": "TLDR AI",
+      "url_original": "https://tldr.tech/ai/2026-12-01",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Anthropic adia pré-treinamento; boatos de sabotagem circulam",
+      "resumo": "Empresa atrasa cronograma de pré-treinamento do próximo modelo Claude. Rumores não confirmados circulam sobre possível sabotagem interna na organização.",
+      "fonte": "TLDR AI",
+      "url_original": "https://tldr.tech/ai/2026-11-30",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google planeja bloqueios de conta em Gemini; estratégia de compliance em foco",
+      "resumo": "Google implementa medidas mais rigorosas de bloqueio de contas no Gemini. Ação faz parte de estratégia mais ampla de conformidade com políticas de uso aceitável.",
+      "fonte": "TLDR AI",
+      "url_original": "https://tldr.tech/ai/2026-11-30",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio e Comércio Exterior",
+      "titulo": "Balança comercial brasileira tem superávit de US$ 7,7 bilhões em novembro",
+      "resumo": "Brasil registra superávit de US$ 7,66 bilhões em novembro, 33% acima do ano anterior. Exportações crescem 24,4% (US$ 35,04 bilhões) e importações aumentam 22,2% (US$ 27,37 bilhões).",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "PEC do IPI busca evitar perda bilionária em 2027 na transição tributária",
+      "resumo": "Governo prioriza aprovação de PEC que prorroga temporariamente cobrança de IPI para evitar queda abrupta de arrecadação durante transição para novo sistema tributário. Risco estimado em bilhões.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Programa de Conformidade Tributária oferece garantias na transição para IBS e CBS",
+      "resumo": "Governo implementa Programa Nacional de Conformidade Tributária com garantias para contribuintes de boa-fé durante transição para IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços).",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode-entrar-no-programa-de-conformidade-tributaria/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "CNJ estuda alternativas à execução fiscal para cobrança de dívidas tributárias",
+      "resumo": "Conselho Nacional de Justiça institui grupo de trabalho para estudar alternativas à execução fiscal. Objetivo é reduzir litigiosidade tributária e facilitar cobrança de créditos públicos antes de judicialização.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81481/cnj-estuda-alternativas-para-cobranca-de-dividas-tributarias-antes-da-judicializacao/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Compras.gov.br libera primeira fase do diálogo competitivo",
+      "resumo": "Plataforma de compras públicas ativa publicação de editais para diálogo competitivo no Novo DC. Fases restantes serão incorporadas ao sistema até março de 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81479/compras-gov-br-libera-primeira-etapa-do-dialogo-competitivo/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "Webinar aborda mudanças trabalhistas para 2027, incluindo jornada e eSocial",
+      "resumo": "Portal Contábeis promove webinar sobre atualizações em legislação trabalhista, com foco em novas regras de jornada, obrigações eSocial e riscos ocupacionais para 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81440/atualizacoes-tendencias-e-o-futuro-das-relacoes-de-trabalho/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Segundo leilão de baterias contrata 824 MW e R$ 5,5 bilhões em investimentos",
+      "resumo": "Leilão de baterias permite participação de projetos sem exigência de conteúdo nacional. Contratação de 824 MW de capacidade gera R$ 5,5 bilhões em investimentos no setor de armazenamento de energia.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/brasil/segundo-leilao-de-baterias-contrata-mais-824-mw-e-r55-bi-em-investimentos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Queda de margens de diesel impacta Petrobras, PRIO e distribuidoras",
+      "resumo": "Redução nas margens de diesel abre possibilidade de redução mais rápida de subsídios ao combustível no Brasil. Movimento afeta lucratividade de Petrobras, Prio e distribuidoras do setor.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/queda-das-margens-de-diesel-o-que-muda-para-petrobras-prio-e-distribuidoras/",
+      "idioma_original": "pt"
+    }
+  ]
+}
