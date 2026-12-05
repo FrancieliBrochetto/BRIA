@@ -4,17 +4,17 @@
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Investidor da Anthropic alerta sobre risco de extinção pela IA",
-      "resumo": "Jaan Tallinn, cofundador do Skype e investidor da Anthropic, afirmou que a humanidade corre risco de extinção se o avanço da IA não for controlado adequadamente. O alerta ressalta preocupações sobre a necessidade de maior regulação e controle no desenvolvimento de sistemas de IA.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
+      "titulo": "OpenAI e Anthropic encontram vulnerabilidades em criptografia com IA",
+      "resumo": "OpenAI e Anthropic descobriram que modelos de IA ainda não lançados identificaram falhas nos sistemas de proteção digital da internet. As empresas anteciparam para o primeiro semestre de 2027 a migração para criptografia pós-quântica e reforçaram medidas para impedir uso de IA em ataques contra sistemas de criptografia.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI tem receita anualizada de US$ 50 bilhões com faturamento estagnado",
-      "resumo": "A receita anualizada da OpenAI permaneceu em torno de US$ 50 bilhões, com faturamento estagnado no último trimestre. A empresa enfrentou problemas de cobrança relacionados aos seus novos modelos de fronteira, mas há sinais de melhora na receita de publicidade.",
+      "titulo": "OpenAI tem receita anualizada de US$ 50 bilhões",
+      "resumo": "OpenAI reporta receita anualizada em torno de US$ 50 bilhões, com receita trimestral estagnada. A empresa enfrentou problemas de faturamento com dois novos modelos de fronteira, mas há sinais de melhora em receita publicitária.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "idioma_original": "en"
@@ -22,80 +22,35 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "OpenAI restringe avaliadores independentes em seu laboratório",
-      "resumo": "OpenAI está limitando o acesso e a operação de avaliadores independentes em seu laboratório, segundo executivo da Apollo Research. O movimento gera reclamações sobre transparência no desenvolvimento de modelos de IA.",
+      "titulo": "YouTube corta pagamentos de faixas completamente criadas por IA",
+      "resumo": "YouTube anunciou restrição aos pagamentos de músicas geradas integralmente por IA em seu programa de subscrição. A plataforma não irá remover nem demonetizar completamente o conteúdo, mas limitará os ganhos deste tipo de produção.",
       "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "url_original": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "TSMC investe mais US$ 100 bilhões em fábrica no Arizona para atender demanda de chips",
-      "resumo": "TSMC anunciou investimento adicional de US$ 100 bilhões em sua nova fábrica no Arizona em resposta à alta demanda global por chips de semicondutores. O investimento reflete a corrida por capacidade de produção impulsionada pelo boom de IA.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "CEO da Nvidia invoca 260 vezes 'não me lembro' em depoimento ao Congresso",
-      "resumo": "Durante depoimento fechado ao Congresso, CEO Jensen Huang da Nvidia respondeu 'não me lembro' 138 vezes e 'não sei' 122 vezes, totalizando 260 invocações sobre o conhecimento em procedimentos investigativos.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Nvidia culpa liderança por atraso em relatório trimestral durante investigação",
-      "resumo": "Em novo documento apresentado à SEC, Nvidia atribuiu atraso em seu relatório trimestral a problemas com 'tom no topo' (tone at the top), referindo-se a questões de liderança enquanto a investigação do CEO continua.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "AWS apresenta abordagem coerente para computação agentic e novo modelo aberto",
-      "resumo": "No evento AWS re:Invent, a Amazon Web Services apresentou estratégia clara para entregar computação agentic efetivamente, acompanhada de lançamento de novo modelo de pesos abertos para desenvolvedores.",
-      "fonte": "Stratechery",
-      "url_original": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Software de IA será fundamentalmente diferente; oportunidade real é na primeira entrega",
-      "resumo": "Análise aponta que software desenvolvido com IA será estruturalmente diferente do escrito por humanos, e a verdadeira oportunidade de mercado está em ser o primeiro a entregar soluções de software de IA de sucesso.",
-      "fonte": "Stratechery",
-      "url_original": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Cripto",
-      "titulo": "Mercado de criptomoedas perde US$ 242 bilhões em 24h após alerta americano sobre segurança",
-      "resumo": "Mercado de criptomoedas derreteu e perdeu US$ 242 bilhões após governo dos EUA alertar que ferramentas de IA descobriram falhas em sistemas de proteção de dados na internet. Bitcoin se aproximou dos US$ 40 mil.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+      "subtema": "Claude",
+      "titulo": "Investidor da Anthropic alerta sobre risco de extinção humana por IA",
+      "resumo": "Jaan Tallinn, bilionário cofundador do Skype e investidor da Anthropic, advertiu que a humanidade corre risco de extinção se o avanço da IA não for controlado adequadamente.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Cripto",
-      "titulo": "Binance lança programa de US$ 10 mi para proteger cripto contra ameaças da IA",
-      "resumo": "Binance anunciou programa de US$ 10 milhões para ajudar o setor de criptomoedas a se preparar para possíveis ameaças aos sistemas de criptografia provocadas pelos avanços de inteligência artificial.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "PL prevê 3 anos de cadeia para ligações indesejadas de telemarketing",
+      "resumo": "O PL 1938/2025 propõe criminalizar chamadas e mensagens de telemarketing não autorizadas pelos consumidores, com pena de até 3 anos de prisão. A medida busca proteger usuários de práticas invasivas.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "Reforma tributária exige revisão além da área fiscal: caixa, contratos e sistemas",
-      "resumo": "Implementação da reforma tributária desafia empresas a revisar fluxo de caixa, contratos, sistemas e processos operacionais para garantir transição adequada. Pontos de atenção envolvem ajustes estruturais em toda a organização.",
+      "titulo": "Reforma tributária exige ajustes em caixa, contratos, sistemas e processos",
+      "resumo": "A reforma tributária desafia empresas a revisar caixa, contratos, sistemas e processos operacionais além da área fiscal. As mudanças impactam múltiplos departamentos na transição para o novo regime.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/",
       "idioma_original": "pt"
@@ -103,64 +58,46 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "Aposentado solo pode ficar de fora do cashback da reforma tributária por limite de renda",
-      "resumo": "Aposentado que mora sozinho e recebe um salário mínimo pode perder direito ao cashback da reforma tributária por superar o limite de renda per capita estabelecido nas regras do programa.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "CNPJ em 2027: regras de quem deve se cadastrar e dispensas previstas no IBS e CBS",
-      "resumo": "Novas regras definem quais pessoas físicas estarão sujeitas ao CNPJ em 2027, incluindo condições para nanoempreendedores e dispensas previstas na implementação do IBS e CBS da reforma tributária.",
+      "titulo": "CNPJ 2027: quem deve se cadastrar e as dispensas aplicáveis",
+      "resumo": "Em 2027, novas regras determinam quais pessoas físicas são obrigadas a se cadastrar no CNPJ. Existem condições específicas para nanoempreendedores e dispensas previstas nas regras do IBS e CBS.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81474/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Aposentado solo pode ficar de fora do cashback da reforma tributária",
+      "resumo": "Aposentados que moram sozinhos e recebem um salário mínimo podem não ter direito ao cashback da reforma tributária por superar o limite de renda per capita estabelecido.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Operação identifica fraude de R$ 282 mi em compensações tributárias",
-      "resumo": "Receita Federal, PF e MPF investigam esquema de créditos fiscais inexistentes envolvendo 664 clientes com movimentação superior a R$ 400 milhões em compensações tributárias fraudulentas.",
+      "titulo": "Operação apura fraude de R$ 282 milhões em compensações tributárias",
+      "resumo": "Receita Federal, Polícia Federal e Ministério Público Federal investigam esquema de créditos tributários inexistentes envolvendo 664 clientes com movimentação superior a R$ 400 milhões.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81476/operacao-apura-fraude-de-r-282-mi-em-compensacoes-tributarias/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "PL prevê 3 anos de cadeia para ligações e mensagens de telemarketing não autorizadas",
-      "resumo": "PL 1938/2025 propõe criminalizar chamadas e mensagens de telemarketing enviadas sem consentimento do consumidor, com pena de até 3 anos de prisão aos infratores.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
+      "tema": "Mercado Financeiro",
+      "subtema": "Cripto",
+      "titulo": "Mercado de criptomoedas perde US$ 242 bilhões após alerta sobre falhas de criptografia",
+      "resumo": "O mercado de criptomoedas desvalorizou mais de US$ 242 bilhões em menos de 24 horas após alertas dos EUA sobre vulnerabilidades em sistemas de criptografia descobertas por IA. A queda refletiu preocupações com a segurança das moedas digitais.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Luiz Carlos Trabuco na Fazenda: especialista em redução de endividamento",
-      "resumo": "Escolha de Luiz Carlos Trabuco como ministro da Fazenda repercutiu positivamente no mercado, com economistas esperando maior atenção ao controle de gastos públicos e redução da dívida do governo durante quarto mandato de Lula.",
+      "subtema": "Cripto",
+      "titulo": "Binance lança programa de US$ 10 milhões para proteger cripto de ameaças da IA",
+      "resumo": "Binance anunciou fundo de US$ 10 milhões para ajudar o setor de criptomoedas a se preparar contra possíveis ameaças aos sistemas de criptografia provocadas pelos avanços da inteligência artificial.",
       "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Google e Mozilla abandonam padrão de criptografia P-256 após alerta de agência",
-      "resumo": "Chrome exibirá avisos em páginas com certificados digitais baseados na curva P-256 a partir de março de 2027; Mozilla também prepara mudanças para padrões de criptografia mais robustos contra ameaças de IA.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/google-mozilla-abandonam-criptografia-p256/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Itália recomenda que empresas se preparem para criptografia pós-quântica",
-      "resumo": "Agência Nacional de Cibersegurança da Itália recomenda inventário de sistemas, avaliação de vulnerabilidades e migração para padrões pós-quânticos; NSA aponta ameaça significativa mas não imediata de IA em criptografia.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/italia-recomenda-criptografia-pos-quantica/",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
       "idioma_original": "pt"
     }
   ]
