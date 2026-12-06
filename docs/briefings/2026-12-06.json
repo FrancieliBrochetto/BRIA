@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-06",
+  "noticias": [
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "Comissão de vendas: cálculo e lançamento na folha",
+      "resumo": "Guia prático sobre como calcular e pagar comissões de vendas, conferir DSR e lançar as rubricas corretamente no eSocial, considerando encargos e transição de jornada.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81488/comissao-de-vendas-calculo-e-lancamento-na-folha/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Férias coletivas: empresas devem cumprir prazos e regras da CLT no fim do ano",
+      "resumo": "Empresas que concederem férias coletivas devem observar prazos de comunicação, duração mínima e regras de pagamento conforme CLT.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81478/ferias-coletivas-empresas-devem-cumprir-prazos-e-regras-da-clt-no-fim-do-ano/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Doações de Natal: recibo garante desconto no IRPF?",
+      "resumo": "Orientações sobre quando doações de Natal podem reduzir o IRPF e quais documentos são necessários para garantir o benefício fiscal.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81475/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Contabilidades enfrentam dificuldades na contratação para Reforma Tributária",
+      "resumo": "Pesquisa mostra que 87% dos escritórios de São Paulo enfrentam dificuldades de contratação, afetados diretamente pela Reforma Tributária e suas demandas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "42 horas semanais: quantas horas por dia na escala 5x2?",
+      "resumo": "Orientação prática para dividir 42 horas semanais, converter em jornada diária e calcular horário de saída conforme regras de transição.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81487/42-horas-semanais-quantas-horas-por-dia-na-escala-5x2/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "OpenAI e Anthropic afirmam que vulnerabilidades em criptografia não são ameaça imediata",
+      "resumo": "Ambas as empresas divulgaram comunicado conjunto sobre recente pesquisa de segurança que havia causado preocupação em agências federais de segurança.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "YouTube corta pagamento de assinantes para músicas geradas totalmente por IA",
+      "resumo": "Plataforma não irá remover nem desmonetizar completamente faixas geradas por IA, mas excluirá essas músicas do sistema de pagamento de assinantes.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "CEO da Pangram afirma que detector de IA não deve ser tratado como infalível",
+      "resumo": "Max Spero reconhece limitações da ferramenta de detecção de IA da startup, alertando para evitar tratá-la como absolutamente confiável.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Nvidia: CEO Jensen Huang responde com 'não me recordo' 138 vezes em depoimento ao Congresso",
+      "resumo": "Durante depoimento fechado a comissão do Congresso sobre investigações, Huang respondeu 138 vezes com 'não me recordo' e 122 vezes com 'não sei'.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Nvidia culpa seus próprios líderes em novo documento à SEC durante investigação de Huang",
+      "resumo": "Empresa aponta problema de 'tom de liderança' como justificativa para atraso no relatório trimestral durante investigação contínua.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "IA é o que mais vai criar e deslocar empregos até 2032, diz Fórum Econômico Mundial",
+      "resumo": "Estudo aponta que IA criará 19 milhões de novos empregos e deslocará 18 milhões até 2032, superando qualquer outra tendência tecnológica no período.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/ia-e-o-que-mais-vai-criar-e-deslocar-empregos-ate-2032-diz-forum-economico-mundial/",
+      "idioma_original": "pt"
+    }
+  ]
+}
