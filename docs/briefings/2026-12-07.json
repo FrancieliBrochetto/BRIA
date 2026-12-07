@@ -1,0 +1,185 @@
+{
+  "data": "2026-12-07",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Nvidia, OpenAI e Microsoft criam consórcio para conectar agentes de IA",
+      "resumo": "Grupo inclui também a startup Notion e busca ampliar a compatibilidade entre agentes de inteligência artificial de diferentes plataformas. Objetivo é padronizar a comunicação entre sistemas de IA para facilitar integração.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/nvidia-openai-e-microsoft-criam-consorcio-para-conectar-agentes-de-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Acordo secreto da Nvidia com China beneficiou DeepSeek no desenvolvimento de IA",
+      "resumo": "Entendimento firmado em 2019 durante compra da Mellanox garantiu acesso de empresas chinesas a tecnologias de rede. DeepSeek teria usado essas tecnologias para treinar modelo de linguagem em 2024.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/07/pro/acordo-da-nvidia-com-a-china-pode-ter-beneficiado-deepseek/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Driver open source promete liberar potencial das GPUs Nvidia no Windows",
+      "resumo": "Projeto nvdriver-windows oferece alternativa de código-aberto sem restrições para placas de vídeo Nvidia em PCs com Windows. Busca maximizar desempenho das GPUs em ambiente Windows.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/driver-open-source-promete-liberar-o-potencial-das-gpus-nvidia-no-windows/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "AWS apresenta solução de computação agentica com novo modelo open weights",
+      "resumo": "Amazon anuncia estratégia coerente para entregar computação agentica efetiva, acompanhada de novo modelo de código aberto. Posiciona AWS como infraestrutura chave para IA de agentes.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Suno relança label para música com envolvimento de IA de forma mais granular",
+      "resumo": "Plataforma de música cria novo label que não necessariamente indica uso nulo ou mínimo de IA. Busca redefinir como a indústria categoriza conteúdo gerado ou assistido por IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Instinct e DoorDash criam parceria para entregas automatizadas com agentes de IA",
+      "resumo": "Novo projeto permite que IA faça pedidos de comida automaticamente. Demonstra expansão da automação de agentes para serviços de entrega.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI busca rejeitar ações sobre tiroteio escolar e juiz nega selar conversas no ChatGPT",
+      "resumo": "OpenAI quer descartar processos de Tumbler Ridge relacionados a tiroteio escolar, negando responsabilidade. Juiz federal rejeitou pedido para manter conversas do ChatGPT sob sigilo.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Descobertas em IA disparam alarme de big tech sobre criptografia",
+      "resumo": "Recentes avanços em IA despertam preocupações de grandes empresas de tecnologia com segurança de criptografia. Questiona se sistemas de IA podem quebrar protocolos atuais.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "NSA implementa 'freio silencioso' em IA de fronteira",
+      "resumo": "Agência de segurança dos EUA adota medidas para controlar desenvolvimento de IA de ponta. Iniciativa visa equilibrar inovação com segurança nacional.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Mercado Pago libera dólar digital sem IOF para usar no cartão",
+      "resumo": "Cartão Global usa Meli Dólar para pagar compras em mais de 130 moedas sem taxação de IOF. Recurso funciona com cartão existente, sem exigir nova conta.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/mercado-pago-libera-dolar-digital-sem-iof-para-usar-no-cartao/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "BC anuncia leilões de linha no total de até US$ 2 bilhões para terça-feira",
+      "resumo": "Banco Central realiza operações de venda de dólares via leilão de linha. Operações serão liquidadas em 10 de dezembro de 2026.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/bc-anuncia-leiloes-de-linha-no-total-de-ate-us-2-bi-para-terca-feira/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "BC anuncia rolagem de swaps cambiais para fevereiro",
+      "resumo": "Banco Central programa renovação de operações de swap cambial. Condições de cada leilão serão anunciadas via comunicado oficial.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/bc-anuncia-rolagem-de-swaps-cambiais-de-fevereiro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Selic",
+      "titulo": "Juro alto é 'anticorpo' contra irresponsabilidade fiscal, diz Gustavo Franco",
+      "resumo": "Ex-presidente do BC defende que governo deve provar que é possível equilibrar contas públicas e combate à pobreza. Critica novo pacote fiscal anunciado pelo governo.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "NF-e terá 14 novos eventos para IBS e CBS em 2027",
+      "resumo": "Nota Técnica 2026.011 separa eventos da reforma tributária com liberações em janeiro e abril de 2027. Amplia funcionalidades de nota fiscal eletrônica.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Receita confirma IR sobre trabalho no recesso forense",
+      "resumo": "Solução de Consulta Cosit 227/2026 confirma incidência de IRPF sobre valores recebidos por servidores do Judiciário em recesso forense. Esclarece tributação de renda extra.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81536/receita-confirma-ir-sobre-trabalho-no-recesso-forense/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Leasing de aeronaves terá IRRF de 3% em 2027",
+      "resumo": "MP nº 1.404/2026 mantém alíquota reduzida para arrendamento de aeronaves. Exige compromisso de transparência com Receita Federal.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81537/leasing-de-aeronaves-tera-irrf-de-3-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Governo propõe programa permanente para combater fraudes na Previdência",
+      "resumo": "PEC anunciada pela equipe econômica institui programa contínuo contra irregularidades previdenciárias. Integra novo pacote de ajuste fiscal.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Governo apresenta pacote fiscal com corte de R$ 100 bilhões em gastos públicos",
+      "resumo": "Novo ajuste fiscal propõe corte de 30% em emendas parlamentares e fundo eleitoral. Inclui medidas de contenção de despesas e aumento de receitas.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "PEC de pacote fiscal limita crescimento real de despesas a 1,8% ao ano",
+      "resumo": "Proposta de emenda à Constituição fixa limite quando dívida bruta subir em relação ao PIB. Busca estabilizar dívida pública de forma estrutural.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "IA nas empresas avança para governança e resultados mensuráveis em 2027",
+      "resumo": "Implementação de IA em organizações migra de projetos-piloto para foco em governança e redesenho de processos. Busca gerar resultados quantificáveis.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81549/ia-nas-empresas-foco-em-governanca-e-resultados-em-2027/",
+      "idioma_original": "pt"
+    }
+  ]
+}
