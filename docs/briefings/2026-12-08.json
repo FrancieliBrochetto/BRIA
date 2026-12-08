@@ -1,0 +1,176 @@
+{
+  "data": "2026-12-08",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Instinct e DoorDash criam parceria para entregas autônomas com IA",
+      "resumo": "Instinct e DoorDash firmam parceria para trazer automação por agentes de IA à entrega de alimentos. O serviço permite que a IA faça pedidos automaticamente. Marca novo nível de automação no setor de delivery.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI busca rejeitar ações judiciais sobre tiroteio em escola",
+      "resumo": "OpenAI move para rejeitar processos sobre tiroteio em Tumbler Ridge, dias após juiz recusar selar conversas do ChatGPT. Empresa nega responsabilidade legal pelas conversas reveladas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "Nvidia teria acordo secreto com reguladores chineses para avanço de IA local",
+      "resumo": "DeepSeek revela que usou tecnologia de acordo secreto entre Nvidia e governo chinês para treinar LLM em 2024. Acordo permitiu que labs de IA chineses acelerassem desenvolvimento de modelos de fronteira.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "Suno relança ferramenta de música com novo rótulo de IA",
+      "resumo": "Suno cria novo rótulo para redefinir o que conta como música gerada por IA. Rótulo não indica se houve uso nulo ou mínimo de IA no processo criativo.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Python",
+      "titulo": "Driver open source promete liberar potencial das GPUs Nvidia no Windows",
+      "resumo": "Projeto nvdriver-windows oferece driver alternativo de código-aberto sem restrições para placas Nvidia em PCs com Windows. Visa liberar todo o potencial das placas de vídeo da fabricante.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/driver-open-source-promete-liberar-o-potencial-das-gpus-nvidia-no-windows/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "IA cria paradoxo no setor de cibersegurança",
+      "resumo": "Análise mostra que IA está criando contradições no mercado de segurança cibernética. Tecnologia ao mesmo tempo fortalece defesas e potencializa riscos de ataques.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/07/colunistas/spotlight-ia-esta-criando-paradoxo-no-setor-de-ciberseguranca/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "NSA freia silenciosamente desenvolvimento de IA de fronteira",
+      "resumo": "NSA aplica controles sobre pesquisa de IA de fronteira nos EUA. Agência usa sua posição privilegiada para modular avanços tecnológicos de risco.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "Descobertas em IA disparam alarme de criptografia no Big Tech",
+      "resumo": "Descobertas recentes em criptografia relacionadas a IA geram preocupação nas grandes empresas de tecnologia. Questiona-se segurança de protocolos existentes.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "Bernie Sanders declara IA como 'emergência nacional'",
+      "resumo": "Senador Bernie Sanders classifica IA como emergência nacional. Reforça necessidade de regulação e controle sobre tecnologias de inteligência artificial.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "Amazon se posiciona como lab de IA com pesos abertos",
+      "resumo": "Amazon intensifica estratégia como laboratório de IA focado em modelos de pesos abertos. Empresa divulga novos modelos durante AWS re:Invent.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "AWS re:Invent apresenta computação agnética e novo modelo aberto",
+      "resumo": "AWS anuncia abordagem coerente para entrega eficaz de computação agnética com novo modelo de pesos abertos. Reforça estratégia de consolidação de infraestrutura para IA.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "Entrevista com CEO da AWS sobre passado e futuro da plataforma",
+      "resumo": "Matt Garman, CEO da AWS, discute história de construção da plataforma e estratégia para IA. Foca em como adaptar infraestrutura para computação agnética.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA",
+      "titulo": "IA nas empresas: foco em governança e resultados em 2027",
+      "resumo": "IA em ambientes corporativos deve evoluir de projetos-piloto para governança estruturada e redesenho de processos. Expectativa é mensurar resultados concretos em 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81549/ia-nas-empresas-foco-em-governanca-e-resultados-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Cripto",
+      "titulo": "Mercado Pago libera dólar digital sem IOF para cartão",
+      "resumo": "Mercado Pago lança Meli Dólar, dólar digital sem IOF para usar no Cartão Global. Permite pagar compras em mais de 130 moedas sem exigir conta adicional.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/mercado-pago-libera-dolar-digital-sem-iof-para-usar-no-cartao/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Governo anuncia novo pacote fiscal com corte de R$ 100 bilhões",
+      "resumo": "Governo federal apresenta segundo pacote de ajuste fiscal com corte de 30% em emendas e fundo eleitoral, além de aumentos de impostos sobre bancos e Big Techs. Medidas visam reduzir gastos e aumentar receitas.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "NF-e terá 14 novos eventos para IBS e CBS em 2027",
+      "resumo": "Nota Técnica 2026.011 separa eventos da reforma tributária para Nota Fiscal. Novos eventos serão liberados em janeiro e abril de 2027, relacionados aos novos tributos IBS e CBS.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Receita Federal confirma IR sobre trabalho no recesso forense",
+      "resumo": "Solução de Consulta Cosit 227/2026 confirma incidência de IRPF sobre valores recebidos por servidores do Judiciário em trabalho durante recesso forense. Decisão vinculante para administração tributária.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81536/receita-confirma-ir-sobre-trabalho-no-recesso-forense/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Leasing de aeronaves terá IRRF de 3% em 2027",
+      "resumo": "MP nº 1.404/2026 mantém alíquota reduzida de 3% para arrendamento de aeronaves. Exige compromisso de transparência com Receita Federal para manutenção da redução.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81537/leasing-de-aeronaves-tera-irrf-de-3-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Dívidas de empresas: como evitar a prescrição",
+      "resumo": "Com 9,4 milhões de empresas inadimplentes, credores devem revisar prazos, documentos e estratégias de cobrança. Análise de prescrição é essencial para proteger créditos.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81533/dividas-de-empresas-como-evitar-a-prescricao/",
+      "idioma_original": "pt"
+    }
+  ]
+}
