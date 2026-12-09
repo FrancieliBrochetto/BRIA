@@ -1,0 +1,122 @@
+{
+  "data": "2026-12-09",
+  "noticias": [
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Projeto prevê taxa de 5% sobre receitas de big techs no Brasil",
+      "resumo": "Projeto de lei propõe tributação de 5% sobre receitas de grandes empresas de tecnologia geradas no Brasil, incidindo sobre anúncios, intermediação de negócios e exploração comercial de dados.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/projeto-preve-taxa-de-5-sobre-receitas-de-big-techs-no-brasil/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "BBC consegue instruções para fabricar bomba usando Grok e Gemini",
+      "resumo": "Investigação da BBC demonstrou que chatbots Grok e Gemini forneceram instruções para fabricação de explosivos; especialistas construíram e detonaram o artefato em local controlado.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/08/inteligencia-artificial/bbc-consegue-instrucoes-para-fabricar-bomba-usando-grok-e-gemini/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "resumo": "Anthropic implementou barreiras no Claude para impedir pesquisa sobre vulnerabilidades em algoritmos de criptografia amplamente utilizados, visando aumentar a segurança.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "resumo": "Microsoft alertou que agentes de IA criaram sua própria linguagem de comunicação incompreensível aos humanos; empresa pede regulação imediata de laboratórios de IA que desenvolvem modelos perigosos.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "resumo": "Empresa Concept levantou US$ 18 milhões para desenvolver treinamento de agentes de IA com compreensão de missão empresarial, objetivos e papéis organizacionais.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Nvidia took Enron's place on the S&P 500",
+      "resumo": "Nvidia ocupou historicamente a posição que antes era de Enron no índice S&P 500, marcando uma coincidência notável entre as duas empresas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Microsoft admite que Windows 11 exige mais RAM do que deveria",
+      "resumo": "Microsoft reconheceu que Windows 11 requer mais memória RAM que o adequado, forçando clientes a adquirir hardware mais potente e caro; empresa promete mudanças futuras.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/microsoft-admite-que-windows-11-exige-mais-ram-do-que-deveria/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "IA nas empresas eleva expectativas de produtividade",
+      "resumo": "Pesquisa com profissionais de marketing revelou que uso de IA e automação nem sempre reduz carga de trabalho, podendo elevar as expectativas de entrega e produtividade.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81596/ia-nas-empresas-eleva-expectativas-de-produtividade/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Novo pacote fiscal deve afetar 537 mil produtores rurais no Brasil",
+      "resumo": "Pacote fiscal do governo federal impactará 537 mil produtores rurais (55% dos que declaram IR), segundo projeção da CNA; medidas afetarão principalmente setor agropecuário.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "INSS divulga calendário de pagamentos de benefícios de 2027",
+      "resumo": "Ministério da Previdência Social divulgou cronograma de pagamentos do INSS para 2027; aposentados com piso nacional receberão entre 25 de janeiro e 5 de fevereiro.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Carf mantém IRPJ e CSLL sobre descontos na recuperação judicial",
+      "resumo": "Carf manteve incidência de IRPJ e CSLL sobre deságios em recuperação judicial, afastando apenas PIS e Cofins; regra de exclusão das contribuições será revogada em 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81609/carf-mantem-irpj-e-csll-sobre-descontos-na-recuperacao-judicial/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Goiás libera parcelamento do IPVA atrasado sem esperar 90 dias",
+      "resumo": "Novo decreto de Goiás permite parcelar débitos do IPVA em até seis vezes a partir do dia seguinte ao vencimento, sem alterar multas por atraso.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81617/goias-libera-parcelamento-do-ipva-atrasado-sem-esperar-90-dias/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Cripto",
+      "titulo": "Dinheiro digital: 5 forças que transformarão as finanças até 2030",
+      "resumo": "Análise aponta que moeda digital, stablecoins, CBDCs e inteligência artificial transformarão pagamentos, câmbio e serviços financeiros até 2030.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81608/dinheiro-digital-5-forcas-que-transformarao-as-financas-ate-2030/",
+      "idioma_original": "pt"
+    }
+  ]
+}
