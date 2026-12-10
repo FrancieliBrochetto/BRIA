@@ -1,0 +1,149 @@
+{
+  "data": "2026-12-10",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança Gemini Minis com agentes de IA personalizáveis",
+      "resumo": "Google apresenta Gemini Minis, assistentes de IA que podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas do Google Workspace. Os agentes são personalizáveis e integram-se ao fluxo de trabalho.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Microsoft cancela migração forçada para Novo Outlook em 2027",
+      "resumo": "Microsoft desistiu da ativação automática do Novo Outlook prevista para março de 2027. Outlook Clássico permanece como opção, dando aos usuários liberdade de escolha.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/microsoft-desiste-de-migracao-forcada-para-o-novo-outlook-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Nvidia admite riscos de sanções dos EUA por vendas de chips a Taiwan",
+      "resumo": "Nvidia reconheceu em relatório oficial risco de punições americanas por envio de chips a Taiwan e admitiu falhas em controles internos que poderiam afetar demonstrações financeiras futuras.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/09/pro/nvidia-admite-risco-de-punicoes-dos-eua-por-envio-de-chips-a-taiwan/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Nvidia reduz salário do CEO Jensen Huang para $1 e entrega relatório atrasado",
+      "resumo": "Nvidia reportou atraso em documentação oficial e fixou salário de Jensen Huang em $1 para o restante do ano fiscal. Empresa menciona apurações da SEC, Departamento de Justiça e Departamento de Comércio.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Startup Foil ajuda empresas a distinguir bots confiáveis de maliciosos",
+      "resumo": "Ex-executivo de produto do X lança Foil, startup focada em infraestrutura de confiança que identifica bots bons e ruins conforme agentes de IA se integram ao cotidiano digital.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Startup de descoberta de fármacos Valkai atinge avaliação de $1,5 bilhão",
+      "resumo": "Valkai, liderada por Vignesh Rajendran, levanta Series B com apoio de Sequoia, Index e a16z, atingindo valuation de $1,5 bilhão. Startup de dois anos usa IA para descoberta de medicamentos.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "World Mechanics levanta $30 milhões para entender IA em robótica",
+      "resumo": "Lab de pesquisa World Mechanics recebe $30 milhões para investigar como redes neurais e IA generativa entendem o mundo físico aplicado a robôs.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Apple precisa repensar iOS para era da IA, aponta crítico",
+      "resumo": "Analista Stratechery argumenta que posição de software da Apple em relação à IA é mais crítica que reconhecido e que iOS precisa ser redesenhado para integrar IA adequadamente.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Senado aprova alíquota de 10,5% para novo tributo sobre consumo em 2027",
+      "resumo": "Senado aprovou alíquota de 10,5% para Contribuição sobre Bens e Serviços (CBS) em 2027, reduzindo em 0,8 ponto percentual a proposta do TCU. Tributo integra reforma fiscal do governo.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Câmara discute aumento de impostos sobre big techs com potencial de R$ 58,1 bi até 2030",
+      "resumo": "Câmara analisa projeto que cria imposto de 5% sobre big techs, com ganhos estimados de R$ 13,7 bilhões em 2027 e até R$ 58,1 bilhões até 2030. Urgência foi aprovada na terça.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Senado discute PEC que reduz emendas parlamentares e corta R$ 78,4 bi em gastos públicos",
+      "resumo": "Senado vota PEC do novo pacote fiscal que prevê cortes de emendas parlamentares e redução de gastos públicos. Impacto estimado de R$ 78,4 bilhões em despesas para 2027.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Nota Fiscal",
+      "titulo": "NF-e sofrerá mudanças em 3 etapas na Reforma Tributária a partir de dezembro",
+      "resumo": "Validações da NF-e serão atualizadas a partir de dezembro de 2026 em três etapas conforme Reforma Tributária avança. Empresas devem realizar testes recomendados para adaptação.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81652/nf-e-na-reforma-tributaria-mudancas-em-3-etapas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Reforma tributária pode reduzir crimes ligados ao ICMS",
+      "resumo": "Casos de crimes tributários relacionados ao não recolhimento de ICMS em Mato Grosso indicam que reforma tributária pode contribuir para redução desse tipo de fraude.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81639/reforma-tributaria-pode-reduzir-crimes-ligados-ao-icms/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Senado aprova regulação de streaming com cota de conteúdo nacional e contribuição de até 3%",
+      "resumo": "Senado aprovou regulação de serviços de streaming no Brasil com obrigação de cota mínima de produções nacionais e contribuição de até 3% das plataformas. Texto segue para sanção presidencial.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Encerramento contábil: 4 cuidados para evitar surpresas em 2027",
+      "resumo": "Contadores devem revisar inconsistências, verificar tributos e preparar empresa para próximo exercício no fechamento contábil de 2026 para evitar problemas futuros.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81620/fechamento-contabil-4-cuidados-para-evitar-surpresas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "IA transforma consultorias de RH e redesenha futuro do trabalho",
+      "resumo": "Consultorias de RH podem combinar profissionais humanos com automação e agentes de IA para redesenhar processos de trabalho, otimizando gestão de pessoas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81645/ia-transforma-consultorias-de-rh-e-o-futuro-do-trabalho/",
+      "idioma_original": "pt"
+    }
+  ]
+}
