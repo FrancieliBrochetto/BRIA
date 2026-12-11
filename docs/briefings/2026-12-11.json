@@ -1,0 +1,131 @@
+{
+  "data": "2026-12-11",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Windows 11 recebe atualização de dezembro com melhorias no Explorador de Arquivos",
+      "resumo": "Microsoft lançou Patch Tuesday de dezembro para Windows 11 26H2 e 25H2. Atualização traz avanços no Explorador de Arquivos, Windows Hello e função Executar. Melhorias focam na experiência do usuário e segurança.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/windows-11-confira-as-principais-novidades-da-atualizacao-de-dezembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Gemini no Chrome agora aplica automaticamente habilidades de IA salvas",
+      "resumo": "Chrome permite que o Gemini aplique automaticamente skills pré-configuradas. Usuários podem criar skills via chat com o Gemini e adicionar arquivos de referência. Nova funcionalidade simplifica uso de IA integrada no navegador.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Engenheiro do Google renuncia criticando 'ritmo imprudente' de desenvolvimento de IA",
+      "resumo": "Jeff Klingner deixou o Google após 14 anos criticando o ritmo acelerado de desenvolvimento de IA. Engenheiro questionou mudança de postura da empresa sobre armas de IA. Desligamento reforça debates internos sobre ética em desenvolvimento de IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Agente de IA Instinct chega ao Google Messages com suporte a RCS",
+      "resumo": "Instinct expandiu sua presença através de parceria com Google para integração no Google Messages via RCS. Usuários podem interagir com o assistente sem baixar novo app. Integração simplifica acesso a IA em mensageria padrão.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "YouTube lança seção dedicada para livros e conteúdo literário",
+      "resumo": "YouTube criou nova página centralizada para livros com recomendações, resenhas, clubes de leitura, audiolivros e listas. Seção integra conteúdo literário em único espaço. Expansão reflete estratégia da plataforma em diversificar categorias.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/youtube-agora-tem-uma-secao-para-livros/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "Juiz dos EUA determina mudança na classificação etária do TikTok",
+      "resumo": "Juiz do Texas determinou que TikTok não pode mais se declarar apropriado para usuários a partir dos 13 anos. Decisão altera classificação etária da plataforma. Mudança reflete preocupações regulatórias com segurança de menores.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/10/internet-e-redes-sociais/juiz-dos-eua-determina-mudanca-na-classificacao-etaria-do-tiktok/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Ações da Nvidia cedem ganhos do 'Huang bump' em menos de 3 semanas",
+      "resumo": "Nvidia cedeu praticamente todos os ganhos obtidos após visita de Jensen Huang em 23 de novembro. Ações caíram em apenas três semanas. Movimento reflete volatilidade do mercado de chips após euforia inicial.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "CEO Jensen Huang apresenta ao Congresso plano para frear desvio de chips Nvidia",
+      "resumo": "Jensen Huang compareceu ao Congresso pela terceira vez neste mês para apresentar plano de combate ao desvio de chips Nvidia. Medidas visam controlar mercado paralelo de processadores. Iniciativa reflete preocupações com segurança nacional.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Itaú Unibanco recebe aprovação nos EUA e aguarda último aval do Federal Reserve",
+      "resumo": "Itaú Unibanco recebeu aprovação da FDIC (agência reguladora dos EUA) para constituir banco no país. Maior banco privado da América Latina aguarda autorização do Federal Reserve para operar. Aprovação representa passo importante para expansão internacional.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Reforma Tributária: advogados, saúde e educação terão alíquotas reduzidas em 2027",
+      "resumo": "Advogados, contabilistas, serviços de saúde, educação e produtos da cesta básica receberão redução de alíquotas na CBS em 2027. Descontos refletem política de inclusão social e profissional. Regras e percentuais já foram definidos pelo governo.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81696/reforma-tributaria-veja-quem-tera-aliquotas-reduzidas-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo",
+      "resumo": "Câmara aprovou em primeiro turno a PEC do ajuste fiscal com 356 votos a favor, 116 contra e 3 abstenções. Segundo turno ocorre sexta-feira (11). PEC pode levar a economia de cerca de R$ 70 bilhões em 2027.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Nova lei muda cálculo do ITR para imóveis rurais afetados por calamidades",
+      "resumo": "Lei aprovada permite que imóveis rurais afetados por perdas de safras sejam considerados utilizados no cálculo do ITR. Medida beneficia produtores em situação de calamidade. Regra facilita reembolso fiscal para área rural.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81690/nova-lei-muda-calculo-do-itr-em-calamidades/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Câmara aprova isenções fiscais para Copa Feminina 2027",
+      "resumo": "PL 5.742/2026 aprovado pela Câmara prevê benefícios tributários para Copa Feminina 2027. Empresas precisam se habilitar previamente na Receita e comprovar vínculo com evento. Incentivo fiscal visa promover o esporte feminino.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81695/copa-feminina-2027-camara-aprova-isencoes-fiscais/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Automação",
+      "titulo": "IA nas empresas exige transformação cultural e capacitação de profissionais",
+      "resumo": "Executivos apontam que adoção de IA nas empresas depende de transformação cultural, capacitação de profissionais e atuação estratégica de RH. Implementação vai além de ferramentas técnicas. Mudança organizacional é essencial para sucesso.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81666/ia-nas-empresas-exige-transformacao-cultural/",
+      "idioma_original": "pt"
+    }
+  ]
+}
