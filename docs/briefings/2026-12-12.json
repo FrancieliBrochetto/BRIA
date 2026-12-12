@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-12",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Anthropic adia treinamento de IA por riscos de segurança",
+      "resumo": "A Anthropic pausou o treinamento de modelos de IA por seis semanas após identificar riscos de segurança. A empresa planeja implementar melhorias para evitar acessos não autorizados à tecnologia.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/11/inteligencia-artificial/anthropic-adia-treinamento-de-ia-apos-identificar-riscos-de-seguranca/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI aposta em novo modelo GPT-6.3 Astra após perdas",
+      "resumo": "A OpenAI enfrenta queda de receita com o fracasso do GPT-6.2 e concentra esforços no modelo recém-lançado GPT-6.3 Astra para recuperar expansão.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/11/pro/openai-perde-receita-apos-fracasso-do-gpt-6-2-e-aposta-tudo-em-novo-modelo/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Startup Hyprlabs lança robô de entrega com formato adaptável",
+      "resumo": "Co-fundada por Tim Kentley-Klay (ex-Zoox), a Hyprlabs apresenta robô de entrega com capacidade de mudar de forma. O modelo de negócio elimina taxas de entrega para clientes.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Python",
+      "titulo": "Falha crítica em servidores Windows permite acesso persistente a hackers",
+      "resumo": "Vulnerabilidade em servidores Windows permite que invasores mantenham acesso mesmo após atualizações de segurança. Falha possibilita roubo de credenciais e instalação de malware, ransomware e mineradores.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/11/seguranca/hackers-mantem-acesso-a-servidores-windows-mesmo-apos-atualizacao/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "SPED",
+      "titulo": "Dirbi 2027 incorpora 38 novos itens obrigatórios a partir de janeiro",
+      "resumo": "A Declaração de Imposto de Renda da Pessoa Jurídica (Dirbi) para 2027 inclui 38 novos itens, abrangendo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Split payment será opcional em 2027; prepare sistemas",
+      "resumo": "O split payment poderá ser utilizado de forma opcional a partir de 2027. Empresas devem antecipadamente ajustar sistemas, realizar simulações e revisar decisões sobre capital de giro.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Congresso aprova Cide Digital de 5% para big techs",
+      "resumo": "Congresso promulgou PEC que congela gastos e aprovou novo tributo para big techs de 5% sobre receita, com alíquota reduzida a 1,25% para empresas que usam inteligência artificial.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "PIS/Cofins e Cide sobre combustíveis seguem reduzidos até dezembro",
+      "resumo": "Decreto 13.200/2026 estende até 31 de dezembro a redução de PIS/Cofins e Cide sobre gasolina e etanol, mantendo subvenção ao etanol.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81734/gasolina-e-etanol-seguem-com-tributos-federais-reduzidos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "SPED",
+      "titulo": "Mato Grosso do Sul dispensa multa por EFD atrasada até 15 de dezembro",
+      "resumo": "Refis 2026 de MS permite regularizar EFD e outras obrigações fiscais sem multa por atraso, conforme decreto que estabelece prazo de entrega.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "MS lança Refis 2026 com descontos de até 90% em multas",
+      "resumo": "Programa de regularização de débitos de ICMS e ITCD em Mato Grosso do Sul oferece descontos de até 90% em multas e juros, com parcelamento em até 60 vezes.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81739/ms-sanciona-refis-2026-para-icms-e-itcd/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "FIIs",
+      "titulo": "FIIs sob pressão com nova taxação; economistas veem recessão à vista",
+      "resumo": "Fundos imobiliários enfrentam impacto da nova taxação prevista. Analistas de gestoras avaliam efeitos da medida enquanto Bolsa e câmbio seguem sob pressão.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-imoveis-stock-pickers/",
+      "idioma_original": "pt"
+    }
+  ]
+}
