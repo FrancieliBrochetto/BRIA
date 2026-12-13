@@ -1,0 +1,95 @@
+{
+  "data": "2026-12-13",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI apresenta soluções para problemas matemáticos sem solução conhecida",
+      "resumo": "Modelo interno da OpenAI demonstrou respostas para aproximadamente 12 problemas matemáticos complexos, incluindo a Conjectura de Schanuel e a Hipótese de Riemann estendida. A iniciativa marca avanço significativo na capacidade de IA para resolver questões abertas em matemática.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/12/inteligencia-artificial/openai-apresenta-respostas-para-problemas-matematicos-sem-solucao/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Ex-funcionários de OpenAI e Anthropic buscam legislação para frear desenvolvimento de IA",
+      "resumo": "Antigos membros das equipes de segurança de OpenAI e Anthropic pressionam legisladores para aprovar medidas que desacelerem o desenvolvimento de IA de fronteira. Os ex-funcionários citam preocupações de que pressões competitivas nas empresas comprometem esforços de segurança em IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança novo modelo Banana com foco em edição de conteúdo",
+      "resumo": "Google apresenta a versão Nano Banana 3 com recursos avançados de edição como recurso principal. O modelo integra funcionalidades para processamento e manipulação de conteúdo visual.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/google-new-banana-brings-editing-to-the-forefront",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI enfrenta desaceleração significativa na receita",
+      "resumo": "OpenAI não atingiu a maioria de suas metas de receita em novembro, sinalizando desaceleração no crescimento financeiro. A empresa enfrenta pressões competitivas no mercado de IA generativa.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Ex-fundador da Zoox cria robô de entrega com forma adaptável",
+      "resumo": "Tim Kentley-Klay, co-fundador da Zoox, lançou Hyprlabs com um robô de entrega modular que muda de forma. A startup propõe modelo de negócio sem taxas de entrega para clientes.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "NSA implementa controle discreto sobre desenvolvimento de IA de fronteira",
+      "resumo": "Agência de segurança dos EUA adota medidas para frear avanço de tecnologias de IA de ponta, buscando equilibrio entre inovação e segurança nacional. As ações ocorrem em contexto de debate sobre regulamentação de IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Nota Fiscal",
+      "titulo": "Guia prático: como pagar prestadores PJ com nota fiscal e retenções",
+      "resumo": "Tutorial sobre o processo de pagamento a prestadores de serviço PJ, incluindo conferência de nota fiscal, cálculo de retenções e valor líquido. Orienta sobre prazos e procedimentos administrativos.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Apenas 12% das empresas finalizaram análise de impacto financeiro da Reforma Tributária",
+      "resumo": "Levantamento aponta que menos de 12% das organizações concluíram avaliação de impactos da Reforma Tributária. Contratos, créditos e sistemas estão entre as prioridades de adequação para as empresas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Split payment será opcional em 2027; empresas devem preparar sistemas",
+      "resumo": "Implementação do split payment para 2027 será opcional. Recomendação para que organizações antecipem ajustes de sistemas, simulações de impacto e decisões sobre capital de giro.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "13º salário de afastados pelo INSS: divisão de responsabilidade entre empresa e INSS",
+      "resumo": "Empresa e INSS compartilham pagamento do 13º conforme período trabalhado e tempo de afastamento do colaborador. Esclarecimento sobre as regras de divisão de responsabilidade.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81701/13o-de-afastados-pelo-inss-quem-paga-o-beneficio/",
+      "idioma_original": "pt"
+    }
+  ]
+}
