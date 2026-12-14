@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-14",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Usuários do Claude pedem mais segurança em IA",
+      "resumo": "Anthropic entrevistou 490 mil usuários do Claude sobre o impacto da IA em suas vidas. A maior demanda identificada foi por medidas de segurança aprimoradas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Agentes de IA assumem operações durante recesso empresarial",
+      "resumo": "Soluções autônomas mantêm triagem de chamados, faturamento e emissão de relatórios em funcionamento contínuo enquanto equipes reduzem ritmo entre dezembro e janeiro.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81725/agentes-de-ia-assumem-rotinas-operacionais-durante-o-recesso/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Pesquisa: videogames como Tetris podem bloquear ciberataques com IA",
+      "resumo": "Pesquisadores identificaram que videogames podem servir como ferramenta para combater ataques cibernéticos potencializados por inteligência artificial.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Microsoft pede que Congresso acelere regulamentação de IA",
+      "resumo": "Presidente da Microsoft defende salvaguardas legais para dar confiança aos americanos de que IA pode ser uma força positiva.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Dario Amodei da Anthropic é Personalidade do Ano da TIME",
+      "resumo": "CEO da Anthropic recebe reconhecimento da revista TIME como personalidade do ano.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "Escala 6x1 é abolida: empresas têm prazo até 15 de janeiro",
+      "resumo": "Organizações devem atualizar jornadas dos empregados no eSocial até 15 de janeiro de 2027 para adequação à nova legislação.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81706/escala-6x1-acaba-empresas-tem-prazo-para-se-adequar/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Nota Fiscal",
+      "titulo": "Como pagar prestadores PJ: checklist de nota fiscal e impostos",
+      "resumo": "Guia prático sobre conferência de nota fiscal, cálculo de retenções, valor líquido e prazos de pagamento para prestadores de serviços PJ.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Negociações sindicais sobre IA: o que sindicatos podem reivindicar",
+      "resumo": "Uso de inteligência artificial nas empresas amplia debate sobre transparência de algoritmos, revisão humana de decisões e requalificação profissional.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81726/ia-no-trabalho-o-que-sindicatos-podem-negociar/",
+      "idioma_original": "pt"
+    }
+  ]
+}
