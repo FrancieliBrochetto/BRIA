@@ -3,63 +3,126 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "OpenAI lança Skydive com controle de computador por voz",
-      "resumo": "OpenAI apresenta Skydive, ferramenta que permite controlar o computador por comandos de voz diretos aos modelos da empresa. A tecnologia oferece interação em alta velocidade sem necessidade de digitação.",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI lança Skydive para controle de computador por voz",
+      "resumo": "Ferramenta Skydive permite controlar o computador através de comandos de voz diretos aos modelos da OpenAI. Oferece interface de alta velocidade para automação de tarefas sem necessidade de digitação.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Dario Amodei da Anthropic é Pessoa do Ano segundo TIME",
+      "resumo": "CEO da Anthropic foi escolhido como Pessoa do Ano pela revista TIME. Reconhecimento destaca a importância da liderança na indústria de inteligência artificial.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Nvidia suspende envio de chips de IA autorizados aos EUA para a China",
+      "resumo": "Nvidia suspendeu o envio de chips de IA previamente autorizados pelos EUA para o mercado chinês. Decisão ocorre em meio a pressões políticas e visa atender novas restrições à transferência de tecnologia.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/15/pro/nvidia-suspende-envio-de-chips-de-ia-autorizados-pelos-eua-a-china/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Perplexity levanta investimento de US$ 35 bilhões com participação da Nvidia",
+      "resumo": "Plataforma de IA Perplexity alcança avaliação de US$ 35 bilhões em rodada de investimento. Nvidia participou da rodada, reforçando posicionamento da empresa no setor de IA empresarial.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Kara levanta US$ 8,2 milhões para resfriar chips de IA com diamantes lab-grown",
+      "resumo": "Startup Kara arrecada capital para tecnologia inovadora de resfriamento de chips de IA usando diamantes cultivados em laboratório. Solução busca resolver gargalo crítico de dissipação térmica na indústria.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
       "subtema": "Gemini",
-      "titulo": "Samsung registra marca \"Z Flex\" para possível smartphone com tela enrolável",
-      "resumo": "Samsung obtém registro da marca \"Z Flex\" em quatro mercados, incluindo proteção para smartphones. O movimento reacende esperança por um dispositivo com tela flexível e enrolável.",
+      "titulo": "Samsung registra marca 'Z Flex' e reacende expectativa por celular com tela enrolável",
+      "resumo": "Samsung registra nome 'Z Flex' em múltiplos mercados para linha de smartphones. Movimento indica preparação para lançamento de dispositivo inovador com tela flexível enrolável.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/noticias/samsung-registra-nome-z-flex-e-reacende-expectativa-por-celular-de-tela-enrolavel/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Perplexity levanta investimento de Nvidia com avaliação de US$ 35 bilhões",
-      "resumo": "Perplexity recebe aporte da Nvidia e atinge avaliação de US$ 35 bilhões. A rodada de investimento reflete o sucesso da estratégia de expansão para IA empresarial.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Oracle afirma estar totalmente financiada para expansão de IA até 2030",
-      "resumo": "Oracle declara que possui financiamento completo para seu programa de expansão em inteligência artificial até 2030. Movimento reforça confiança da empresa em sua estratégia de investimento em IA.",
+      "titulo": "Oracle afirma estar 'totalmente financiado' até 2030 para expansão de IA",
+      "resumo": "Oracle declara ter recursos suficientes para investimentos em IA e infraestrutura até 2030. Pronunciamento reafirma compromisso da empresa com o crescimento da inteligência artificial apesar de ceticismo do mercado.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "idioma_original": "en"
     },
     {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Apple adia lançamento de Siri Recap e Live Rewind em atualização de software",
-      "resumo": "Apple atrasa o lançamento das funcionalidades Siri Recap e Live Rewind em sua última atualização de software. A empresa continua refinando recursos de Audio Intelligence enquanto expande ferramentas de IA no Siri.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "idioma_original": "en"
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Banco Pine aprova aquisição de até 10 milhões de ações em tesouraria",
+      "resumo": "Conselho de Administração do Banco Pine aprovou programa de recompra de até 10 milhões de ações ordinárias. Papéis adquiridos ficarão em tesouraria para eventual venda ou cancelamento.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/banco-pine-pine4-pine3-aprovou-a-aquisicao-de-ate-10-milhoes-de-acoes/",
+      "idioma_original": "pt"
     },
     {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Startup Kara arrecada US$ 8,2 milhões para resfriar chips de IA com diamantes",
-      "resumo": "Kara levanta US$ 8,2 milhões para desenvolver tecnologia de resfriamento de chips de IA usando diamantes cultivados em laboratório. O resfriamento eficiente é um dos principais desafios do setor.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "idioma_original": "en"
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "M. Dias Branco conclui aquisição de 80% da Grespan Pães Congelados por R$ 208,4 mi",
+      "resumo": "Empresa M. Dias Branco (MDIA3) finalizou compra de 80% da Grespan Pães Congelados. Operação, orçada em R$ 208,4 milhões, expande portfólio de produtos congelados da companhia.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/m-dias-branco-mdia3-conclui-aquisicao-de-80-da-grespan-paes-congelados/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Petrobras recebe R$ 9,7 bilhões de programas de subvenção ao diesel e gasolina",
+      "resumo": "Petrobras recebeu R$ 9,7 bilhões em recursos de programas de subvenção governamental para combustíveis. Montante inclui R$ 1,078 bilhão destinado à gasolina referente a períodos específicos de 2026.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-97-bilhoes-de-programas-de-subvencao-ao-diesel-e-gasolina/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Banco Central aponta elevação nas estimativas de inflação e pressão nos juros",
+      "resumo": "Banco Central informou que expectativas de inflação aumentaram e permaneceram acima da meta nos horizontes mais longos. Autoridade monetária reafirma necessidade de firmeza na condução da política de juros.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "IGP-10 desacelera para 0,65% em dezembro, fechando 2026 com alta de 6,27%",
+      "resumo": "Índice Geral de Preços ao Produtor (IGP-10) desacelerou em dezembro com inflação de 0,65%. Ano de 2026 fecha com acumulado de 6,27%, refletindo menor pressão em preços de suínos, leite e laranja.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/igp-10-desacelera-para-065-em-dezembro-e-fecha-ano-em-alta-de-627-diz-fgv/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Rombo do BRB (Banco de Brasília) chega a R$ 30 bilhões, inviabilizando federalização",
+      "resumo": "BRB acumula deficit de aproximadamente R$ 30 bilhões, segundo fontes do governo. Valor impossibilita absorção pela Caixa Econômica Federal e complica solução de federalização da instituição.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml",
+      "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "Reforma Tributária exige modernização urgente dos sistemas de empresas",
-      "resumo": "Empresas precisam modernizar sistemas, integrar dados e automatizar processos para se preparar para a Reforma Tributária, cuja transição está prevista para 2027. Implementação de novas regras será fundamental.",
+      "titulo": "Reforma Tributária exige modernização de sistemas das empresas até 2027",
+      "resumo": "Reforma Tributária demanda que empresas modernizem infraestrutura de TI, integrem dados e automatizem processos. Transição está marcada para 2027 com novas regras de tributação.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
       "idioma_original": "pt"
@@ -67,46 +130,19 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "CARF mantém cobrança de IRPF sobre valores recebidos do exterior",
-      "resumo": "Conselho Administrativo de Recursos Fiscais (CARF) mantém decisão de cobrança de Imposto de Renda Pessoa Física sobre valores do exterior em casos de devolução de capital entre empresas em paraísos fiscais.",
+      "titulo": "CARF mantém cobrança de IRPF sobre valores do exterior em devolução de capital",
+      "resumo": "Conselho Administrativo de Recursos Fiscais (CARF) confirmou exigência de IRPF em devoluções de capital entre empresas em paraísos fiscais. Decisão afeta cobrança de carnê-leão sobre essas operações.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81781/carf-mantem-cobranca-de-irpf-sobre-valores-do-exterior/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Inflação",
-      "titulo": "IPCA sobe 0,36% em novembro com pressão dos alimentos",
-      "resumo": "Índice de Preços ao Consumidor Amplo (IPCA) acelera e fecha novembro com alta de 0,36%. Inflação acumula 4,82% em 12 meses, com alimentos como tomate, carnes e cebola entre os principais responsáveis.",
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "IPCA sobe 0,36% em novembro com pressão de alimentos",
+      "resumo": "Inflação oficial acelerou em novembro com alta de 0,36%, acumulando 4,82% em 12 meses. Tomate, carnes e cebola lideraram altas no mês.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81785/ipca-sobe-0-36-em-novembro-com-pressao-dos-alimentos/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Empresas brasileiras enfrentam R$ 550 bilhões em dívidas até 2028",
-      "resumo": "Juros elevados e crédito seletivo dificultam o refinanciamento de dívidas corporativas. Empresas brasileiras acumulam R$ 550 bilhões em obrigações vencidas até 2028.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "FIIs",
-      "titulo": "Comissão eleva receita do Orçamento de 2027 em R$ 15,1 bilhões após pacote fiscal",
-      "resumo": "Comissão aumenta projeção de receita do Orçamento de 2027 em R$ 15,1 bilhões após implementação do pacote fiscal do governo. Valor fica abaixo dos R$ 22 bilhões esperados com o projeto de lei.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Câmbio",
-      "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho",
-      "resumo": "Pesquisa MindMiners revela que 55% dos brasileiros encerram o mês sem dinheiro sobrando ou endividados. Levantamento incluiu 1.600 pessoas das classes A, B e C em todo o país.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+      "url_original": "https://www.contabeis.com.br/noticias/81785/ipca-sobe-036-em-novembro-com-pressao-dos-alimentos/",
       "idioma_original": "pt"
     }
   ]
