@@ -1,0 +1,113 @@
+{
+  "data": "2026-12-15",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "OpenAI lança Skydive com controle de computador por voz",
+      "resumo": "OpenAI apresenta Skydive, ferramenta que permite controlar o computador por comandos de voz diretos aos modelos da empresa. A tecnologia oferece interação em alta velocidade sem necessidade de digitação.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Samsung registra marca \"Z Flex\" para possível smartphone com tela enrolável",
+      "resumo": "Samsung obtém registro da marca \"Z Flex\" em quatro mercados, incluindo proteção para smartphones. O movimento reacende esperança por um dispositivo com tela flexível e enrolável.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/samsung-registra-nome-z-flex-e-reacende-expectativa-por-celular-de-tela-enrolavel/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Perplexity levanta investimento de Nvidia com avaliação de US$ 35 bilhões",
+      "resumo": "Perplexity recebe aporte da Nvidia e atinge avaliação de US$ 35 bilhões. A rodada de investimento reflete o sucesso da estratégia de expansão para IA empresarial.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Oracle afirma estar totalmente financiada para expansão de IA até 2030",
+      "resumo": "Oracle declara que possui financiamento completo para seu programa de expansão em inteligência artificial até 2030. Movimento reforça confiança da empresa em sua estratégia de investimento em IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Apple adia lançamento de Siri Recap e Live Rewind em atualização de software",
+      "resumo": "Apple atrasa o lançamento das funcionalidades Siri Recap e Live Rewind em sua última atualização de software. A empresa continua refinando recursos de Audio Intelligence enquanto expande ferramentas de IA no Siri.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Startup Kara arrecada US$ 8,2 milhões para resfriar chips de IA com diamantes",
+      "resumo": "Kara levanta US$ 8,2 milhões para desenvolver tecnologia de resfriamento de chips de IA usando diamantes cultivados em laboratório. O resfriamento eficiente é um dos principais desafios do setor.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Reforma Tributária exige modernização urgente dos sistemas de empresas",
+      "resumo": "Empresas precisam modernizar sistemas, integrar dados e automatizar processos para se preparar para a Reforma Tributária, cuja transição está prevista para 2027. Implementação de novas regras será fundamental.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "CARF mantém cobrança de IRPF sobre valores recebidos do exterior",
+      "resumo": "Conselho Administrativo de Recursos Fiscais (CARF) mantém decisão de cobrança de Imposto de Renda Pessoa Física sobre valores do exterior em casos de devolução de capital entre empresas em paraísos fiscais.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81781/carf-mantem-cobranca-de-irpf-sobre-valores-do-exterior/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Inflação",
+      "titulo": "IPCA sobe 0,36% em novembro com pressão dos alimentos",
+      "resumo": "Índice de Preços ao Consumidor Amplo (IPCA) acelera e fecha novembro com alta de 0,36%. Inflação acumula 4,82% em 12 meses, com alimentos como tomate, carnes e cebola entre os principais responsáveis.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81785/ipca-sobe-0-36-em-novembro-com-pressao-dos-alimentos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Empresas brasileiras enfrentam R$ 550 bilhões em dívidas até 2028",
+      "resumo": "Juros elevados e crédito seletivo dificultam o refinanciamento de dívidas corporativas. Empresas brasileiras acumulam R$ 550 bilhões em obrigações vencidas até 2028.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81791/empresas-enfrentam-r-550-bi-em-dividas-ate-2028/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "FIIs",
+      "titulo": "Comissão eleva receita do Orçamento de 2027 em R$ 15,1 bilhões após pacote fiscal",
+      "resumo": "Comissão aumenta projeção de receita do Orçamento de 2027 em R$ 15,1 bilhões após implementação do pacote fiscal do governo. Valor fica abaixo dos R$ 22 bilhões esperados com o projeto de lei.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho",
+      "resumo": "Pesquisa MindMiners revela que 55% dos brasileiros encerram o mês sem dinheiro sobrando ou endividados. Levantamento incluiu 1.600 pessoas das classes A, B e C em todo o país.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+      "idioma_original": "pt"
+    }
+  ]
+}
