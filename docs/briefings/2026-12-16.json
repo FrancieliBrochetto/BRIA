@@ -4,8 +4,8 @@
     {
       "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI Astra identifica escrita pelo movimento da mão",
-      "resumo": "Novo modelo da OpenAI consegue reconhecer texto apenas observando o movimento da mão do usuário. Capacidade foi anunciada em 11 de dezembro e gerou repercussão na internet.",
+      "titulo": "Astra consegue identificar escrita pelo movimento da mão",
+      "resumo": "Novo modelo da OpenAI identifica a escrita apenas observando o movimento da mão do usuário. Capacidade foi anunciada em 11 de dezembro e está gerando repercussão na internet.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
       "idioma_original": "pt"
@@ -21,18 +21,36 @@
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Nvidia lança Nemotron 3.5 Decision para tomada de decisões sem texto",
-      "resumo": "Modelo de IA com 8 bilhões de parâmetros de código aberto permite que desenvolvedores personalizem para diferentes aplicações. Sistema funciona sem necessidade de geração textual.",
+      "subtema": "IA Generativa",
+      "titulo": "Nvidia lança Nemotron 3.5 Decision para tomadas de decisão autônomas",
+      "resumo": "Modelo com 8 bilhões de parâmetros toma decisões sem gerar textos. Oferece pesos abertos para personalização por desenvolvedores em diferentes aplicações.",
       "fonte": "Olhar Digital",
       "url_original": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "OpenAI Skydive automatiza controle do computador por voz",
-      "resumo": "Nova ferramenta da OpenAI permite controlar o computador apenas com comandos de voz. Funcionalidade facilita automação de tarefas no desktop.",
+      "subtema": "IA Generativa",
+      "titulo": "Tetris pode impedir ataques cibernéticos impulsionados por IA",
+      "resumo": "Ferramenta incomum pode combater ciberataques automatizados por inteligência artificial. Estratégia usa distração de processos de IA para dificultar invasões.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Generativa",
+      "titulo": "EUA investem R$ 275 bilhões em infraestrutura de IA para uso militar",
+      "resumo": "Investimento prevê contratação de serviços de plataformas comerciais e construção de centros de dados protegidos. Objetivo é fortalecer capacidades militares em IA.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI Skydive executa tarefas no computador por comando de voz",
+      "resumo": "Nova ferramenta da OpenAI permite controlar computador através de instruções de voz. Automatiza fluxos de trabalho sem necessidade de digitação.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
@@ -40,80 +58,62 @@
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Dario Amodei da Anthropic é Personalidade do Ano segundo TIME",
-      "resumo": "CEO da Anthropic recebe reconhecimento da revista TIME como Personalidade do Ano. Destaque para liderança na desenvolvimento responsável de IA.",
+      "titulo": "Anthropic reconhece Dario Amodei como Personalidade do Ano pela TIME",
+      "resumo": "CEO da Anthropic recebe prêmio da revista TIME. Reconhecimento destaca contribuições para o desenvolvimento responsável de IA.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
+      "subtema": "IA Generativa",
       "titulo": "Goodfire, auditor de segurança da OpenAI, levanta US$ 200 milhões",
-      "resumo": "Empresa especializada em análise de segurança de IAs recebeu aporte de US$ 200 milhões em rodada de financiamento. Avaliação chega a US$ 2,1 bilhões.",
+      "resumo": "Startup fundada em 2024 recebe investimento em rodada que a valora em US$ 2,1 bilhões. Empresa foi contratada pela OpenAI para auditoria de modelos de IA.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Novo tipo de ciberataque visa agentes de codificação de IA",
-      "resumo": "Vírus altera arquivos de configuração lidos toda vez que agentes de IA iniciam uma sessão. Ataque representa ameaça emergente para sistemas de desenvolvimento assistido por IA.",
+      "subtema": "IA Generativa",
+      "titulo": "Novo tipo de ciberataque visa agentes de IA para programação",
+      "resumo": "Vírus altera arquivos de configuração lidos toda vez que agentes de IA iniciam uma sessão. Ataque representa ameaça emergente para sistemas de automação.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Tetris pode dificultar ataques cibernéticos impulsionados por IA",
-      "resumo": "Ferramenta inusitada pode ser usada como defesa contra ciberataques executados por sistemas de IA. Mecanismo explora limitações em como modelos de IA processam estímulos visuais.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "EUA pretendem investir US$ 55 bilhões em infraestrutura de IA militar",
-      "resumo": "Governo americano planeja aplicar recursos em serviços de plataformas comerciais e construção de centros de dados protegidos. Investimento visa fortalecer capacidades defensivas de IA.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Meta lança aplicativo Muse na Índia com suporte apenas para iOS",
-      "resumo": "Novo aplicativo da Meta chega ao mercado indiano em primeira fase exclusivamente para dispositivos Apple. Plataforma de criação visual se integra ao ecossistema Meta.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Allstate admite que ciberataque impulsionado por IA causou interrupção massiva",
-      "resumo": "Seguradora confessa que grande falha operacional foi resultado de ataque cibernético dirigido por sistemas de IA. Empresa ainda investiga escopo do incidente e diz não esperar impacto financeiro material.",
+      "subtema": "IA Generativa",
+      "titulo": "Allstate admite que outage massivo foi causado por ciberataques com IA",
+      "resumo": "Gigante de seguros revela que incidente foi impulsionado por ataques cibernéticos automatizados. Empresa descarta impacto financeiro material na investigação.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Gol sofre ataque cibernético; hacker acessa CPF de clientes",
-      "resumo": "Companhia aérea teve dados de CPF, reservas e contato de clientes expostos em incidente identificado em 10 de dezembro. Senhas e cartões de crédito não foram comprometidos.",
+      "subtema": "Segurança",
+      "titulo": "Gol sofre ataque cibernético; hackers acessam CPF de clientes",
+      "resumo": "Acesso não autorizado identificado em 10 de dezembro comprometeu CPF e dados de reserva e contato de passageiros. Senhas e cartões de crédito não foram afetados.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Cripto",
+      "titulo": "Senado aprova regras mais rígidas para plataformas de criptomoedas no Brasil",
+      "resumo": "Projeto endurece regulamentação de corretoras e plataformas de criptomoedas. Texto segue para sanção presidencial antes de virar lei.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
       "titulo": "Câmara conclui votação de projeto de ajuste fiscal com novas tributações",
-      "resumo": "Aprovado projeto incluindo Cide-Digital, aumento de CSLL para bancos e tributação de títulos e fundos. Medidas integram pacote fiscal do governo.",
+      "resumo": "Projeto inclui Cide-Digital, aumento de CSLL para bancos e tributação de títulos e fundos. Medida faz parte do pacote fiscal aprovado.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81828/ajuste-fiscal-camara-conclui-votacao-de-projeto/",
       "idioma_original": "pt"
@@ -121,8 +121,8 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Projeto amplia isenção do IR para idosos a partir dos 70 anos",
-      "resumo": "Proposta legislativa prevê aumento da faixa de isenção do Imposto de Renda para aposentados e pensionistas maiores de 70 anos. Medida busca beneficiar população idosa.",
+      "titulo": "Projeto amplia isenção do IR para idosos com 70 anos ou mais",
+      "resumo": "Proposta prevê aumento da faixa de isenção do Imposto de Renda para aposentados e pensionistas a partir dos 70 anos.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81827/ir-projeto-amplia-isencao-para-idosos/",
       "idioma_original": "pt"
@@ -130,19 +130,19 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Senado aprova regras mais rígidas para plataformas de criptomoedas no Brasil",
-      "resumo": "Projeto aprovado endurece normas para corretoras e plataformas de criptomoedas no país. Texto segue para sanção presidencial antes de virar lei.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+      "titulo": "CMO revisa orçamento 2027 incorporando receitas do pacote fiscal",
+      "resumo": "Orçamento aumenta em R$ 15,1 bilhões com inclusão de Cide-Digital, aumento da CSLL de bancos e tributação de investimentos.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81823/cmo-eleva-em-r-15-1-bi-receita-prevista-para-2027/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "CMO revisa orçamento 2027 e eleva receita prevista em R$ 15,1 bilhões",
-      "resumo": "Revisão orçamentária incorpora receitas de medidas fiscais incluindo Cide-Digital, aumento de CSLL e tributação de investimentos. Novas arrecadações fortalecem previsões de receita.",
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "ISS-TP 2027: autônomos de Porto Alegre têm desconto de 5%",
+      "resumo": "Prefeitura oferece 5% de desconto no pagamento à vista até 5 de janeiro. Tributo também pode ser parcelado em até 12 vezes.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81823/cmo-eleva-em-r-15-1-bi-receita-prevista-para-2027/",
+      "url_original": "https://www.contabeis.com.br/noticias/81824/iss-tp-2027-autonomos-de-porto-alegre-tem-desconto/",
       "idioma_original": "pt"
     }
   ]
