@@ -3,36 +3,18 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "OpenAI Skydive permite controlar computador por voz",
-      "resumo": "OpenAI lançou Skydive, agente de IA que executa tarefas no computador através de comandos de voz. Funcionalidade permite automação de processos sem necessidade de digitação.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
-      "idioma_original": "en"
+      "subtema": "Gemini",
+      "titulo": "Google lança Gemini Titanium, IA especializada em cibersegurança",
+      "resumo": "Modelo identificou mais de 100 vulnerabilidades de segurança em apenas 48 horas. Acesso será restrito a empresas e especialistas aprovados pelo Google.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/",
+      "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Claude lança widgets personalizados para iPhone e Android",
-      "resumo": "Claude permite criar widgets personalizados em smartphones que consultam a IA diretamente. Recurso em beta para assinantes Pro, Max e Ultra, com consumo de cota do plano.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Gemini",
-      "titulo": "Google lança Gemini Titanium para cibersegurança com acesso restrito",
-      "resumo": "Google apresentou Gemini Titanium, IA especializada em cibersegurança que identificou mais de 100 falhas desconhecidas em 48 horas. Acesso limitado para pesquisadores selecionados.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Meta libera modo de voz do Muse em português para brasileiros",
-      "resumo": "Meta ativa modo de voz do agente de IA Muse com 20 opções de voz em português. Permite conversas em tempo real para executar tarefas em segundo plano.",
+      "titulo": "Meta libera modo de voz do Muse para brasileiros",
+      "resumo": "Agente de IA da Meta ganha conversa em tempo real com 20 opções de voz em português. Permite fazer pedidos e executar tarefas em segundo plano.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
       "idioma_original": "pt"
@@ -40,35 +22,17 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Google oferece IA Nano para processamento de música",
-      "resumo": "Google lançou modelo de IA Nano especializado em música, permitindo processamento local e eficiente. Reduz dependência de requisições à nuvem.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Cognition adquire Zellic para expandir ofertas de cibersegurança",
-      "resumo": "Cognition, criadora do agente de código Devin, adquiriu Zellic em sua segunda aquisição em cibersegurança em dois meses. Reforça portfólio de soluções de segurança com IA.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "idioma_original": "en"
+      "titulo": "Google exibe anúncios nos resumos de IA no Brasil",
+      "resumo": "Publicidade passa a integrar os resumos de IA e Modo IA da Busca, com links patrocinados e produtos do Shopping inseridos nas respostas.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil/",
+      "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Cyera levanta US$ 1 bilhão em rodada de financiamento",
-      "resumo": "Cyera, startup de cibersegurança focada em segurança de agentes de IA, foi avaliada em US$ 20 bilhões. Plataforma monitora e aprova comportamento de agentes automatizados.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Gemini",
-      "titulo": "Google permitirá escolas desativarem IA em buscas após acordo de US$ 1 bi com FTC",
-      "resumo": "Google pagará US$ 1 bilhão e permitirá que escolas e pais desativem o modo de IA no Google Search. Encerra caso junto à Comissão Federal de Comércio dos EUA.",
+      "titulo": "Google paga US$ 1 bilhão; escolas dos EUA podem fazer buscas sem IA",
+      "resumo": "Acordo com FTC permite que pais e escolas desativem o modo de inteligência artificial na busca do Google. Encerra caso sobre práticas do sistema.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
       "idioma_original": "pt"
@@ -76,64 +40,91 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Quatro estados americanos processam gigantes de IA por falta de supervisão independente",
-      "resumo": "Estados dos EUA abrem ação judicial contra empresas de IA para interromper desenvolvimento de modelos de alto risco. Exigem verificação de segurança por entidades independentes antes do lançamento.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/quatro-estados-dos-eua-processam-gigantes-da-ia-e-pedem-supervisao-independente/",
-      "idioma_original": "pt"
+      "titulo": "Cyera levanta US$ 1 bilhão em funding para segurança de agentes de IA",
+      "resumo": "Startup de cibersegurança focada em monitorar e aprovar comportamento de agentes de IA atinge avaliação de US$ 20 bilhões.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "idioma_original": "en"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "STF marca julgamento sobre cronograma da reforma tributária para 17 de dezembro",
-      "resumo": "Ministro Toffoli marcou julgamento sobre implementação da reforma tributária. Cronograma deve entrar em vigor em 1º de janeiro caso não seja adiado.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/",
+      "subtema": "Leis Novas",
+      "titulo": "Senado aprova projeto que cria regras para big techs no Brasil",
+      "resumo": "Projeto amplia poderes do Cade para fiscalizar grandes plataformas digitais. Permite adotar medidas preventivas contra práticas anticompetitivas.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/16/pro/senado-aprova-projeto-que-cria-regras-para-big-techs-no-brasil/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Câmara aprova benefício de IRPJ e CSLL para investimentos em PPP do SUS",
-      "resumo": "Projeto aprovado permite excluir receitas de investimentos em parcerias do SUS das bases de cálculo de IRPJ e CSLL. Reduz carga tributária para instituições participantes.",
+      "titulo": "Câmara aprova benefício de IRPJ e CSLL para investimentos no SUS",
+      "resumo": "Projeto permite excluir receitas ligadas a investimentos em parcerias do SUS das bases de cálculo do IRPJ e CSLL.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "Santa Catarina define regras para saldo de ICMS no encerramento de empresas",
-      "resumo": "Lei 20.140/2026 determina estorno de créditos de estoque e cancelamento de saldo credor residual no fechamento de estabelecimentos. Regulariza procedimento contábil-tributário.",
+      "subtema": "ICMS",
+      "titulo": "Santa Catarina muda regras para benefícios e créditos de ICMS",
+      "resumo": "Lei condiciona prorrogação de incentivos fiscais e altera regras sobre estoque e subfaturamento no ICMS.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81867/sc-muda-regras-para-beneficios-e-creditos-de-icms/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "ICMS",
+      "titulo": "SC define destino do saldo de ICMS no fechamento de empresas",
+      "resumo": "Lei 20.140/2026 determina estorno de créditos do estoque e cancelamento de saldo credor residual no encerramento de estabelecimentos.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "Santa Catarina prorroga benefícios fiscais de ICMS para múltiplos setores",
-      "resumo": "Alesc aprova prorrogação de incentivos de ICMS para setores como alimentos, indústria e transporte. Amplia benefícios fiscais já existentes.",
+      "subtema": "Nota Fiscal",
+      "titulo": "Contratação PJ sazonal exige gestão organizada",
+      "resumo": "Pesquisa estima 130 mil vagas no fim do ano; empresas devem organizar contratos, documentos, notas fiscais e pagamentos de profissionais PJ.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81857/sc-prorroga-beneficios-fiscais-de-icms/",
+      "url_original": "https://www.contabeis.com.br/noticias/81831/contratacao-pj-sazonal-exige-gestao-organizada/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Imposto de Renda",
-      "titulo": "Americanas usará créditos fiscais para quitar dívida de R$ 7,5 bilhões com a Receita",
-      "resumo": "Acordo prevê R$ 3,5 bi em descontos, R$ 2,8 bi em créditos fiscais utilizados e R$ 1,2 bi pagos em até dez anos. Regulariza débito tributário da varejista.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81862/americanas-usara-creditos-fiscais-para-quitar-divida-de-r-7-5-bi/",
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Dólar sobe com visão de Fed duro; peso argentino resiste",
+      "resumo": "Mercado acompanhou série de indicadores americanos; peso argentino se mantém apesar de recessão técnica do país.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/dolar-sobe-com-visao-de-fed-duro-enquanto-peso-resiste-a-recessao-tecnica-argentina/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "Projeto define alíquotas de IBS e CBS por data de emissão em passagens aéreas",
-      "resumo": "Projeto regulamenta que alíquotas de IBS e CBS em passagens aéreas serão as vigentes na data de emissão do bilhete. Esclarece tratamento tributário para setor de aviação.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Bradesco aprova pagamento de R$ 3,9 bi em JCP aos acionistas",
+      "resumo": "Juros sobre Capital Próprio será pago aos acionistas posicionados em 28 de dezembro.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/bradesco-bbdc4-aprova-pagamento-de-r-39-bi-em-jcp-a-acionistas-confira-condicoes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Commodities",
+      "titulo": "Preço do ouro em 2027 tende a permanecer estável",
+      "resumo": "World Gold Council aponta juros, dólar e demanda dos bancos centrais como principais fatores; cenário otimista prevê valorização de até 20%.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/preco-do-ouro-em-2027-tende-a-permanecer-estavel-segundo-wgc/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Bolsas de NY fecham em alta com impulso do setor de tecnologia",
+      "resumo": "Índices se recuperaram parcialmente após perdas dos dois últimos dias.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/bolsas-de-ny-fecham-em-alta-em-recuperacao-parcial-com-impulso-do-setor-de-tecnologia/",
       "idioma_original": "pt"
     }
   ]
