@@ -4,53 +4,8 @@
     {
       "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "Astra consegue identificar escrita pelo movimento da mão",
-      "resumo": "Novo modelo da OpenAI identifica a escrita apenas observando o movimento da mão do usuário. Capacidade foi anunciada em 11 de dezembro e está gerando repercussão na internet.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Windows descontinua BIOS dos anos 1980",
-      "resumo": "Microsoft começa testes em janeiro de 2027 para remover BIOS das máquinas com Windows. Mudança não afeta instalações atuais.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/windows-da-adeus-a-bios-dos-anos-1980/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA Generativa",
-      "titulo": "Nvidia lança Nemotron 3.5 Decision para tomadas de decisão autônomas",
-      "resumo": "Modelo com 8 bilhões de parâmetros toma decisões sem gerar textos. Oferece pesos abertos para personalização por desenvolvedores em diferentes aplicações.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/nvidia-lanca-modelo-de-ia-que-toma-decisoes-sem-precisar-escrever-textos/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA Generativa",
-      "titulo": "Tetris pode impedir ataques cibernéticos impulsionados por IA",
-      "resumo": "Ferramenta incomum pode combater ciberataques automatizados por inteligência artificial. Estratégia usa distração de processos de IA para dificultar invasões.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/15/colunistas/fala-ai-tetris-pode-atrapalhar-ias-que-tentam-invadir-sistemas/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA Generativa",
-      "titulo": "EUA investem R$ 275 bilhões em infraestrutura de IA para uso militar",
-      "resumo": "Investimento prevê contratação de serviços de plataformas comerciais e construção de centros de dados protegidos. Objetivo é fortalecer capacidades militares em IA.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/eua-querem-investir-r-275-bilhoes-em-infraestrutura-de-ia-para-uso-militar/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "OpenAI Skydive executa tarefas no computador por comando de voz",
-      "resumo": "Nova ferramenta da OpenAI permite controlar computador através de instruções de voz. Automatiza fluxos de trabalho sem necessidade de digitação.",
+      "titulo": "OpenAI Skydive permite controlar computador por voz",
+      "resumo": "OpenAI lançou Skydive, agente de IA que executa tarefas no computador através de comandos de voz. Funcionalidade permite automação de processos sem necessidade de digitação.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
@@ -58,91 +13,127 @@
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Anthropic reconhece Dario Amodei como Personalidade do Ano pela TIME",
-      "resumo": "CEO da Anthropic recebe prêmio da revista TIME. Reconhecimento destaca contribuições para o desenvolvimento responsável de IA.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/anthropic-s-dario-amodei-is-time-s-person-of-the-year",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA Generativa",
-      "titulo": "Goodfire, auditor de segurança da OpenAI, levanta US$ 200 milhões",
-      "resumo": "Startup fundada em 2024 recebe investimento em rodada que a valora em US$ 2,1 bilhões. Empresa foi contratada pela OpenAI para auditoria de modelos de IA.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA Generativa",
-      "titulo": "Novo tipo de ciberataque visa agentes de IA para programação",
-      "resumo": "Vírus altera arquivos de configuração lidos toda vez que agentes de IA iniciam uma sessão. Ataque representa ameaça emergente para sistemas de automação.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA Generativa",
-      "titulo": "Allstate admite que outage massivo foi causado por ciberataques com IA",
-      "resumo": "Gigante de seguros revela que incidente foi impulsionado por ataques cibernéticos automatizados. Empresa descarta impacto financeiro material na investigação.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Segurança",
-      "titulo": "Gol sofre ataque cibernético; hackers acessam CPF de clientes",
-      "resumo": "Acesso não autorizado identificado em 10 de dezembro comprometeu CPF e dados de reserva e contato de passageiros. Senhas e cartões de crédito não foram afetados.",
+      "titulo": "Claude lança widgets personalizados para iPhone e Android",
+      "resumo": "Claude permite criar widgets personalizados em smartphones que consultam a IA diretamente. Recurso em beta para assinantes Pro, Max e Ultra, com consumo de cota do plano.",
       "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/gol-sofre-ataque-cibernetico-hacker-acessou-cpf-de-clientes/",
+      "url_original": "https://tecnoblog.net/noticias/claude-permite-criar-widgets-personalizados-no-iphone-e-android/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Cripto",
-      "titulo": "Senado aprova regras mais rígidas para plataformas de criptomoedas no Brasil",
-      "resumo": "Projeto endurece regulamentação de corretoras e plataformas de criptomoedas. Texto segue para sanção presidencial antes de virar lei.",
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança Gemini Titanium para cibersegurança com acesso restrito",
+      "resumo": "Google apresentou Gemini Titanium, IA especializada em cibersegurança que identificou mais de 100 falhas desconhecidas em 48 horas. Acesso limitado para pesquisadores selecionados.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Meta libera modo de voz do Muse em português para brasileiros",
+      "resumo": "Meta ativa modo de voz do agente de IA Muse com 20 opções de voz em português. Permite conversas em tempo real para executar tarefas em segundo plano.",
       "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+      "url_original": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Google oferece IA Nano para processamento de música",
+      "resumo": "Google lançou modelo de IA Nano especializado em música, permitindo processamento local e eficiente. Reduz dependência de requisições à nuvem.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Cognition adquire Zellic para expandir ofertas de cibersegurança",
+      "resumo": "Cognition, criadora do agente de código Devin, adquiriu Zellic em sua segunda aquisição em cibersegurança em dois meses. Reforça portfólio de soluções de segurança com IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Cyera levanta US$ 1 bilhão em rodada de financiamento",
+      "resumo": "Cyera, startup de cibersegurança focada em segurança de agentes de IA, foi avaliada em US$ 20 bilhões. Plataforma monitora e aprova comportamento de agentes automatizados.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google permitirá escolas desativarem IA em buscas após acordo de US$ 1 bi com FTC",
+      "resumo": "Google pagará US$ 1 bilhão e permitirá que escolas e pais desativem o modo de IA no Google Search. Encerra caso junto à Comissão Federal de Comércio dos EUA.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Quatro estados americanos processam gigantes de IA por falta de supervisão independente",
+      "resumo": "Estados dos EUA abrem ação judicial contra empresas de IA para interromper desenvolvimento de modelos de alto risco. Exigem verificação de segurança por entidades independentes antes do lançamento.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/quatro-estados-dos-eua-processam-gigantes-da-ia-e-pedem-supervisao-independente/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "Câmara conclui votação de projeto de ajuste fiscal com novas tributações",
-      "resumo": "Projeto inclui Cide-Digital, aumento de CSLL para bancos e tributação de títulos e fundos. Medida faz parte do pacote fiscal aprovado.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81828/ajuste-fiscal-camara-conclui-votacao-de-projeto/",
+      "titulo": "STF marca julgamento sobre cronograma da reforma tributária para 17 de dezembro",
+      "resumo": "Ministro Toffoli marcou julgamento sobre implementação da reforma tributária. Cronograma deve entrar em vigor em 1º de janeiro caso não seja adiado.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/politica/toffoli-marca-para-dia-17-o-julgamento-sobre-cronograma-da-reforma-tributaria/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Projeto amplia isenção do IR para idosos com 70 anos ou mais",
-      "resumo": "Proposta prevê aumento da faixa de isenção do Imposto de Renda para aposentados e pensionistas a partir dos 70 anos.",
+      "titulo": "Câmara aprova benefício de IRPJ e CSLL para investimentos em PPP do SUS",
+      "resumo": "Projeto aprovado permite excluir receitas de investimentos em parcerias do SUS das bases de cálculo de IRPJ e CSLL. Reduz carga tributária para instituições participantes.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81827/ir-projeto-amplia-isencao-para-idosos/",
+      "url_original": "https://www.contabeis.com.br/noticias/81863/pdp-do-sus-camara-aprova-beneficio-de-irpj-e-csll/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "CMO revisa orçamento 2027 incorporando receitas do pacote fiscal",
-      "resumo": "Orçamento aumenta em R$ 15,1 bilhões com inclusão de Cide-Digital, aumento da CSLL de bancos e tributação de investimentos.",
+      "titulo": "Santa Catarina define regras para saldo de ICMS no encerramento de empresas",
+      "resumo": "Lei 20.140/2026 determina estorno de créditos de estoque e cancelamento de saldo credor residual no fechamento de estabelecimentos. Regulariza procedimento contábil-tributário.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81823/cmo-eleva-em-r-15-1-bi-receita-prevista-para-2027/",
+      "url_original": "https://www.contabeis.com.br/noticias/81861/sc-define-destino-do-saldo-de-icms-no-fechamento-de-empresas/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "ISS-TP 2027: autônomos de Porto Alegre têm desconto de 5%",
-      "resumo": "Prefeitura oferece 5% de desconto no pagamento à vista até 5 de janeiro. Tributo também pode ser parcelado em até 12 vezes.",
+      "titulo": "Santa Catarina prorroga benefícios fiscais de ICMS para múltiplos setores",
+      "resumo": "Alesc aprova prorrogação de incentivos de ICMS para setores como alimentos, indústria e transporte. Amplia benefícios fiscais já existentes.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81824/iss-tp-2027-autonomos-de-porto-alegre-tem-desconto/",
+      "url_original": "https://www.contabeis.com.br/noticias/81857/sc-prorroga-beneficios-fiscais-de-icms/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Americanas usará créditos fiscais para quitar dívida de R$ 7,5 bilhões com a Receita",
+      "resumo": "Acordo prevê R$ 3,5 bi em descontos, R$ 2,8 bi em créditos fiscais utilizados e R$ 1,2 bi pagos em até dez anos. Regulariza débito tributário da varejista.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81862/americanas-usara-creditos-fiscais-para-quitar-divida-de-r-7-5-bi/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Projeto define alíquotas de IBS e CBS por data de emissão em passagens aéreas",
+      "resumo": "Projeto regulamenta que alíquotas de IBS e CBS em passagens aéreas serão as vigentes na data de emissão do bilhete. Esclarece tratamento tributário para setor de aviação.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
       "idioma_original": "pt"
     }
   ]
