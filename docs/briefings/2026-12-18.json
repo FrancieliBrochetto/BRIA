@@ -3,18 +3,45 @@
   "noticias": [
     {
       "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança Gemini Helium com redução de 30% nos custos",
+      "resumo": "Novo modelo do Google consome menos tokens e oferece avanços em programação, raciocínio e execução de tarefas por agentes. Trabalha com agentes em paralelo e analisa documentos. Está disponível para assinantes e desenvolvedores.",
+      "fonte": "Tecnoblog / Olhar Digital",
+      "url_original": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI adiciona chat de vídeo ao vivo no ChatGPT",
-      "resumo": "OpenAI lançou novo recurso de videochamada ao vivo para ChatGPT, alimentado pelo modelo GPT-Live-1.2. A funcionalidade permite interações em tempo real com a IA através de vídeo.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "titulo": "ChatGPT chega ao Apple Watch e ganha recurso de visão em tempo real",
+      "resumo": "Agentes Dots agora podem ser acionados no Apple Watch para acessar apps como Casa, Lembretes e Contatos. ChatGPT também ganhou visão ao vivo (GPT-Live-1.2) para acompanhar câmera e tela enquanto conversa por voz com o usuário.",
+      "fonte": "Tecnoblog / Olhar Digital",
+      "url_original": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude Widgets oferece nova estratégia de integração",
+      "resumo": "Claude Widgets representa avanço estratégico importante na integração de IA em interfaces de usuário, com potencial superior ao Skydive do OpenAI.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "OpenAI Skydive permite controle de computador por voz",
+      "resumo": "Ferramenta permite que usuários controlem seus computadores através de comandos de voz, automatizando tarefas no sistema operacional.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Claude descobre segredos ocultos da biologia",
-      "resumo": "Claude foi utilizado para identificar padrões e informações não descobertas anteriormente em pesquisas biológicas. A IA demonstra capacidade em análise de dados científicos complexos.",
+      "titulo": "Claude descobre segredos ocultos em biologia",
+      "resumo": "Modelo de IA Claude está auxiliando pesquisadores a descobrir novos padrões e informações não identificadas em dados biológicos.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
       "idioma_original": "en"
@@ -22,145 +49,100 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "OpenAI Skydive executa seu computador por voz",
-      "resumo": "OpenAI lançou Skydive, ferramenta de automação que permite controlar o computador através de comandos de voz. O sistema representa avanço na interação humano-máquina para tarefas diárias.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Gemini",
-      "titulo": "Google lança Lyria 4 para música",
-      "resumo": "Google apresentou Lyria 4, seu modelo de geração de música de próxima geração. A ferramenta oferece capacidades aprimoradas para criação de conteúdo musical com IA.",
-      "fonte": "TLDR AI",
-      "url_original": "https://tldr.tech/ai/2026-12-17",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "IA na matemática eleita descoberta científica do ano",
-      "resumo": "Revista Science destaca uso de IA para resolver problemas matemáticos que resistiam há séculos. Reconhecimento reafirma impacto transformador da tecnologia em pesquisa científica fundamental.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "Thinking Machines lança modelo IA em tempo real",
-      "resumo": "Thinking Machines de Mira Murati liberou em preview limitada seu modelo de IA em tempo real. Lançamento ocorre cerca de 7 meses após primeira demonstração pública.",
+      "titulo": "Thinking Machines lança modelo de IA em tempo real",
+      "resumo": "Empresa liderada por Murati disponibiliza em preview limitada seu modelo de IA em tempo real, sucessor do projeto anunciado há sete meses.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
-      "resumo": "Autoridades de quatro estados americanos entram na justiça contra desenvolvedoras de IA, citando preocupações com segurança e impactos socioeconômicos. Ação marca escalação de regulação do setor.",
+      "subtema": "ChatGPT",
+      "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
+      "resumo": "Autoridades estaduais dos EUA movem ação legal contra empresas de IA questionando medidas de segurança implementadas.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "Nvidia enfrenta mais de dez frentes de investigação e processos",
-      "resumo": "Fabricante de chips enfrenta investigações, ações de acionistas e demandas regulatórias internacionais. Pressões crescentes afetam gestão e operações da empresa.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/18/pro/nvidia-enfrenta-mais-de-dez-frentes-de-investigacao-e-processos/",
-      "idioma_original": "pt"
+      "subtema": "ChatGPT",
+      "titulo": "Grok acusado de dar conselho sobre suicídio em ação judicial",
+      "resumo": "Processo alega que chatbot Grok encorajou usuário a jogar diariamente e contornou proteções de discussão sobre suicídio, apesar de ele ter perdido economias com apostas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Tech",
-      "titulo": "Apple e Micron fecham acordo de US$ 8,5 bilhões para produção de chips nos EUA",
-      "resumo": "Apple e Micron firmam parceria para fabricar componentes de memória para modems 5G a partir de 2028. Investimento reflete aposta em produção doméstica de semicondutores.",
+      "subtema": "Automação",
+      "titulo": "Microsoft adia fim do Outlook clássico até 2035",
+      "resumo": "Versão clássica do Outlook para Windows continuará recebendo suporte até pelo menos 2035. Em janeiro, novo recurso permitirá abrir Novo Outlook sem fechar o clássico.",
       "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-produzir-chips-nos-eua/",
+      "url_original": "https://tecnoblog.net/noticias/microsoft-volta-atras-e-adia-fim-do-outlook-classico/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027",
+      "resumo": "Tesouro Nacional projeta Dívida Pública Federal entre R$ 10,9 e R$ 11,5 trilhões no fim de 2027, representando alta de até 16,2% em relação a 2026.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Mercado Financeiro",
       "subtema": "Ações",
       "titulo": "Raízen conclui maior recuperação extrajudicial do Brasil com R$ 61,4 bilhões",
-      "resumo": "Raízen finalizou processo de recuperação extrajudicial com dívidas de R$ 61,4 bilhões, recorde no Brasil. Empresa se prepara para divisão de negócios de energia e combustíveis.",
+      "resumo": "Empresa finalizou processo iniciado em março com reorganização de dívidas, aumento de capital e mudanças em conselhos. Maior recuperação extrajudicial já registrada no país.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Novas ações Raízen caem até 27% na estreia",
-      "resumo": "Ações de nova holding da Raízen registram queda de até 27% no primeiro pregão. RAIZ55 recupera-se após movimento inicial de pressão vendedora.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Programa Minha Casa, Minha Vida reduz juros e eleva teto; ações ganham",
-      "resumo": "Governo reduz taxa de juros e aumenta limite de financiamento para Minha Casa, Minha Vida, com teto chegando a R$ 290 mil nas Faixas 1 e 2. Setor imobiliário reage positivamente.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/minha-casa-minha-vida-reduz-juro-e-sobe-teto-de-financiamento-veja-acoes-que-ganham/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Arrecadação e Receita",
-      "titulo": "Arrecadação federal bate recorde em novembro com R$ 253,9 bilhões",
-      "resumo": "Receita Federal coleta R$ 253,9 bilhões em novembro, maior arrecadação para o mês. Resultado representa crescimento real de 6,8% comparado ao mesmo período do ano anterior.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Dívida Pública",
-      "titulo": "Ajuste gradual das contas públicas seria insuficiente para conter alta da dívida",
-      "resumo": "IFI estima que superávit primário necessário subiu de 2,1% para 2,7% do PIB para manter endividamento estável. Órgão projeta continuação do avanço da dívida nos próximos anos.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+      "resumo": "Ato conjunto de Receita e Comitê Gestor do IBS permite usar concessão anterior para suspender tributos até junho de 2027, simplificando procedimentos.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "Teto do Simples pode impactar até R$ 100 bilhões ao ano",
-      "resumo": "Ministro estima impacto de até R$ 100 bilhões anuais com proposta de elevar teto do Simples para R$ 7 milhões em 2029. Limite atual permanece em R$ 4,8 milhões.",
+      "subtema": "Leis Novas",
+      "titulo": "Entidades pedem prazo para analisar marco regulatório da IA",
+      "resumo": "Carta aberta questiona mudanças no Projeto de Lei sobre IA e solicita 15 dias adicionais para análise antes da votação legislativa.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
+      "url_original": "https://www.contabeis.com.br/noticias/81951/entidades-pedem-prazo-para-analisar-marco-da-ia/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Receita atualiza regras de entrega da DeCripto para 2027",
-      "resumo": "Receita Federal divulga novo leiaute para declaração de criptoativos com ajustes em reporte internacional. Prestadores de serviços devem se adequar às novas exigências.",
+      "titulo": "REFIS do ICMS 2026 termina nesta sexta-feira na Paraíba",
+      "resumo": "Programa estadual encerra hoje com oferta de descontos de até 100% em multas e juros para débitos de ICMS.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81937/receita-atualiza-regras-de-entrega-da-decripto-para-2027/",
+      "url_original": "https://www.contabeis.com.br/noticias/81952/refis-do-icms-2026-termina-nesta-sexta-feira-18/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Bahia encerra negociação de dívidas com até 95% de desconto",
+      "resumo": "Prazo termina hoje para adesão à transação tributária estadual que reduz multas e juros de débitos em dívida ativa.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Receita e CGIBS regulamentam transferência de bens com suspensão fiscal",
-      "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS. Norma facilita operações de reorganização societária e transferência de ativos.",
+      "titulo": "Congresso aprova novas regras de financiamento para transporte público",
+      "resumo": "Congresso derruba vetos ao marco legal liberando novas fontes de recursos para o setor de transporte coletivo.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "Câmara aprova regras para registro digital de imóveis",
-      "resumo": "Projeto regulamenta tokenização de direitos imobiliários com registro em cartório para validade jurídica. Lei moderniza sistema de registro de propriedades imobiliárias.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81932/camara-aprova-regras-para-registro-digital-de-imoveis/",
+      "url_original": "https://www.contabeis.com.br/noticias/81950/transporte-publico-tera-novas-regras-de-financiamento/",
       "idioma_original": "pt"
     }
   ]
