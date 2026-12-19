@@ -1,0 +1,140 @@
+{
+  "data": "2026-12-19",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI adiciona chat em vídeo ao vivo no ChatGPT",
+      "resumo": "ChatGPT agora permite que usuários façam videochamadas ao vivo e mostrem a câmera do celular para receber respostas baseadas no que está ao seu redor.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "OpenAI Skydive permite controlar computador por voz",
+      "resumo": "Novo recurso do OpenAI permite que usuários executem tarefas no computador através de comandos de voz.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude descobre segredos ocultos da biologia",
+      "resumo": "Claude está sendo utilizado para descobrir conexões e padrões ocultos em pesquisas biológicas, revolucionando a análise científica.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança modelo Nano Banana para música",
+      "resumo": "Google apresenta novo modelo de IA dedicado ao processamento e geração de música com melhor eficiência.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Regulação",
+      "titulo": "EFF pede a Google opção para desativar IA no Search e lança extensão",
+      "resumo": "Organização de direitos digitais exige que Google permita desativar resumos gerados por IA e oferece extensão gratuita para remover IA do Google e Bing.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Regulação",
+      "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
+      "resumo": "Estados americanos entram com ação judicial contra laboratórios de IA questionando medidas de segurança dos modelos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Negócios",
+      "titulo": "Anthropic quer desacelerar IA; Wall Street aposta em aceleração",
+      "resumo": "Enquanto Anthropic e pesquisadores de segurança pressionam por restrições no desenvolvimento de IA, Wall Street projeta receitas de trilhões para a empresa.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Segurança",
+      "titulo": "Investidor da a16z diz que não teme apocalipse de segurança em IA",
+      "resumo": "Martin Casado, da Andreessen Horowitz, afirma que segurança cibernética não o assusta entre as preocupações com IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Negócios",
+      "titulo": "Thinking Machines lança modelo de IA em tempo real",
+      "resumo": "Empresa liderada por Murati apresenta modelo de IA em tempo real em prévia limitada após sete meses de desenvolvimento.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "S&P 500 perde US$ 4,5 trilhões desde outubro; festa da IA em pausa?",
+      "resumo": "Índice enfrenta queda significativa enquanto investidores questionam gastos de big techs com IA e volatilidade da Nvidia pressiona mercado.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/sp-500-perde-us-45-tri-desde-outubro-a-festa-da-ia-acabou-ou-e-so-uma-pausa/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
+      "resumo": "Atualizações nas Normas Regulamentadoras 18, 35 e 38, além de novas regras sobre riscos psicossociais, exigem revisão de treinamentos e segurança.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "SPED",
+      "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
+      "resumo": "Nota de prestador PJ emitida em dezembro e paga em janeiro requer separação correta de IRRF, INSS e CSLL em duas competências.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+      "resumo": "Alíquota da CBS em 2027 será de 10,4%, mas valor final varia conforme créditos, custos e regime tributário de cada empresa.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
+      "resumo": "Simulação indica que empresas podem precisar aumentar contratações em até 20% para manter operações com escala 5x2.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Primeiro emprego terá FGTS reduzido e menor contribuição patronal",
+      "resumo": "Congresso derruba veto ao contrato de primeiro emprego com FGTS de 2% a 6% e contribuição previdenciária patronal de 10% para jovens.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81946/primeiro-emprego-tera-fgts-reduzido-e-menor-contribuicao-patronal/",
+      "idioma_original": "pt"
+    }
+  ]
+}
