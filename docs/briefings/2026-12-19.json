@@ -4,116 +4,98 @@
     {
       "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI adiciona chat em vídeo ao vivo no ChatGPT",
-      "resumo": "ChatGPT agora permite que usuários façam videochamadas ao vivo e mostrem a câmera do celular para receber respostas baseadas no que está ao seu redor.",
+      "titulo": "OpenAI adiciona chat de vídeo ao vivo no ChatGPT",
+      "resumo": "ChatGPT agora permite que usuários façam videochamadas ao vivo com a IA, mostrando o ambiente através da câmera do telefone para obter respostas em tempo real sobre o que veem.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "OpenAI Skydive permite controlar computador por voz",
-      "resumo": "Novo recurso do OpenAI permite que usuários executem tarefas no computador através de comandos de voz.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "Claude",
       "titulo": "Claude descobre segredos ocultos da biologia",
-      "resumo": "Claude está sendo utilizado para descobrir conexões e padrões ocultos em pesquisas biológicas, revolucionando a análise científica.",
+      "resumo": "Claude está sendo utilizado para descobrir insights científicos não identificados em pesquisas biológicas, demonstrando aplicações práticas da IA em análise de dados científicos complexos.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Skydive do OpenAI controla seu computador por voz",
+      "resumo": "OpenAI lança Skydive, ferramenta que permite controlar computadores por comando de voz, automatizando tarefas através de interface conversacional com IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
       "subtema": "Gemini",
-      "titulo": "Google lança modelo Nano Banana para música",
-      "resumo": "Google apresenta novo modelo de IA dedicado ao processamento e geração de música com melhor eficiência.",
+      "titulo": "Google lança novo modelo de IA para música",
+      "resumo": "Google apresenta modelo próprio de IA focado em processamento de música, expandindo aplicações da inteligência artificial para criação e análise de conteúdo sonoro.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Regulação",
-      "titulo": "EFF pede a Google opção para desativar IA no Search e lança extensão",
-      "resumo": "Organização de direitos digitais exige que Google permita desativar resumos gerados por IA e oferece extensão gratuita para remover IA do Google e Bing.",
+      "subtema": "ChatGPT",
+      "titulo": "EFF pede ao Google para permitir desligar IA na busca",
+      "resumo": "Organização de direitos digitais pede a Google opção de desativar resumos gerados por IA no Search e lança extensão gratuita que remove esses recursos do Google e Bing.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Regulação",
-      "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
-      "resumo": "Estados americanos entram com ação judicial contra laboratórios de IA questionando medidas de segurança dos modelos.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA & Negócios",
-      "titulo": "Anthropic quer desacelerar IA; Wall Street aposta em aceleração",
-      "resumo": "Enquanto Anthropic e pesquisadores de segurança pressionam por restrições no desenvolvimento de IA, Wall Street projeta receitas de trilhões para a empresa.",
+      "subtema": "Claude",
+      "titulo": "Anthropic quer desacelerar desenvolvimento de IA, mas Wall Street aposta em aceleração",
+      "resumo": "Enquanto Anthropic defende restrições no ritmo de desenvolvimento de modelos de IA mais poderosos, o mercado projeta receitas trilionárias, criando tensão entre segurança e lucro.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Segurança",
-      "titulo": "Investidor da a16z diz que não teme apocalipse de segurança em IA",
-      "resumo": "Martin Casado, da Andreessen Horowitz, afirma que segurança cibernética não o assusta entre as preocupações com IA.",
+      "subtema": "ChatGPT",
+      "titulo": "Investidor de IA Martin Casado não teme apocalipse de segurança cibernética",
+      "resumo": "Executivo da Andreessen Horowitz afirma que, apesar de preocupações com IA, segurança cibernética não é sua maior inquietação, questionando narrativas de risco catastrófico.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA & Negócios",
+      "subtema": "ChatGPT",
       "titulo": "Thinking Machines lança modelo de IA em tempo real",
-      "resumo": "Empresa liderada por Murati apresenta modelo de IA em tempo real em prévia limitada após sete meses de desenvolvimento.",
+      "resumo": "Empresa liderada por Murati apresenta em visualização limitada seu modelo de IA em tempo real, após sete meses desde o anúncio inicial.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "idioma_original": "en"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "S&P 500 perde US$ 4,5 trilhões desde outubro; festa da IA em pausa?",
-      "resumo": "Índice enfrenta queda significativa enquanto investidores questionam gastos de big techs com IA e volatilidade da Nvidia pressiona mercado.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/sp-500-perde-us-45-tri-desde-outubro-a-festa-da-ia-acabou-ou-e-so-uma-pausa/",
-      "idioma_original": "pt"
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
+      "resumo": "Autoridades federais abrem ações judiciais contra desenvolvedoras de IA, questionando medidas de segurança e conformidade em desenvolvimento de modelos cada vez mais poderosos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "NRs: empresas devem se preparar para mudanças em 2027",
-      "resumo": "Atualizações nas Normas Regulamentadoras 18, 35 e 38, além de novas regras sobre riscos psicossociais, exigem revisão de treinamentos e segurança.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "SPED",
-      "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
-      "resumo": "Nota de prestador PJ emitida em dezembro e paga em janeiro requer separação correta de IRRF, INSS e CSLL em duas competências.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+      "subtema": "Reforma Tributária",
+      "titulo": "Governo acolhe pedido para adiar início do IBS para março de 2027",
+      "resumo": "Ministério da Fazenda, AGU e representantes de estados propõem ao STF adiamento do novo imposto sobre consumo de janeiro para março de 2027, atendendo confederações empresariais.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
       "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
-      "resumo": "Alíquota da CBS em 2027 será de 10,4%, mas valor final varia conforme créditos, custos e regime tributário de cada empresa.",
+      "resumo": "Alíquota da CBS será de 10,4% em 2027, mas valor final depende de créditos, custos e regime tributário específico de cada empresa, gerando disparidades entre concorrentes.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
       "idioma_original": "pt"
@@ -121,8 +103,26 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Jornada 5x2 pode elevar quadro de funcionários em 20%",
-      "resumo": "Simulação indica que empresas podem precisar aumentar contratações em até 20% para manter operações com escala 5x2.",
+      "titulo": "NRs recebem atualizações em 2027: empresas devem se preparar",
+      "resumo": "Normas Regulamentadoras 18, 35 e 38 serão atualizadas, além de novas regras sobre riscos psicossociais, exigindo revisão de treinamentos, equipamentos e gestão de segurança.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81871/nrs-empresas-devem-se-preparar-para-mudancas-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "EFD-Reinf: como registrar nota de dezembro paga em janeiro",
+      "resumo": "Nota fiscal de PJ emitida em dezembro e paga em janeiro gera registros em duas competências; saiba como separar IRRF, INSS e CSLL corretamente.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Jornada 5x2 pode elevar quadro de funcionários em até 20%",
+      "resumo": "Simulações indicam que implementação da escala 5x2 pode forçar empresas a ampliar contratações em 20% para manter mesma capacidade operacional.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81869/jornada-5x2-pode-elevar-quadro-de-funcionarios-em-20/",
       "idioma_original": "pt"
@@ -130,8 +130,8 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Primeiro emprego terá FGTS reduzido e menor contribuição patronal",
-      "resumo": "Congresso derruba veto ao contrato de primeiro emprego com FGTS de 2% a 6% e contribuição previdenciária patronal de 10% para jovens.",
+      "titulo": "Congresso derruba veto ao contrato de primeiro emprego",
+      "resumo": "Contrato de primeiro emprego aprovado terá FGTS reduzido (2% a 6%) e menor contribuição patronal (10%), buscando ampliar oportunidades para jovens.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81946/primeiro-emprego-tera-fgts-reduzido-e-menor-contribuicao-patronal/",
       "idioma_original": "pt"
