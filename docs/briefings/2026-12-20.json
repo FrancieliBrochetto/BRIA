@@ -1,0 +1,113 @@
+{
+  "data": "2026-12-20",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude descobre segredos ocultos em biologia",
+      "resumo": "Claude está sendo utilizado para descobrir padrões e conhecimentos anteriormente desconhecidos em pesquisas biológicas. A IA demonstra capacidade de análise profunda em dados científicos complexos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI Skydive permite controle do computador por voz",
+      "resumo": "OpenAI lança Skydive, ferramenta que executa tarefas no computador através de comandos de voz. O sistema representa avanço significativo em automação de interfaces desktop.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Integração apressada de IA confunde controladores de tráfego aéreo da FAA",
+      "resumo": "Denunciante da FAA relata que implementação acelerada do sistema SMART de IA deixou controladores de tráfego aéreo 'confusos e frustrados'. A integração precipitada levanta preocupações sobre segurança operacional.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança Lyria 4 para geração de música",
+      "resumo": "Google apresenta versão melhorada de seu modelo de geração de música Lyria. Ferramenta dedica mais recursos especificamente para produção musical com IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação & Segurança",
+      "titulo": "EFF pede a Google opção de desativar IA no Search e lança extensão removedora",
+      "resumo": "Electronic Frontier Foundation solicita ao Google permitir desativar IA em resultados de busca e lança extensão gratuita que remove resumos gerados por IA. Ação levanta questão sobre transparência e controle do usuário.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação & Segurança",
+      "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
+      "resumo": "Quatro estados americanos acionam juridicamente empresas de IA por preocupações com riscos de segurança. Ação marca escalada em regulação e responsabilidade legal do setor.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação & Segurança",
+      "titulo": "Anthropic quer desacelerar desenvolvimento de IA; Wall Street aposta em aceleração",
+      "resumo": "Enquanto Anthropic e pesquisadores de segurança pressionam por restrições no ritmo de desenvolvimento de IA, Wall Street projeta receitas trilionárias. Há conflito entre cautela de segurança e expectativas de mercado.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "LCI e LCA perdem isenção de IR em 2027; será cobrado 5% de imposto",
+      "resumo": "A partir de 1º de janeiro de 2027, novos investimentos em LCI e LCA estarão sujeitos a imposto de renda de 5%. Mudança afeta estratégia de planejamento de renda fixa de investidores.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "IRPF 2026: Receita abre consulta a 141.594 restituições em 22 de dezembro",
+      "resumo": "Receita Federal libera consulta ao lote residual do IRPF 2026 em 22 de dezembro com 141.594 restituições. Contribuintes podem verificar créditos e corrigir possíveis falhas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "IBS e CBS por fora: como recalcular preço e margem",
+      "resumo": "Guia técnico sobre recálculo de IBS e CBS quando cobrados 'por fora' do preço base. Essencial para medir impacto na margem quando valor ao cliente é mantido constante.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
+      "resumo": "Receita Federal esclarece que valores de Lei Rouanet e Termos de Execução Cultural não integram receita bruta no Simples Nacional, desde que atendam condições específicas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "ChatGPT",
+      "titulo": "ChatGPT é aceito como prova em processo trabalhista sobre adulteração de atestado",
+      "resumo": "Justiça do Trabalho aceitou histórico de conversa com ChatGPT como prova em caso de adulteração de atestado médico. Decisão marca precedente sobre uso de IA como evidência legal.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81876/chatgpt-e-usado-como-prova-para-manter-justa-causa/",
+      "idioma_original": "pt"
+    }
+  ]
+}
