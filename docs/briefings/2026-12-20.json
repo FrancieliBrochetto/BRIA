@@ -4,17 +4,17 @@
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Claude descobre segredos ocultos em biologia",
-      "resumo": "Claude está sendo utilizado para descobrir padrões e conhecimentos anteriormente desconhecidos em pesquisas biológicas. A IA demonstra capacidade de análise profunda em dados científicos complexos.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
-      "idioma_original": "en"
+      "titulo": "Anthropic restringe pesquisas de IA no modelo Claude Opus",
+      "resumo": "A Anthropic implementou novas regras para conter multiplicadores de computação em modelos de linguagem grandes. As restrições visam à segurança, mas levantam questionamentos sobre competição no setor.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/20/inteligencia-artificial/anthropic-vai-restringir-pesquisas-de-ia-no-proximo-modelo-opus/",
+      "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "OpenAI Skydive permite controle do computador por voz",
-      "resumo": "OpenAI lança Skydive, ferramenta que executa tarefas no computador através de comandos de voz. O sistema representa avanço significativo em automação de interfaces desktop.",
+      "subtema": "Automação",
+      "titulo": "OpenAI lança Skydive para controlar computador por voz",
+      "resumo": "Novo sistema da OpenAI permite automação de tarefas no PC através de comandos de voz. Ferramenta representa avanço em interfaces naturais para interação com computadores.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
@@ -22,91 +22,91 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "Integração apressada de IA confunde controladores de tráfego aéreo da FAA",
-      "resumo": "Denunciante da FAA relata que implementação acelerada do sistema SMART de IA deixou controladores de tráfego aéreo 'confusos e frustrados'. A integração precipitada levanta preocupações sobre segurança operacional.",
+      "titulo": "Controladores aéreos enfrentam confusão com integração apressada de IA",
+      "resumo": "Denunciante da FAA relata que implantação do sistema SMART de IA deixou controladores de tráfego aéreo 'confusos e frustrados'. Integração acelerada compromete eficiência operacional.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "ChatGPT aceito como prova em processo trabalhista sobre atestado médico",
+      "resumo": "Justiça do Trabalho utilizou histórico de conversa com ChatGPT como evidência em caso de adulteração de atestado médico. Decisão marca precedente no uso de IA como prova documental.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81876/chatgpt-e-usado-como-prova-para-manter-justa-causa/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude descobre segredos ocultos em pesquisa de biologia",
+      "resumo": "Modelo Claude da Anthropic auxiliou em descobertas científicas relevantes em biologia. Demonstra aplicação prática de IA em pesquisa acadêmica de alto nível.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
       "subtema": "Gemini",
-      "titulo": "Google lança Lyria 4 para geração de música",
-      "resumo": "Google apresenta versão melhorada de seu modelo de geração de música Lyria. Ferramenta dedica mais recursos especificamente para produção musical com IA.",
+      "titulo": "Google lança Gemini Nano para música",
+      "resumo": "Google apresenta versão otimizada do Gemini focada em aplicações musicais. Faz parte de estratégia de especialização de modelos para casos de uso específicos.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Regulação & Segurança",
-      "titulo": "EFF pede a Google opção de desativar IA no Search e lança extensão removedora",
-      "resumo": "Electronic Frontier Foundation solicita ao Google permitir desativar IA em resultados de busca e lança extensão gratuita que remove resumos gerados por IA. Ação levanta questão sobre transparência e controle do usuário.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Regulação & Segurança",
-      "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
-      "resumo": "Quatro estados americanos acionam juridicamente empresas de IA por preocupações com riscos de segurança. Ação marca escalada em regulação e responsabilidade legal do setor.",
+      "subtema": "Automação",
+      "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
+      "resumo": "Ações legais alegam que desenvolvedoras de IA não adotam medidas suficientes de segurança. Pressão regulatória se intensifica sobre gigantes do setor.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
       "idioma_original": "en"
     },
     {
-      "tema": "IA & Tech",
-      "subtema": "Regulação & Segurança",
-      "titulo": "Anthropic quer desacelerar desenvolvimento de IA; Wall Street aposta em aceleração",
-      "resumo": "Enquanto Anthropic e pesquisadores de segurança pressionam por restrições no ritmo de desenvolvimento de IA, Wall Street projeta receitas trilionárias. Há conflito entre cautela de segurança e expectativas de mercado.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "idioma_original": "en"
-    },
-    {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "LCI e LCA perdem isenção de IR em 2027; será cobrado 5% de imposto",
-      "resumo": "A partir de 1º de janeiro de 2027, novos investimentos em LCI e LCA estarão sujeitos a imposto de renda de 5%. Mudança afeta estratégia de planejamento de renda fixa de investidores.",
+      "titulo": "LCI e LCA perdem isenção de Imposto de Renda em 2027",
+      "resumo": "A partir de 1º de janeiro de 2027, investimentos em LCI e LCA ficarão sujeitos a IR de 5% sobre ganhos. Mudança afeta estratégia de renda fixa de investidores.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Imposto de Renda",
+      "subtema": "SPED",
       "titulo": "IRPF 2026: Receita abre consulta a 141.594 restituições em 22 de dezembro",
-      "resumo": "Receita Federal libera consulta ao lote residual do IRPF 2026 em 22 de dezembro com 141.594 restituições. Contribuintes podem verificar créditos e corrigir possíveis falhas.",
+      "resumo": "Lote residual do IRPF 2026 será liberado em 22 de dezembro. Contribuintes podem consultar restituições e corrigir falhas no crédito.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81960/irpf-2026-receita-abre-consulta-a-141-594-restituicoes-em-22-de-dezembro/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "IBS e CBS por fora: como recalcular preço e margem",
-      "resumo": "Guia técnico sobre recálculo de IBS e CBS quando cobrados 'por fora' do preço base. Essencial para medir impacto na margem quando valor ao cliente é mantido constante.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Simples Nacional: recursos culturais ficam fora do faturamento",
-      "resumo": "Receita Federal esclarece que valores de Lei Rouanet e Termos de Execução Cultural não integram receita bruta no Simples Nacional, desde que atendam condições específicas.",
+      "titulo": "Simples Nacional: recursos culturais não integram faturamento",
+      "resumo": "Receita Federal confirma que valores da Lei Rouanet e Termos de Execução Cultural ficam de fora da receita bruta, desde que atendam condições específicas.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "ChatGPT",
-      "titulo": "ChatGPT é aceito como prova em processo trabalhista sobre adulteração de atestado",
-      "resumo": "Justiça do Trabalho aceitou histórico de conversa com ChatGPT como prova em caso de adulteração de atestado médico. Decisão marca precedente sobre uso de IA como evidência legal.",
+      "subtema": "Reforma Tributária",
+      "titulo": "Como recalcular preço e margem com IBS e CBS por fora",
+      "resumo": "Guia prático para calcular o impacto da IBS e CBS quando cobrados por fora. Ferramenta essencial para simular preços finais e medir perda de margem.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81876/chatgpt-e-usado-como-prova-para-manter-justa-causa/",
+      "url_original": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Pimco e BlackRock apostam em emergentes para 2027, incluindo Brasil",
+      "resumo": "Principais gestoras reforçam apostas em ativos emergentes, com destaque para juros locais no Brasil e Colômbia. Dólar forte e altas de juros nos EUA pesam na classe.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/",
       "idioma_original": "pt"
     }
   ]
