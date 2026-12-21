@@ -1,0 +1,131 @@
+{
+  "data": "2026-12-21",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "ChatGPT ganha recurso de vídeo no modo Live",
+      "resumo": "OpenAI adicionou capacidade de vídeo ao modo Live do ChatGPT, permitindo que o modelo acompanhe câmera ou tela do celular enquanto ouve e responde em tempo real. Funcionalidade similar à do Gemini do Google.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Anthropic lança novos modelos Sonnet e Opus com melhorias em habilidades 3D",
+      "resumo": "Anthropic anunciou novas versões dos modelos Claude Sonnet e Opus com capacidades aprimoradas para tarefas 3D. Preços permanecem inalterados.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "OpenAI lança Skydive, sistema para controlar computador por voz",
+      "resumo": "OpenAI apresentou Skydive, um modelo de IA agentic que permite aos usuários controlar computadores através de comandos de voz. Ferramenta focada em automação de tarefas rotineiras.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Tech",
+      "titulo": "OpenAI abre acesso a modelos avançados para empresas e pesquisadores",
+      "resumo": "OpenAI iniciativa Voyager concede acesso restrito a modelos IA avançados anteriormente apenas para uso interno. Programa direcionado a empresas e pesquisadores selecionados.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Tech",
+      "titulo": "Epic Games proíbe uso de seus jogos para treinamento de IA",
+      "resumo": "Novos termos de serviço da Epic Games restringem o uso de código, imagens, música e conteúdo de jogos como Fortnite, Rocket League e Fall Guys para treinar modelos de IA.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Tech",
+      "titulo": "Amazon expande acesso ao Alexa+ no Brasil com IA gratuita",
+      "resumo": "Amazon liberou versão com IA aprimorada do Alexa+ para mais usuários brasileiros durante fase de acesso antecipado. Funcionalidade disponível sem custo, com opção de retorno à versão anterior.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Tech",
+      "titulo": "Proton lança serviço de tradução com IA focado em privacidade",
+      "resumo": "Proton apresentou ferramenta de tradução por IA que processa textos, imagens e documentos em 75 idiomas sem reter dados dos usuários ou utilizá-los para treinamento de modelos.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Tech",
+      "titulo": "Pesquisador do Google DeepMind deixa empresa por preocupações com ritmo de avanço da IA",
+      "resumo": "Neel Nanda, pesquisador de interpretabilidade do Google DeepMind, renunciou por temores sobre avanço acelerado da IA. Nanda defende intervenção governamental para desacelerar desenvolvimento de modelos frontier.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Tech",
+      "titulo": "Earendil lança Pi Roam, sistema operacional agentic de código aberto",
+      "resumo": "Earendil, criadora da ferramenta Pi, lançou Pi Roam, um sistema operacional agentic de código aberto. Empresa arrecadou US$ 25 milhões em financiamento Seed.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Toffoli adia cobrança da CBS e novas alíquotas do IBS para 1º de março de 2027",
+      "resumo": "Ministro Dias Toffoli homologou adiamento da reforma tributária para 1º de março de 2027, mantendo regras atuais em janeiro e fevereiro. Decisão permite que empresas se adaptem aos novos sistemas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Votação sobre regulamentação da IA é adiada para fevereiro de 2027",
+      "resumo": "Relatório do deputado Aguinaldo Ribeiro confirmou acordo para votação do projeto de lei sobre IA na Câmara dos Deputados na primeira semana de fevereiro de 2027, já na próxima legislatura.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Simples Nacional e MEI em 2027: mudanças com Reforma Tributária",
+      "resumo": "IBS e CBS entram no Simples Nacional em 2027 com novas regras de recolhimento fora do DAS. MEI também terá novas normas de operacionalização com a reforma tributária.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Novo presidente do Bradesco prevê 2027 desafiador para setor bancário",
+      "resumo": "Alexandre Glüher, novo presidente do conselho do Bradesco, afirmou que 2027 será mais difícil que 2026 para bancos, com desaceleração de crédito e continuidade da inadimplência elevada.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Cripto",
+      "titulo": "PIX bate recorde com 331,3 milhões de transações em um dia",
+      "resumo": "PIX registrou novo recorde na última sexta-feira com 331,3 milhões de operações movimentando R$ 220,7 bilhões. Resultado superou recorde anterior de 330,5 milhões de transações.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+      "idioma_original": "pt"
+    }
+  ]
+}
