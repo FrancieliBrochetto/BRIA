@@ -3,27 +3,27 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "Constituição do Claude é atualizada com novas diretrizes de segurança",
-      "resumo": "Anthropic atualizou as diretrizes da IA Claude para estabelecer limites à sua atuação autônoma. As novas regras reforçam que o modelo deve servir aos humanos e respeitar fronteiras éticas em suas operações.",
+      "subtema": "Segurança",
+      "titulo": "Google corrige 16 falhas de segurança no Chrome",
+      "resumo": "Google lançou atualização corrigindo 16 vulnerabilidades no Chrome, incluindo uma crítica e 13 graves. A nova versão também está sendo distribuída para Android.",
       "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/constituicao-do-claude-e-atualizada-modelo-deve-servir-aos-humanos/",
+      "url_original": "https://tecnoblog.net/noticias/google-corrige-16-falhas-de-seguranca-no-chrome/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Desenvolvedor alerta sobre capacidade do ChatGPT de copiar jogos em minutos",
-      "resumo": "Um desenvolvedor indie denunciou que o ChatGPT replicou seu jogo de corrida — que levou cinco anos para ser criado — em apenas 20 minutos. O caso levanta preocupações sobre propriedade intelectual na era da IA.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/dev-ameca-deixar-industria-apos-chatgpt-copiar-jogo-indie-em-minutos/",
-      "idioma_original": "pt"
+      "subtema": "Claude",
+      "titulo": "Claude descobre segredos ocultos em pesquisa de biologia",
+      "resumo": "Claude está sendo utilizado para descobrir padrões e segredos ocultos em pesquisas biológicas, ampliando aplicações da IA em ciência.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
       "titulo": "Cognition lança agente de codificação Devin para iPhone e iPad",
-      "resumo": "O agente de IA Devin agora funciona em dispositivos móveis, permitindo desenvolvedores delegar tarefas de código, revisar pull requests e fazer merges sem usar computador. A ferramenta expande o acesso à automação de desenvolvimento.",
+      "resumo": "O Devin, agente de IA para programação, agora está disponível em iOS e iPadOS, permitindo que desenvolvedores deleguem tarefas de código sem estar no computador.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "idioma_original": "en"
@@ -31,136 +31,145 @@
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
-      "titulo": "OpenAI Skydive permite controlar computador por voz",
-      "resumo": "OpenAI lançou o Skydive, uma ferramenta que automatiza tarefas no computador através de comandos de voz. O recurso simplifica a automação de processos digitais sem necessidade de programação.",
+      "titulo": "OpenAI Skydive: IA que controla seu computador por voz",
+      "resumo": "OpenAI lançou o Skydive, ferramenta que permite controlar computador completamente por voz, automatizando tarefas e navegação.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Meta apresenta assistente Muse para agendamento automático via WhatsApp",
-      "resumo": "Meta anunciou o Muse, agente de IA que permite aos usuários automatizar conexões sociais e agendar compromissos pelo WhatsApp. O recurso enfrenta questionamento antitruste na Índia pela falta de concorrência.",
+      "subtema": "Gemini",
+      "titulo": "Meta Muse enfrenta desafio antitruste na Índia",
+      "resumo": "ONG indiana pediu ao regulador para bloquear o Muse no WhatsApp, argumentando que assistentes de IA rivais também devem ser permitidos na plataforma.",
       "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-we-ll-get-something-on-the-calendar/",
+      "url_original": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
+      "subtema": "Segurança",
       "titulo": "CEO da Microsoft critica labs de IA por criar crise de segurança e lucrar com ela",
-      "resumo": "Satya Nadella publicou crítica aos laboratórios de IA por criarem vulnerabilidades de cibersegurança e depois comercializarem soluções para corrigi-las. Nadella alertou sobre o ciclo perverso de risco gerado pelas próprias empresas.",
+      "resumo": "Satya Nadella criticou labs de IA por criarem vulnerabilidades de cibersegurança e depois oferecerem soluções como negócio.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "Claude descobre segredos ocultos em biologia com análise de dados",
-      "resumo": "Claude foi utilizado para identificar padrões desconhecidos em dados biológicos, demonstrando a capacidade de IA em descobrir insights científicos. O modelo provou ser ferramenta valiosa para pesquisa em biologia.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Gemini",
-      "titulo": "Google lança modelo Nano Banana especializado em música",
-      "resumo": "Google apresentou nova versão do modelo Gemini focada em análise e geração de música. O Nano Banana oferece eficiência otimizada para tarefas musicais.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
+      "subtema": "Segurança",
       "titulo": "Quatro estados americanos processam labs de IA por riscos de segurança",
-      "resumo": "Autoridades de quatro estados dos EUA ajuizaram ação contra desenvolvedoras de IA, argumentando que os sistemas apresentam riscos de segurança não controlados. A ação marca escalada regulatória em relação à segurança de IA.",
+      "resumo": "Estados americanos acionaram legalmente laboratórios de IA questionando práticas de segurança e potencial prejudício aos usuários.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
       "idioma_original": "en"
     },
     {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
+      "titulo": "Disputa sobre restrições de criptografia entre labs de IA e comunidade americana",
+      "resumo": "Comunidade de criptografia americana questiona restrições recentes de labs de IA em análise criptográfica, levantando preocupações sobre controle de tecnologia.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Visão da Meta: agentes de IA conectando usuários automaticamente",
+      "resumo": "Meta planeja futuro onde agentes de IA de diferentes usuários se conectam automaticamente para agendar compromissos e interagir.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-we-ll-get-something-on-the-calendar",
+      "idioma_original": "en"
+    },
+    {
       "tema": "Mercado Financeiro",
-      "subtema": "Câmbio",
-      "titulo": "Dólar sobe a R$ 5,67 com adiamento da reforma tributária",
-      "resumo": "Dólar fechou em alta de 0,15%, cotado a R$ 5,6647, pressionado pelo adiamento da reforma tributária. Ibovespa caiu 1,35%, a 165.130 pontos, em semana reduzida por Natal.",
+      "subtema": "Ações",
+      "titulo": "Dólar recua com foco em reforma tributária; Ibovespa cai 0,98%",
+      "resumo": "Dólar fechou em queda de 0,02% a R$ 5,65, enquanto Ibovespa recuou 0,98% ponto de vista adiamento da reforma tributária.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Morgan Stanley lista 10 surpresas que podem movimentar mercados globais em 2027",
-      "resumo": "Morgan Stanley identificou riscos de inflação persistente nos EUA, maior busca por ativos seguros e fortalecimento do dólar como principais fatores que podem impactar mercados globais no próximo ano.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/morgan-stanley-lista-10-surpresas-que-podem-movimentar-os-mercados-globais-em-2027/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Varejistas mais baratas da Bolsa oferecem oportunidades em 2027",
-      "resumo": "Desvalorização forte dos papéis varejistas na Bolsa abriu oportunidades de investimento para 2027, segundo analistas. Setor sofreu reprecificação brusca motivada por juros altos e preocupações fiscais.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/as-varejistas-mais-baratas-da-bolsa-para-2027-segundo-analistas/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões",
-      "resumo": "Grupo Casas Bahia protocolou plano de recuperação judicial prevendo descontos em dívidas, ampliação de prazos, conversão de débitos em ações e possível venda de ativos. Espera captar R$ 2 bilhões.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
       "subtema": "Commodities",
-      "titulo": "Petróleo sobe 3% com aumento de ataques a petroleiros no Estreito de Ormuz",
-      "resumo": "Preço do petróleo subiu 3% após quatro petroleiros pegarem fogo próximo ao Estreito de Ormuz, segundo o Irã. Riscos geopolíticos elevam volatilidade no mercado de energia.",
+      "titulo": "Petróleo fecha em alta de 3% por tensões no Oriente Médio",
+      "resumo": "Petróleo subiu 3% com prêmio de risco elevado; Houthis atacaram portos e instalações da Saudi Aramco na Arábia Saudita.",
       "fonte": "InfoMoney",
       "url_original": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-22122026/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "Planejamento 2027: 5 análises essenciais para empresas",
-      "resumo": "Contadores e gestores devem avaliar finanças, custos, tributos, mercado e riscos para preparar as empresas para 2027. Análise estruturada é fundamental para definir metas e estratégias.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81450/planejamento-2027-5-analises-essenciais-para-as-empresas/",
+      "tema": "Mercado Financeiro",
+      "subtema": "Renda Fixa",
+      "titulo": "Taxas de DIs recuam com atenção a dados de inflação",
+      "resumo": "Taxas dos DIs tiveram recuo com foco na divulgação do IPCA-15, prévia da inflação oficial, nesta quarta-feira.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/taxas-dos-dis-recuam-de-olho-em-dados-de-inflacao/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Férias coletivas: regras, prazos e pagamento segundo a CLT",
-      "resumo": "Contabilistas precisam entender regras de férias coletivas, prazos de comunicação e obrigações de pagamento previstos na CLT. Conhecimento garante conformidade trabalhista das empresas.",
+      "titulo": "13º salário pode ser pago após 20 de dezembro em 2026",
+      "resumo": "Segunda parcela do 13º salário deve ser antecipada em 2026 pois prazo legal cai em domingo; confira as datas corretas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/80406/13o-salario-empresas-podem-pagar-depois-do-dia-20-de-dezembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Férias coletivas: regras, prazos e pagamento segundo CLT",
+      "resumo": "Resumo das regras de férias coletivas incluindo prazos de comunicação, procedimentos de pagamento e obrigações empresariais.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "SPED",
-      "titulo": "Fechamento contábil de 2026: checklist para contadores",
-      "resumo": "Contadores devem revisar conciliações, estoques, provisões e obrigações fiscais antes de fechar balanço de 2026. Checklist estruturado evita erros no encerramento do exercício.",
+      "subtema": "Contabilidade",
+      "titulo": "Fechamento contábil 2026: checklist para contadores",
+      "resumo": "Checklist essencial abordando conciliações, estoques, provisões e obrigações fiscais para fechamento do balanço de 2026.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/80405/fechamento-contabil-de-2026-checklist-para-contadores/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Planejamento 2027: 5 análises essenciais para empresas",
+      "resumo": "Guia com análises de finanças, custos, tributos, mercado e riscos para preparar empresas e definir metas em 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81450/planejamento-2027-5-analises-essenciais-para-as-empresas/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Automação",
       "titulo": "IA na sombra: riscos e oportunidades para empresas",
-      "resumo": "Uso não autorizado de ferramentas de IA em empresas apresenta riscos de segurança da informação. Gestores devem orientar funcionários sobre uso responsável da tecnologia para mitigar ameaças.",
+      "resumo": "Análise dos riscos da IA não autorizada em empresas, desafios de segurança da informação e orientações para uso responsável.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81407/ia-na-sombra-riscos-e-oportunidades-para-empresas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Itália intensifica cobrança de impostos em gigantes de tecnologia",
+      "resumo": "Itália ampliou investigação fiscal sobre Spotify, TikTok e Google, questionando se deixaram de pagar IVA sobre serviços digitais.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Casas Bahia apresenta plano de recuperação judicial para R$ 17,3 bilhões",
+      "resumo": "Casas Bahia apresentou plano para renegociar R$ 17,3 bilhões em dívidas com descontos, prazos ampliados e conversão em ações.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
       "idioma_original": "pt"
     }
   ]
