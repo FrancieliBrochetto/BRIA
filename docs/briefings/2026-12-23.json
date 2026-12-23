@@ -3,36 +3,18 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "Claude agora salva senhas de sites automaticamente",
-      "resumo": "Claude adicionou recurso de gerenciamento de senhas, permitindo que usuários escolham em quais sites a IA terá permissão para fazer login automaticamente. Funcionalidade estreia nos EUA.",
+      "subtema": "Automação",
+      "titulo": "Plataforma do governo usa IA para cruzar perfil de pesquisadores com editais",
+      "resumo": "Governo lançou plataforma gratuita que utiliza inteligência artificial para conectar pesquisadores com chamadas de financiamento. A ferramenta analisa o perfil acadêmico e recomenda editais relevantes automaticamente.",
       "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+      "url_original": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Segurança & Hacking",
-      "titulo": "Cloudflare registra salto de 3.000% em chamadas de resposta a ataques em dezembro",
-      "resumo": "Ferramentas de hacking alimentadas por IA estão permitindo que atacantes, incluindo estados-nações, acelerem campanhas e explorem vulnerabilidades de segurança negligenciadas. Aumento significativo em dezembro.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Cognition leva agente de codificação Devin para iPhone e iPad",
-      "resumo": "Desenvolvedores podem agora delegar tarefas de codificação, revisar pull requests e fazer merge de código diretamente de dispositivos móveis sem necessidade de computador.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI lança Skydive para controlar computador por voz",
-      "resumo": "Novo recurso permite que usuários controlem seus computadores por comando de voz, executando tarefas sem necessidade de interação manual.",
+      "titulo": "OpenAI lança Skydive: controle de computador por voz",
+      "resumo": "OpenAI apresentou Skydive, ferramenta que permite controlar o computador por comandos de voz. A tecnologia automatiza tarefas e oferece interface alternativa para interação com máquinas.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
@@ -40,62 +22,71 @@
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Claude descobre segredos ocultos da biologia",
-      "resumo": "Claude está sendo utilizado para descobrir insights significativos em pesquisas de biologia, demonstrando aplicações práticas em análise científica.",
+      "titulo": "Claude descobre segredos ocultos em pesquisas de biologia",
+      "resumo": "Claude, modelo de IA da Anthropic, está sendo usado para identificar padrões e descobertas não exploradas em dados biológicos. A aplicação demonstra potencial da IA em pesquisa científica.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Regulação",
+      "subtema": "Automação",
+      "titulo": "Cognition traz agente de codificação Devin para iPhone e iPad",
+      "resumo": "Devin, agente de IA para codificação, agora está disponível em dispositivos móveis. Desenvolvedores podem delegar tarefas de código, revisar pull requests e fazer merges sem estar no computador.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Sony patenteia IA capaz de antecipar comandos no PlayStation",
+      "resumo": "Sony pediu patente de tecnologia que usa IA para prever comandos do jogador antes do botão ser totalmente pressionado. O objetivo é reduzir latência na resposta do console.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/sony-pode-usar-ia-para-antecipar-comandos-no-playstation/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
+      "titulo": "Cloudflare registra aumento de 3.000% em chamadas sobre ataques cibernéticos em dezembro",
+      "resumo": "Ferramentas de hacking alimentadas por IA estão permitindo atacantes, incluindo estados-nação, acelerar campanhas e explorar vulnerabilidades de segurança negligenciadas. Aumento dramático de incidentes relacionados a IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Agentes de IA na Anthropic rodam operações enquanto humanos tentam acompanhar",
+      "resumo": "Relatório mostra que Anthropic, primeira empresa de IA de capital aberto, é operada por dezenas de milhares de agentes de IA. Humanos enfrentam desafio de supervisionar e controlar a autonomia da tecnologia.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google lança modelo Nano para música com capacidades avançadas",
+      "resumo": "Google apresentou versão especializada de modelo de IA para processamento e análise de música. Faz parte da estratégia de criar modelos específicos para diferentes domínios.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
       "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
-      "resumo": "Ações legais foram movidas contra laboratórios de IA questionando medidas de segurança implementadas pelas empresas.",
+      "resumo": "Ações legais foram movidas contra empresas de IA em quatro estados dos EUA, questionando práticas de segurança e potenciais riscos associados à tecnologia. Demonstra crescente pressão regulatória.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
       "idioma_original": "en"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Construtoras podem voltar a brilhar na Bolsa com queda de pressão nos juros",
-      "resumo": "Analistas apontam que grande parte das notícias negativas do setor já está incorporada nos preços, abrindo espaço para recuperação das ações de construtoras.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Ações de PRIO e Brava caem com queda do petróleo; Petrobras sobe",
-      "resumo": "Preços do petróleo caem após Trump sinalizar falta de planos imediatos para ataques ao Irã, afetando diferentemente as cotações de empresas do setor.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Índices",
-      "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
-      "resumo": "Mercado de renda variável fechado em 24 e 25 de dezembro; bolsas norte-americanas funcionam com fechamento antecipado na quinta-feira.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Mercado Livre corta comissão de afiliados e economiza US$ 113 milhões",
-      "resumo": "MELI34 reduz comissões de afiliados e permite escolha de janela de atribuição de 7 dias em vez de 24 horas, resultando em economia significativa.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/mercado-livre-meli34-corta-comissao-de-afiliados-e-pode-economizar-us-113-mi/",
-      "idioma_original": "pt"
-    },
-    {
       "tema": "Contabilidade & Legislação",
       "subtema": "Reforma Tributária",
-      "titulo": "Resolução CGSN nº 199 define ajuste de IBS e CBS para Simples Nacional em 2027",
-      "resumo": "Resolução estabelece procedimentos para empresas do Simples Nacional ajustarem apuração de IBS e CBS quando dados de receita e folha ainda estiverem incompletos no novo ano.",
+      "titulo": "Resolução CGSN nº 199 define regras de ajuste de IBS e CBS no Simples Nacional",
+      "resumo": "Resolução detalha quando empresas do Simples Nacional devem ajustar apuração de IBS e CBS durante transição tributária. Define procedimentos para 2027 enquanto dados de receita e folha não estão completos.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/",
       "idioma_original": "pt"
@@ -103,19 +94,28 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Demissão no fim de ano: direitos do trabalhador",
-      "resumo": "Orientação sobre verbas rescisórias devidas, incluindo 13º salário, férias, FGTS e aviso prévio em caso de demissão no período de encerramento do ano.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/80608/demissao-no-fim-do-ano-veja-os-direitos-do-trabalhador/",
+      "titulo": "Novas bombas de combustível com tecnologia anti-fraude obrigatórias até 2031",
+      "resumo": "Conmetro aprovou novas regras: postos de combustível brasileiros devem trocar ou modernizar bombas até 31 de dezembro de 2031. Objetivo é garantir quantidade correta ao consumidor e dificultar fraudes.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Imposto de Renda",
-      "titulo": "INSS oferece nova oportunidade de reanálise de benefício negado",
-      "resumo": "Sistema permite solicitação de reanálise para beneficiários que tiveram pedidos negados, com procedimentos específicos a serem observados.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81295/inss-negou-o-beneficio-agora-existe-uma-nova-chance-de-reanalise/",
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Acionistas da Azzas aprovam cisão da Soma",
+      "resumo": "Assembleia de acionistas da Azzas 2154 aprovou cisão da marca Soma, com presença de acionistas representando 74,07% do capital com direito a voto. Movimentação societária importante no setor.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Commodities",
+      "titulo": "Petróleo cai 3% em sessão de ajuste após alinhamento EUA-Israel",
+      "resumo": "Petróleo recuou 3% em sessão de correção após encontro entre EUA e Israel. Commodity havia subido mais de 3% na sessão anterior.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
       "idioma_original": "pt"
     }
   ]
