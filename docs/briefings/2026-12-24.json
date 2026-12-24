@@ -1,0 +1,158 @@
+{
+  "data": "2026-12-24",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "IA identifica teste nuclear chinês em foto histórica de 1968",
+      "resumo": "Pesquisador usou o modelo Claude Opus 5.6 da Anthropic para identificar um teste nuclear chinês em fotografias da missão Apollo 8 de 1968. Demonstração prática do uso de IA em análise de imagens históricas e científicas.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "App de tarefas Things integra ChatGPT e Claude",
+      "resumo": "Aplicativo popular de produtividade agora permite usar ChatGPT ou Claude para criar tarefas, organizar projetos e gerenciar agendas por voz. Integração facilita automação de fluxos de trabalho.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "OpenAI Skydive automatiza controle do computador por voz",
+      "resumo": "Nova ferramenta OpenAI Skydive permite controlar computador inteiramente por comandos de voz. Avança na automação de tarefas desktop sem necessidade de interface tradicional.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
+      "titulo": "WhatsApp ativa criptografia pós-quântica nas mensagens",
+      "resumo": "Recurso é ativado automaticamente e complementa a criptografia de ponta a ponta existente. Proteção chega a Android e iPhone para blindar mensagens contra ataques futuros.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/whatsapp-comeca-a-liberar-criptografia-pos-quantica-para-mensagens/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
+      "titulo": "Palo Alto Networks adquire Terra Security para proteção contra ataques de IA",
+      "resumo": "Aquisição visa ajudar organizações a identificar e corrigir vulnerabilidades antes que atacantes de IA as explorem. Estratégia defensiva contra ameaças emergentes de segurança.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação",
+      "titulo": "Sam Altman propõe agência federal para segurança de IA",
+      "resumo": "CEO da OpenAI afirma que modelos de IA são mais inteligentes que humanos em áreas importantes e requerem supervisão governamental. Defende criação de estrutura regulatória específica.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Anthropic opera com agentes de IA enquanto humanos tentam acompanhar",
+      "resumo": "Primeira empresa de IA a abrir capital é operada por dezenas de milhares de agentes autônomos, com humanos enfrentando dificuldade em supervisionar. Relato de pesquisadores independentes revela transformação organizacional.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação",
+      "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
+      "resumo": "Estados americanos entram com ações judiciais contra desenvolvedoras de IA por questões de segurança e risco. Primeira onda de litígios em nível estadual sobre responsabilidade de IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Política Internacional",
+      "titulo": "China ameaça retaliar se EUA restringirem exportação de chips de IA",
+      "resumo": "China promete contramedidas se administração Trump sancionar projeto que amplia restrições à exportação de chips de inteligência artificial. Escalada em disputa tecnológica sino-americana.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/24/pro/china-ameaca-retaliar-se-eua-restringirem-exportacao-de-chips-de-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Privacidade",
+      "titulo": "Justiça holandesa suspende vendas de óculos inteligentes da Meta",
+      "resumo": "Decisão liminar representa restrição mais abrangente já imposta globalmente a óculos inteligentes com câmera. Questão central é proteção de privacidade e coleta de dados de terceiros.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/consumo/justica-holandesa-manda-suspender-vendas-de-oculos-inteligentes-da-meta/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Vale perde força no fim de 2026 com preocupações chinesas",
+      "resumo": "Após iniciar ano em alta, ações da Vale (VALE3) caíram com preocupações sobre demanda chinesa e queda nos preços do minério de ferro. Desempenho reflete volatilidade do setor de commodities.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/vale3-quanto-valeriam-r-10-mil-investidos-na-vale-em-janeiro-de-2026/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Bolsas americanas sobem com extensão de trégua comercial EUA-China",
+      "resumo": "Índice de volatilidade CBOE caiu para mínima em dois meses após extensão de acordo comercial. Alívio geopolítico impulsiona recuperação nos mercados internacionais.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Receita Federal reabre ambiente Beta da CBS em janeiro para testes",
+      "resumo": "Plataforma de Arrecadação de Contribuições e Impostos reabre em 4 de janeiro para testes com documentos reais antes da cobrança em março. Empresas devem preparar sistemas para nova regime.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Salário mínimo 2027 fixado em R$ 1.743 com novo divisor por hora",
+      "resumo": "Decreto nº 13.219 estabelece piso nacional de R$ 1.743/mês e R$ 58,10/dia para 2027. A partir de 16 de dezembro, divisor de horas muda de 210 para 200, impactando cálculo do salário/hora.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81995/decreto-no-13-219-fixa-salario-minimo-de-2027-em-r-1-743-e-define-dois-valores-por-hora/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Discussão sobre tetos do Simples Nacional fica para 2027",
+      "resumo": "Câmara adia votação do PLP 108/21 que discute limites para enquadramento no Simples Nacional. Empresas devem manter limites atuais no planejamento de janeiro de 2027.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "Trabalhar na véspera de Natal não garante folga ou pagamento extra",
+      "resumo": "24 de dezembro não é feriado obrigatório nem garante compensação automática. Regras de jornada, banco de horas e trabalho após meia-noite seguem normas convencionais.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81308/trabalhar-na-vespera-de-natal-gera-folga-ou-pagamento-extra/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Governo divulga novo calendário de pagamento do Bolsa Família",
+      "resumo": "Ministério do Desenvolvimento publicou portaria com novo cronograma de benefícios mensais distribuídos em quatro dias úteis a partir da terceira semana de cada mês. Ordem segue último dígito do NIS.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
+      "idioma_original": "pt"
+    }
+  ]
+}
