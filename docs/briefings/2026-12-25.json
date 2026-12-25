@@ -5,61 +5,61 @@
       "tema": "IA & Tech",
       "subtema": "IA - Geral",
       "titulo": "Estudo identifica centenas de trabalhos científicos com dados gerados por computador",
-      "resumo": "Investigação encontrou centenas de estudos acadêmicos utilizando números gerados aleatoriamente por computador. A descoberta aponta problemas de integridade em pesquisas que usam IA para gerar dados.",
+      "resumo": "Investigação encontrou centenas de estudos que utilizavam números gerados aleatoriamente por computador em vez de dados reais. A descoberta levanta questões sobre a integridade de pesquisas científicas e a reprodutibilidade de resultados.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Privacidade e Regulação",
-      "titulo": "Países Baixos proíbem óculos inteligentes da Meta por falhas de privacidade",
-      "resumo": "Tribunal holandês proibiu a venda dos óculos inteligentes da Meta devido a deficiências nos mecanismos de privacidade. A decisão impede que a Meta use gravações de moradores para treinar modelos de IA.",
+      "subtema": "IA - Geral",
+      "titulo": "Países Baixos proíbem venda de óculos inteligentes Meta por falhas de privacidade",
+      "resumo": "Decisão judicial impede a venda dos óculos inteligentes da Meta nos Países Baixos. A proibição se deve a mecanismos insuficientes de privacidade e uso de gravações de moradores para treinar modelos de IA sem consentimento.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Aplicativo de tarefas Things agora integra ChatGPT e Claude",
-      "resumo": "O app Things permite aos usuários solicitar aos assistentes de IA para criar to-dos, organizar projetos e gerenciar agendas. Integração facilita automação de gestão de tarefas.",
+      "subtema": "IA - Geral",
+      "titulo": "App de tarefas Things integra ChatGPT e Claude para organização de projetos",
+      "resumo": "O popular aplicativo de tarefas Things agora funciona com ChatGPT e Claude. Usuários podem pedir aos assistentes de IA para criar tarefas, organizar projetos e gerenciar agendas diretamente na plataforma.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Segurança e Regulação",
-      "titulo": "Sam Altman propõe nova agência federal para segurança de IA",
-      "resumo": "CEO da OpenAI afirma que modelos de IA são mais inteligentes que humanos em aspectos importantes e requerem supervisão governamental. Proposta busca criar estrutura federal dedicada à segurança da IA.",
+      "subtema": "IA - Geral",
+      "titulo": "Sam Altman propõe nova agência federal para regulação de segurança em IA",
+      "resumo": "CEO da OpenAI afirma que modelos de IA são mais inteligentes que humanos em áreas importantes e que a segurança de IA requer atenção do governo federal. Altman propõe criação de órgão específico para supervisionar o desenvolvimento seguro da tecnologia.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
+      "subtema": "IA - Geral",
+      "titulo": "Anthropic é operada por dezenas de milhares de agentes de IA, diz relatório",
+      "resumo": "Primeira empresa de IA a abrir capital é controlada por agentes de IA enquanto humanos tentam acompanhar. Pesquisadores independentes que estudam a empresa revelam que a operação está significativamente automatizada.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
       "subtema": "Claude",
-      "titulo": "Claude da Anthropic descobre segredos ocultos em pesquisas de biologia",
-      "resumo": "Claude está sendo utilizado para descobrir insights não identificados anteriormente em pesquisas biológicas. IA de linguagem demonstra aplicação prática em análise científica avançada.",
+      "titulo": "Claude descobre segredos ocultos em pesquisa de biologia",
+      "resumo": "Claude, modelo de IA da Anthropic, está sendo usado para descobrir novos insights em pesquisa biológica. A tecnologia está ajudando cientistas a identificar padrões e conexões em dados de forma mais rápida e eficiente.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Segurança e Regulação",
-      "titulo": "Quatro estados nos EUA processam laboratórios de IA por riscos de segurança",
-      "resumo": "Ação conjunta de estados americanos contra empresas de IA por preocupações com segurança. Litigação reflete crescente escrutínio regulatório sobre desenvolvimento de modelos de IA.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Skydive do OpenAI permite controlar computador por voz",
-      "resumo": "Novo recurso do OpenAI permite controlar computador através de comando de voz. Sistema demonstra avanço em automação de tarefas desktop por interação natural.",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI Skydive permite controlar computador por voz",
+      "resumo": "Novo recurso do OpenAI permite que usuários controlem seus computadores através de comandos de voz. Skydive automatiza tarefas executando instruções faladas em tempo real.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
@@ -67,37 +67,64 @@
     {
       "tema": "IA & Tech",
       "subtema": "IA - Geral",
-      "titulo": "Agentes de IA dirigem operações da Anthropic enquanto humanos tentam acompanhar",
-      "resumo": "Relatórios indicam que dezenas de milhares de agentes de IA operam internamente na Anthropic, primeira empresa de IA de capital aberto. Humanos enfrentam desafios para supervisionar operações automatizadas.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "titulo": "Quatro estados americanos processam laboratórios de IA por riscos de segurança",
+      "resumo": "Estados americanos acionam a justiça contra desenvolvedoras de IA, questionando a segurança dos modelos. Ação busca regulação mais rigorosa e responsabilização das empresas pelos riscos associados à tecnologia.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
       "idioma_original": "en"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "Novo DANFE da Reforma Tributária passa a incluir campos de IBS e CBS",
-      "resumo": "Leiaute atualizado do DANFE agora apresenta campos para IBS, CBS e Imposto Seletivo. Empresas devem conferir os novos campos conforme implementação da reforma tributária.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+      "tema": "IA & Tech",
+      "subtema": "IA - Geral",
+      "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+      "resumo": "Ataque cibernético atingiu plataforma de declaração alfandegária coreana, comprometendo informações pessoais e documentos de passageiros. Autoridades investigam possível uso de IA para perpetrar o cibercrime.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Geral",
+      "titulo": "Tecnologia ajuda Brasil a identificar sinais de surtos de doenças",
+      "resumo": "Inteligência epidemiológica cruza dados de atendimentos, exames e atenção primária para detectar potenciais surtos. Sistema requer expansão de infraestrutura, equipes especializadas e formação continuada.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/como-a-tecnologia-ajuda-a-identificar-sinais-de-surtos-de-doencas-no-brasil/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas - Trabalhista",
+      "subtema": "Leis Novas",
+      "titulo": "Empresa pode escolher quando funcionário tira férias",
+      "resumo": "CLT permite que empregador defina período de férias, inclusive no fim do ano, mas exige aviso prévio e cumprimento de regras legais. Decisão final sobre datas deve respeitar direitos trabalhistas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Banco de horas no fim de ano permite folgas em Natal e Ano-Novo",
+      "resumo": "Compensação de jornada pode permitir folgas durante o recesso, mas depende das regras legais, acordo coletivo aplicável e saldo disponível. Funcionário deve verificar sua situação com departamento de RH.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81455/banco-de-horas-no-fim-do-ano-permite-folgar-no-natal-e-ano-novo/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
       "titulo": "Trabalho temporário exige intermediação de empresa registrada",
-      "resumo": "Contratação de trabalhadores temporários deve ser feita via empresa registrada conforme legislação. Empresas não podem contratar temporários diretamente em situações onde intermediação é obrigatória.",
+      "resumo": "Contratação de trabalhador temporário requer intermediação obrigatória de empresa registrada. Empregador não pode fazer contrato direto, exceto em casos específicos permitidos pela legislação.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "BBAS3: Banco do Brasil pressiona bolsa com deterioração de crédito rural e inadimplência",
-      "resumo": "Papel do Banco do Brasil sofreu queda em janeiro de 2026 devido ao aumento da inadimplência e resultados abaixo das expectativas. Crédito rural em deterioração impacta desempenho da ação.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/",
+      "tema": "Contabilidade & Legislação",
+      "subtema": "SPED",
+      "titulo": "Balanço patrimonial: como avaliar a empresa através do demonstrativo",
+      "resumo": "Demonstrativo reúne bens, direitos e obrigações do negócio, essencial para análise financeira. Ferramenta permite empresários visualizar saúde financeira e tomar decisões estratégicas baseadas em dados contábeis.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81154/balanco-patrimonial-entenda-como-avaliar-a-empresa/",
       "idioma_original": "pt"
     }
   ]
