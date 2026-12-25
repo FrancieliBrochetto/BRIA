@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-25",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Geral",
+      "titulo": "Estudo identifica centenas de trabalhos científicos com dados gerados por computador",
+      "resumo": "Investigação encontrou centenas de estudos acadêmicos utilizando números gerados aleatoriamente por computador. A descoberta aponta problemas de integridade em pesquisas que usam IA para gerar dados.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Privacidade e Regulação",
+      "titulo": "Países Baixos proíbem óculos inteligentes da Meta por falhas de privacidade",
+      "resumo": "Tribunal holandês proibiu a venda dos óculos inteligentes da Meta devido a deficiências nos mecanismos de privacidade. A decisão impede que a Meta use gravações de moradores para treinar modelos de IA.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Aplicativo de tarefas Things agora integra ChatGPT e Claude",
+      "resumo": "O app Things permite aos usuários solicitar aos assistentes de IA para criar to-dos, organizar projetos e gerenciar agendas. Integração facilita automação de gestão de tarefas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Segurança e Regulação",
+      "titulo": "Sam Altman propõe nova agência federal para segurança de IA",
+      "resumo": "CEO da OpenAI afirma que modelos de IA são mais inteligentes que humanos em aspectos importantes e requerem supervisão governamental. Proposta busca criar estrutura federal dedicada à segurança da IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude da Anthropic descobre segredos ocultos em pesquisas de biologia",
+      "resumo": "Claude está sendo utilizado para descobrir insights não identificados anteriormente em pesquisas biológicas. IA de linguagem demonstra aplicação prática em análise científica avançada.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Segurança e Regulação",
+      "titulo": "Quatro estados nos EUA processam laboratórios de IA por riscos de segurança",
+      "resumo": "Ação conjunta de estados americanos contra empresas de IA por preocupações com segurança. Litigação reflete crescente escrutínio regulatório sobre desenvolvimento de modelos de IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Skydive do OpenAI permite controlar computador por voz",
+      "resumo": "Novo recurso do OpenAI permite controlar computador através de comando de voz. Sistema demonstra avanço em automação de tarefas desktop por interação natural.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Geral",
+      "titulo": "Agentes de IA dirigem operações da Anthropic enquanto humanos tentam acompanhar",
+      "resumo": "Relatórios indicam que dezenas de milhares de agentes de IA operam internamente na Anthropic, primeira empresa de IA de capital aberto. Humanos enfrentam desafios para supervisionar operações automatizadas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Novo DANFE da Reforma Tributária passa a incluir campos de IBS e CBS",
+      "resumo": "Leiaute atualizado do DANFE agora apresenta campos para IBS, CBS e Imposto Seletivo. Empresas devem conferir os novos campos conforme implementação da reforma tributária.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas - Trabalhista",
+      "titulo": "Trabalho temporário exige intermediação de empresa registrada",
+      "resumo": "Contratação de trabalhadores temporários deve ser feita via empresa registrada conforme legislação. Empresas não podem contratar temporários diretamente em situações onde intermediação é obrigatória.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81310/empresa-pode-contratar-trabalhador-temporario-diretamente/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "BBAS3: Banco do Brasil pressiona bolsa com deterioração de crédito rural e inadimplência",
+      "resumo": "Papel do Banco do Brasil sofreu queda em janeiro de 2026 devido ao aumento da inadimplência e resultados abaixo das expectativas. Crédito rural em deterioração impacta desempenho da ação.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/bbas3-quanto-renderam-r-10-mil-investidos-no-banco-do-brasil-em-janeiro-de-2026/",
+      "idioma_original": "pt"
+    }
+  ]
+}
