@@ -1,0 +1,104 @@
+{
+  "data": "2026-12-26",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Privacidade e Regulação",
+      "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "resumo": "Decisão judicial dos Países Baixos impede a venda de óculos inteligentes da Meta por falhas nos mecanismos de privacidade. A proibição inclui o uso de gravações de moradores para treinar modelos de IA.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude digs up biology's hidden secrets",
+      "resumo": "Claude, modelo de IA da Anthropic, está sendo utilizado para descobrir insights ocultos em pesquisas biológicas, ampliando aplicações de IA em ciência.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "Popular to-do app Things agora funciona com ChatGPT e Claude",
+      "resumo": "Aplicativo Things integrou ChatGPT e Claude permitindo criar tarefas, organizar projetos e gerenciar agendas usando comandos de IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Segurança e Regulação",
+      "titulo": "Pesquisadores deixam trabalho por preocupações com segurança de IA",
+      "resumo": "Cientistas estão abandonando projetos de IA (pace-quitting) devido ao receio de que o desenvolvimento ultrapasse as medidas de segurança, impulsionando pressão por regulação.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Segurança e Regulação",
+      "titulo": "Sam Altman propõe nova agência federal para segurança de IA",
+      "resumo": "CEO da OpenAI afirma que modelos de IA são mais inteligentes que humanos em aspectos importantes e defende criação de agência federal para supervisionar segurança.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Segurança e Regulação",
+      "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
+      "resumo": "Estados americanos entraram com ações judiciais contra empresas de IA alegando riscos de segurança relacionados ao desenvolvimento descontrolado de modelos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "OpenAI Skydive permite controlar computador por voz",
+      "resumo": "Novo recurso do OpenAI permite aos usuários automatizar tarefas no computador através de comandos de voz, integrando IA como assistente de automação pessoal.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA - Aplicações",
+      "titulo": "Google lança Nano Banana para análise musical com IA",
+      "resumo": "Google desenvolveu modelo de IA dedicado para processamento musical, expandindo aplicações de IA em análise de áudio.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/google-gives-music-its-own-nano-banana",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
+      "resumo": "Checklist essencial para encerramento anual incluindo verificação de saldos, recebimentos, pagamentos e estoque para preparar planejamento de janeiro.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Contabilidade para PMEs: o que organizar antes de 2027",
+      "resumo": "Pequenas e médias empresas devem revisar documentos, planejamento tributário, fluxo de caixa e obrigações fiscais para começar 2027 com contas organizadas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Legislação Trabalhista",
+      "titulo": "Empresa pode escolher quando funcionário tira férias?",
+      "resumo": "CLT permite que empregador defina período de férias, incluindo fim de ano, mas exige aviso prévio e cumprimento de regras específicas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81149/empresa-pode-escolher-quando-o-funcionario-tira-ferias/",
+      "idioma_original": "pt"
+    }
+  ]
+}
