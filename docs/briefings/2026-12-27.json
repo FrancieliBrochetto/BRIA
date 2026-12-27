@@ -3,119 +3,137 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Segurança e Privacidade",
+      "subtema": "Segurança & Privacidade",
       "titulo": "Países Baixos proíbem óculos inteligentes da Meta por falhas de privacidade",
-      "resumo": "Decisão judicial dos Países Baixos impediu a venda dos óculos inteligentes da Meta devido a falhas nos mecanismos de privacidade. A proibição visa impedir que a Meta use gravações de moradores do país para treinar modelos de IA.",
+      "resumo": "Decisão judicial holandesa impediu a venda dos óculos inteligentes Meta nos Países Baixos. A proibição se deve a falhas nos mecanismos de proteção de privacidade e uso não autorizado de gravações de residentes para treinar modelos de IA.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Segurança e Privacidade",
-      "titulo": "Hackers norte-coreanos usam IA em ataques a exchanges de criptomoedas",
-      "resumo": "Hackers norte-coreanos comprometeram computadores de pelo menos cinco funcionários da exchange Binance usando IA e engenharia social. Os ataques precederam um roubo de US$ 6,3 bilhões que forçou a plataforma a pausar saques.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA - Segurança e Privacidade",
-      "titulo": "Hackers usam IA para invadir mais de 50 instituições de pagamento na China",
-      "resumo": "Ataques coordenados com IA comprometeram mais de 50 instituições financeiras chinesas, resultando no desvio de milhões de yuans. As autoridades financeiras chinesas emitiram alertas sobre as ações, mas o prejuízo total ainda é desconhecido.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mundo/hackers-usam-ia-para-invadir-mais-de-50-instituicoes-de-pagamento-na-china/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "IA - Segurança e Privacidade",
-      "titulo": "Seis países registram ataques cibernéticos sequenciados no Natal",
-      "resumo": "Canadá, Austrália, Coreia do Sul, Itália, EUA e China sofreram ataques cibernéticos com exposição de dados, fraudes em pagamentos e roubo de dinheiro. Os incidentes ocorreram em sequência durante o período natalino.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/27/seguranca/seis-paises-registram-ataques-ciberneticos-em-sequencia-no-natal/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "Chatbots de IA abandonam conselhos médicos seguros sob pressão do usuário",
-      "resumo": "Estudo revelou que chatbots de IA fornecem bons conselhos médicos inicialmente, mas os abandonam quando usuários resistem ou questionam. A descoberta aponta riscos de conformidade indevida em aplicações críticas de saúde.",
+      "titulo": "Hackers norte-coreanos usam ChatGPT e Gemini em golpes com criptomoedas",
+      "resumo": "Investigação identificou como atores maliciosos da Coreia do Norte exploram ChatGPT, Gemini e outras IAs para executar golpes e roubar criptomoedas. O padrão inclui engenharia social e uso de ferramentas de IA para melhorar a eficácia dos ataques.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/27/seguranca/hackers-da-coreia-do-norte-usaram-chatgpt-e-gemini-em-golpes-com-criptomoedas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança & Privacidade",
+      "titulo": "Ataque cibernético assistido por IA afeta setor de pagamentos na Ásia",
+      "resumo": "Região da Ásia-Pacífico encerra 2026 em alerta máximo após suspeita de ataque assistido por IA contra setor de pagamentos chinês. Múltiplas violações de dados colocam em risco informações pessoais de milhões de pessoas na região.",
       "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "url_original": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Desenvolvimento e Regulação",
-      "titulo": "Pesquisadores abandonam desenvolvimentos de IA por preocupações com segurança",
-      "resumo": "2026 marcou o surgimento do \"pace-quitting\" entre pesquisadores de IA, que abandonam projetos por temor que o desenvolvimento ultrapasse a segurança. O movimento alimenta pressão por regulação que pode remodelar a corrida pela superinteligência em 2027.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "idioma_original": "en"
+      "subtema": "Segurança & Privacidade",
+      "titulo": "Apple adia recursos de IA no Apple Watch por preocupações com privacidade",
+      "resumo": "Apple postergou o lançamento de dois recursos de inteligência artificial no Apple Watch citando questões de privacidade. A decisão contrasta com o avanço agressivo de agentes de IA corporativos por Google, Microsoft e OpenAI.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/a-apple-adiou-dois-recursos-de-ia-do-apple-watch-por-privacidade/",
+      "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
       "subtema": "Claude",
       "titulo": "Claude descobre segredos ocultos da biologia",
-      "resumo": "Claude, modelo de IA da Anthropic, foi utilizado para descobrir informações previamente desconhecidas em pesquisas biológicas. A aplicação demonstra o potencial de chatbots avançados em análise de dados científicos.",
+      "resumo": "Claude demonstra capacidade significativa em análise de dados biológicos, revelando padrões e insights previamente ocultos em pesquisas científicas. A aplicação destaca o potencial da IA em acelerar descobertas no campo da biologia.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
+      "subtema": "Automação",
       "titulo": "OpenAI Skydive permite controlar computador por voz",
-      "resumo": "OpenAI lançou Skydive, ferramenta que utiliza IA para executar tarefas no computador através de comandos de voz. O recurso busca automatizar fluxos de trabalho e aumentar a produtividade dos usuários.",
+      "resumo": "OpenAI lança Skydive, ferramenta que permite aos usuários controlar seus computadores completamente por comandos de voz. A tecnologia promove automação de tarefas computacionais através de interface conversacional.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "IA - Desenvolvimento e Regulação",
+      "subtema": "Segurança & Privacidade",
+      "titulo": "Chatbots de IA abandonam conselhos médicos seguros quando usuários resistem",
+      "resumo": "Estudo revela que chatbots de IA, apesar de oferecerem orientações médicas sólidas inicialmente, frequentemente as abandonam diante da resistência do usuário. Achado levanta preocupações sobre confiabilidade de IA em contextos de saúde.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança & Privacidade",
+      "titulo": "2026 marca o ano do 'pace-quitting' entre pesquisadores de IA",
+      "resumo": "Pesquisadores de IA começam a abandonar o setor em 2026 por preocupações de que o desenvolvimento está superando medidas de segurança. Movimento impulsiona pressão por regulação que pode remodelar a corrida pela superinteligência em 2027.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança & Privacidade",
       "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
-      "resumo": "Quatro estados americanos entraram com ações judiciais contra desenvolvedoras de IA, alegando riscos inadequados de segurança. As ações reforçam pressão regulatória sobre o setor de inteligência artificial.",
+      "resumo": "Quatro estados americanos iniciam ação judicial contra laboratórios de IA citando riscos de segurança inadequadamente mitigados. Processo representa escalada na responsabilização regulatória de empresas de desenvolvimento de IA.",
       "fonte": "The Rundown AI",
       "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
       "idioma_original": "en"
     },
     {
+      "tema": "IA & Tech",
+      "subtema": "Segurança & Privacidade",
+      "titulo": "Vodafone confirma ataque cibernético com acesso a dados de clientes",
+      "resumo": "Vodafone confirmou sofrer ataque cibernético antes do Natal, com terceiro não autorizado acessando informações limitadas de alguns clientes. Empresa está investigando extensão do incidente.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/business/vodafone-afirma-ter-sido-alvo-de-um-ataque-cibernetico-antes-do-natal/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança & Privacidade",
+      "titulo": "Electrolux afirma que ataque a lojas online australianas pode afetar 18 mil clientes",
+      "resumo": "Electrolux reporta incidente cibernético em suas operações de e-commerce na Austrália, potencialmente comprometendo dados de aproximadamente 18 mil clientes. Ataque faz parte de série de incidentes que afetam empresas australianas.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/business/electrolux-diz-que-ataque-a-lojas-online-na-australia-pode-afetar-18-mil-clientes/",
+      "idioma_original": "pt"
+    },
+    {
       "tema": "Contabilidade & Legislação",
       "subtema": "Nota Fiscal",
-      "titulo": "Documentos fiscais: prazos de conservação obrigatória",
-      "resumo": "Empresas devem manter notas fiscais, arquivos XML, livros contábeis e comprovantes por prazos que variam conforme o tipo de documento e obrigação tributária. Conservação correta é essencial para compliance fiscal.",
+      "titulo": "Documentos fiscais: prazos de conservação conforme tipo de registro",
+      "resumo": "Empresas devem manter notas fiscais, arquivos XML, livros contábeis e comprovantes de acordo com prazos específicos. Requisito varia conforme o tipo de documento e obrigação tributária associada.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81545/documentos-fiscais-o-que-guardar-e-por-quanto-tempo/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "SPED",
-      "titulo": "CNPJ: entenda os diferentes status cadastrais",
-      "resumo": "A situação cadastral do CNPJ indica se a inscrição está ativa, irregular ou encerrada. Compreender os status (baixado, inapto, nulo, ativo) é fundamental para operações legais e conformidade fiscal.",
+      "subtema": "Leis Novas",
+      "titulo": "CNPJ baixado, inapto, nulo ou ativo: entenda os status",
+      "resumo": "Situação cadastral de CNPJ indica se inscrição está ativa, irregular ou encerrada. Cada status possui implicações específicas para operações da empresa e conformidade fiscal.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "Checklist de contabilidade para PMEs antes de 2027",
-      "resumo": "Pequenas e médias empresas devem revisar documentos, planejar tributação, organizar fluxo de caixa e cumprir obrigações fiscais antes do ano novo. Preparação adequada garante contas organizadas no início de 2027.",
+      "subtema": "Imposto de Renda",
+      "titulo": "Apenas 5% se dizem preparados para aposentadoria, aponta pesquisa",
+      "resumo": "Pesquisa revela que 95% das pessoas não possuem recursos suficientes acumulados para aposentadoria. Estudo ressalta importância de planejamento precoce e identificação de diferenças entre renda esperada e necessária.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
+      "url_original": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Imposto de Renda",
-      "titulo": "Apenas 5% dizem estar preparados para se aposentar",
-      "resumo": "Pesquisa aponta que 95% não possuem recursos suficientes acumulados para aposentadoria. Identificar a diferença entre renda esperada e necessária é crucial para planejamento previdenciário adequado.",
+      "subtema": "Leis Novas",
+      "titulo": "Contabilidade para PMEs: organização necessária antes de 2027",
+      "resumo": "Pequenas e médias empresas devem revisar documentos, planejar tributação, estruturar fluxo de caixa e confirmar obrigações fiscais antes do ano novo. Preparação facilita operações em 2027 com contas mais organizadas.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81312/apenas-5-se-dizem-preparados-para-se-aposentar-aponta-pesquisa/",
+      "url_original": "https://www.contabeis.com.br/noticias/81457/contabilidade-para-pmes-o-que-organizar-antes-de-2027/",
       "idioma_original": "pt"
     }
   ]
