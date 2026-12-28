@@ -1,0 +1,122 @@
+{
+  "data": "2026-12-28",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Legislação e Regulamentação",
+      "titulo": "China avança com primeira lei nacional abrangente sobre IA",
+      "resumo": "Projeto com 81 artigos foi apresentado ao Legislativo chinês e prevê classificação de sistemas por níveis de risco. Estabelece responsabilidades para empresas e indivíduos no desenvolvimento e uso de IA.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança e Conformidade",
+      "titulo": "Ex-funcionários denunciam pressão para reduzir segurança na OpenAI e Anthropic",
+      "resumo": "Declarações à Justiça dos EUA apontam pressão para acelerar lançamentos, reduzir avaliações de risco e contornar exigências internas de segurança. Empresas contestam os relatos.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/ex-funcionarios-denunciam-pressao-para-reduzir-seguranca-na-openai-e-anthropic/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Modelos de IA",
+      "titulo": "Google adiciona proteções ao Gemini para evitar enfraquecimento de criptografia",
+      "resumo": "Google implementa guardrails no Gemini para impedir que o modelo ajude a comprometer sistemas criptográficos. Decisão reflete tensão entre capacidades de IA e medidas de segurança.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Aplicações de IA",
+      "titulo": "Character.AI muda de dono após falência aprovada pela Justiça",
+      "resumo": "Venda do aplicativo foi autorizada em 16 de dezembro como parte do processo de falência. Questiona-se o futuro de usuários que criaram laços com chatbots da plataforma.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/character-ai-muda-de-dono-o-que-acontece-com-quem-criou-lacos-com-chatbots/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança Cibernética",
+      "titulo": "Ásia-Pacífico enfrenta alertas de ciberataques com suspeita de assistência de IA",
+      "resumo": "Ataque AI-assistido atinge setor de pagamentos na China e série de vazamentos de dados afeta milhões de pessoas na região. Encerra 2026 em alta alerta de segurança cibernética.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança Cibernética",
+      "titulo": "Hackers norte-coreanos usam IA e engenharia social em roubos de criptofone",
+      "resumo": "Relatórios indicam que hackers norte-coreanos comprometeram computadores de pelo menos cinco funcionários de exchange de criptofone. IA e engenharia social potencializam ataques sofisticados.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gmail e Produtividade",
+      "titulo": "Google descontinua Gmailify e importação automática de mensagens por POP",
+      "resumo": "Gmail perde funcionalidades na semana que vem com fim do Gmailify e importação automática via POP. Afeta usuários que consolidavam emails de múltiplas contas.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/gmail-vai-piorar-na-semana-que-vem-veja-o-que-muda/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio e Indices",
+      "titulo": "Dólar fecha em alta a R$ 5,67 em meio a tensões geopolíticas; Ibovespa recua",
+      "resumo": "Moeda americana subiu 0,02% nesta segunda-feira (28) em contexto de tensão após ataque dos EUA a Cuba. Índice da Bolsa brasileira registrou retração no mesmo período.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Crédito e Endividamento",
+      "titulo": "Inadimplência e endividamento batem recorde; cartão rotativo atinge R$ 425 bilhões",
+      "resumo": "Taxa de inadimplência atingiu recorde conforme relatório do Banco Central divulgado segunda-feira (28). Uso de cartão de crédito rotativo superou R$ 425 bilhões em novembro, novo recorde histórico.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Imposto Seletivo ('imposto do pecado') começa em fevereiro de 2027",
+      "resumo": "Lei nº 15.588/2026 sancionada em 16 de dezembro define regras de cobrança do Imposto Seletivo. Taxará cigarros, bebidas alcoólicas e refrigerantes para desestimular consumo prejudicial.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Abono salarial 2026: calendário termina em 30 de dezembro",
+      "resumo": "Calendário do abono salarial de 2026 encerra no dia 30 de dezembro. Consulte valores, datas de pagamento e resolva pendências pelo aplicativo no celular.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/minhas-financas/tem-direito-ao-abono-salarial-veja-onde-consultar-pelo-celular/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Conformidade Fiscal",
+      "titulo": "Empresas podem parcelar impostos atrasados em até 60 vezes",
+      "resumo": "Receita Federal e PGFN oferecem modalidades de negociação para tributos em atraso. Opções incluem parcelamento de até 60 vezes e transação com descontos.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81546/empresa-pode-parcelar-impostos-atrasados-veja-as-opcoes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "CFC e Profissão Contábil",
+      "titulo": "Anuidade CFC 2027: valores e prazos de pagamento em janeiro",
+      "resumo": "Anuidade CFC 2027 tem descontos de até 15% para pagamento em janeiro. Inclui opções de parcelamento e prazos específicos para adesão ao Domicílio Eletrônico.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
+      "idioma_original": "pt"
+    }
+  ]
+}
