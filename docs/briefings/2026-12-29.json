@@ -3,135 +3,108 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
-      "resumo": "ChatGPT passou a oferecer prévias interativas de aplicativos para iPhone e iPad através do Codex Cloud. Desenvolvedores podem agora testar seus apps sem necessidade de um computador Mac.",
+      "subtema": "Automação",
+      "titulo": "CEO da Microsoft questiona se IA está realmente melhorando a vida das pessoas",
+      "resumo": "Executivo da Microsoft publicou reflexão no LinkedIn questionando se o progresso em IA deixará a sociedade em situação melhor. Levanta dúvidas sobre o impacto real da inteligência artificial na qualidade de vida.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/ceo-da-microsoft-questiona-se-ia-esta-realmente-melhorando-a-vida-das-pessoas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Senado libera até R$ 9,8 mil mensais para senadores contratarem serviços de IA",
+      "resumo": "Autorização permite que cada parlamentar destine até 25% de sua cota para contratar serviços de inteligência artificial. Decisão reflete adoção institucional de tecnologia de IA.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/senado-libera-ate-r-9-8-mil-mensais-para-senadores-contratarem-servicos-de-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Arte com IA aumenta demanda por processamento e consumo de energia",
+      "resumo": "Popularização da inteligência artificial eleva demanda por processamento em data centers. Brasil tem 535 data centers em operação, enfrentando desafios de consumo energético.",
       "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+      "url_original": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Regulação e Segurança",
-      "titulo": "Musk, Altman e Zuckerberg vão depor no Congresso dos EUA sobre segurança da IA",
-      "resumo": "CEOs da Nvidia, OpenAI, Meta e SpaceX serão convocados para audiência no Comitê de Energia e Comércio da Câmara dos EUA. Será uma das primeiras grandes sessões sobre segurança de IA sob nova maioria democrata.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/29/pro/musk-altman-e-zuckerberg-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Segurança",
-      "titulo": "Hackers roubam código de dois modelos de IA do Google durante o Natal",
-      "resumo": "Invasão afetou ambiente de testes do Google e explorou vulnerabilidade relacionada às credenciais de um funcionário. Código de dois modelos de IA foi roubado durante o período de Natal.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/29/seguranca/hackers-roubam-codigo-de-dois-modelos-de-ia-do-google-durante-o-natal/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Investimentos e Negócios",
-      "titulo": "Nvidia investe em mais de 100 startups de IA desde 2023",
-      "resumo": "Nvidia utilizou seus lucros crescentes para realizar grandes investimentos em startups de IA, robótica e laboratórios de pesquisa. Gigante de semicondutores amplia sua influência no ecossistema de IA.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Tendências de Mercado",
-      "titulo": "IA ficará mais barata de usar, mas mais cara para desenvolver em 2027",
-      "resumo": "Investidores e fundadores preveem queda nos custos de usar IA, consolidação de infraestrutura e pressão nos preços de laboratórios de ponta. Mudanças vão redefinir competição no setor.",
+      "subtema": "Automação",
+      "titulo": "IA ficará mais barata de usar, mas mais cara de desenvolver em 2027",
+      "resumo": "Investidores e fundadores preveem redução de custos para usuários finais, consolidação de infraestrutura e pressão nas margens das empresas de IA em 2027. Deve ressignificar competição no setor.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Impacto no Mercado de Trabalho",
-      "titulo": "IA pode gerar demanda por especialistas em segurança cibernética em 2027",
-      "resumo": "IA não causará apocalipse de empregos, mas está reduzindo oportunidades para programadores juniores. Potencial aumento na demanda por profissionais de defesa cibernética para lidar com brechas geradas por IA.",
+      "subtema": "Automação",
+      "titulo": "CEO da XPeng prevê robôs humanoides mais lucrativos que carros",
+      "resumo": "Fundador da XPeng afirma que negócio de robótica humanoides poderá gerar mais lucro que a divisão automotiva em três a quatro anos. Aposta em expansão da robótica como negócio principal.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Nvidia investiu em mais de 100 startups de IA desde 2023",
+      "resumo": "Gigante de semicondutores usa fortuna em expansão para investir em startups de IA, robótica e laborórios. Estratégia de diversificação reflete aposta no ecossistema de inteligência artificial.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "IA criará mais demanda por profissionais de segurança cibernética",
+      "resumo": "Enquanto IA não causa desemprego em massa, pressiona programadores juniores e gera oportunidade para especialistas em defesa cibernética. Maior uso de IA amplia superfície de ataque para hackers.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "idioma_original": "en"
     },
     {
-      "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "Claude descobre segredos ocultos em biologia com IA",
-      "resumo": "Claude revoluciona pesquisa biológica ao identificar padrões e conexões anteriormente desconhecidas em dados biológicos. Colaborações de Anthropic com área biológica expandem aplicações práticas de IA.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
-      "idioma_original": "en"
-    },
-    {
       "tema": "Mercado Financeiro",
-      "subtema": "Economia Geral",
-      "titulo": "Calendário econômico de 2027: principais datas para investidores",
-      "resumo": "2027 terá foco em decisões de política monetária dos principais bancos centrais do mundo. Investidores devem acompanhar cronograma oficial com datas críticas para movimentação de mercados.",
+      "subtema": "Ações",
+      "titulo": "Ibovespa fecha em alta de 0,82% com apoio de Petrobras",
+      "resumo": "Índice de referência da bolsa brasileira avançou para 168.361,06 pontos. Desempenho positivo apoiado pelo setor de petróleo, mas com volume reduzido de negociações.",
       "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/",
+      "url_original": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
       "idioma_original": "pt"
     },
     {
       "tema": "Mercado Financeiro",
       "subtema": "Ações",
       "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
-      "resumo": "BB registra alta superior a 1% no pregão em meio a especulações de mudança na presidência do banco estatal. Papéis do banco obtêm melhor desempenho entre instituições financeiras do Ibovespa.",
+      "resumo": "BB registra melhor desempenho entre bancos do Ibovespa com alta acima de 1%, impulsionada por expectativa de novo presidente. Rossano Maranhão foi indicado para cargo.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
       "idioma_original": "pt"
     },
     {
-      "tema": "Mercado Financeiro",
-      "subtema": "Ações",
-      "titulo": "Magazine Luiza desaba 11% após negar negociações com chinesa JD",
-      "resumo": "Ações da varejista caem drasticamente após empresa negar negociações de venda com gigante chinês JD.com. Papéis recuam de R$ 10,07 para R$ 8,87, pior desempenho do Ibovespa do dia.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Economia Geral",
-      "titulo": "China prorroga subsídios a empréstimos até 2027 para estimular economia",
-      "resumo": "Medidas ampliam acesso ao crédito para empresas e consumidores chineses com aporte de 10 bilhões de yuans em fundo de garantias. Governo mantém estímulos econômicos como estratégia de recuperação.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Economia Geral",
-      "titulo": "Déficit das contas do governo é de R$ 9 bilhões em novembro",
-      "resumo": "Governo registra déficit primário de R$ 9,06 bilhões em novembro, melhor resultado para o mês em dois anos. Despesas superam receitas de tributos e impostos, mas demonstra melhora na trajetória fiscal.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Mercado Financeiro",
-      "subtema": "Economia Geral",
-      "titulo": "Desemprego atinge menor taxa histórica de 5% em novembro",
-      "resumo": "Taxa de desemprego cai para 5% no trimestre até novembro, recorde mínimo desde 2012 (série histórica). Ocupação bate novo recorde, embora 5,5 milhões de brasileiros ainda estejam desempregados.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
-      "idioma_original": "pt"
-    },
-    {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Imposto de Renda",
-      "titulo": "Lei nº 15.601 define FGTS de 2% a 6% no contrato de primeiro emprego",
-      "resumo": "Nova lei entra em vigor fixando alíquotas de FGTS entre 2% e 6% para contrato de primeiro emprego. Medida limita vagas pela média de folha de pagamento, com exceções para MEI e Simples.",
+      "subtema": "Leis Novas",
+      "titulo": "Lei nº 15.601 entra em vigor com FGTS de 2% a 6% para primeiro emprego",
+      "resumo": "Nova lei define percentuais de FGTS para contratos de primeiro emprego entre 2% a 6% e limita vagas pela média de folha. Exceções para MEI e empresas do Simples Nacional.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "ICMS",
-      "titulo": "Substituição tributária do ICMS: funcionamento e aplicação",
-      "resumo": "Substituição tributária concentra recolhimento do ICMS em um contribuinte da cadeia. Compreender papel da MVA (Margem de Valor Agregado) e CEST é essencial para cálculo correto do imposto.",
+      "subtema": "Imposto de Renda",
+      "titulo": "Regime tributário: critérios para optar entre Simples, Presumido e Lucro Real",
+      "resumo": "Guia prático detalha limites de faturamento, atividades permitidas e regras para escolha entre os três regimes tributários principais. Essencial para definir obrigações fiscais.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81542/regime-tributario-quem-pode-optar-por-cada-modelo/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Substituição tributária do ICMS: funcionamento e aplicação prática",
+      "resumo": "Mecanismo concentra recolhimento de ICMS em um contribuinte da cadeia. Explica quem paga, cálculo do imposto e papel da MVA (Margem de Valor Agregado) e CEST.",
       "fonte": "Contábeis",
       "url_original": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
       "idioma_original": "pt"
@@ -139,10 +112,19 @@
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Banco Central exige autorização prévia para oferecer empréstimo no PIX",
-      "resumo": "BC divulga novas regras para oferta de crédito via PIX com exigência de autorização prévia e informação clara do custo. Novas exigências entram em vigor em 1º de julho de 2027.",
+      "titulo": "Governo inicia processo de reciprocidade contra UE por barreiras ao agro",
+      "resumo": "Brasil acionou Lei de Reciprocidade Econômica contra União Europeia por embargo a carnes e mel. Governo alega falta de transparência e tratamento discriminatório nas restrições.",
       "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix/",
+      "url_original": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Contas do governo têm déficit de R$ 9 bilhões em novembro",
+      "resumo": "Tesouro Nacional registrou déficit primário de R$ 9,06 bilhões em novembro, o melhor saldo para o mês em dois anos. Déficit ocorre quando receitas ficam abaixo das despesas.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
       "idioma_original": "pt"
     }
   ]
