@@ -3,128 +3,146 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "Regulação e Segurança",
-      "titulo": "EUA ampliam controle sobre chips e equipamentos enviados à China",
-      "resumo": "Congresso americano aprovou projeto que prevê rastreamento de processadores de IA e restrições a fornecedores estrangeiros. Trump não assinará o texto, permitindo que se torne lei automaticamente. Medida aumenta fiscalização sobre exportações de tecnologia sensível.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Regulação e Segurança",
-      "titulo": "China avança para criar primeira lei nacional abrangente sobre IA",
-      "resumo": "Projeto apresentado ao Legislativo chinês contém 81 artigos e prevê classificação de sistemas por níveis de risco. Estabelece responsabilidades para empresas e indivíduos na criação e uso de modelos de IA.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Gemini",
-      "titulo": "Google adiciona guardrails para prevenir que Gemini enfraque criptografia",
-      "resumo": "Google está implementando restrições ao modelo Gemini para evitar que gere conteúdo que comprometa sistemas de criptografia. Decisão reflete o dilema das empresas de tech em balancear capacidades de IA com medidas de segurança.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Claude",
-      "titulo": "Claude descobre segredos ocultos da biologia",
-      "resumo": "Claude está sendo utilizado para descobrir insights importantes em pesquisas biológicas. Modelo de IA da Anthropic demonstra aplicações práticas em análise de dados científicos complexos.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "OpenAI Skydive permite controlar computador por voz",
-      "resumo": "OpenAI lançou Skydive, ferramenta que permite aos usuários controlar seus computadores através de comandos de voz. Novo recurso automatiza tarefas cotidianas e melhora acessibilidade.",
-      "fonte": "The Rundown AI",
-      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+      "resumo": "ChatGPT passou a oferecer prévias interativas de aplicativos para iPhone e iPad através do Codex Cloud. Desenvolvedores podem agora testar seus apps sem necessidade de um computador Mac.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação e Segurança",
+      "titulo": "Musk, Altman e Zuckerberg vão depor no Congresso dos EUA sobre segurança da IA",
+      "resumo": "CEOs da Nvidia, OpenAI, Meta e SpaceX serão convocados para audiência no Comitê de Energia e Comércio da Câmara dos EUA. Será uma das primeiras grandes sessões sobre segurança de IA sob nova maioria democrata.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/29/pro/musk-altman-e-zuckerberg-vao-depor-no-congresso-dos-eua-sobre-seguranca-da-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
+      "titulo": "Hackers roubam código de dois modelos de IA do Google durante o Natal",
+      "resumo": "Invasão afetou ambiente de testes do Google e explorou vulnerabilidade relacionada às credenciais de um funcionário. Código de dois modelos de IA foi roubado durante o período de Natal.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/29/seguranca/hackers-roubam-codigo-de-dois-modelos-de-ia-do-google-durante-o-natal/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Investimentos e Negócios",
+      "titulo": "Nvidia investe em mais de 100 startups de IA desde 2023",
+      "resumo": "Nvidia utilizou seus lucros crescentes para realizar grandes investimentos em startups de IA, robótica e laboratórios de pesquisa. Gigante de semicondutores amplia sua influência no ecossistema de IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Segurança e Impacto",
-      "titulo": "IA pode criar mais brechas de segurança que gerar apocalipse de empregos",
-      "resumo": "Enquanto IA não eliminou empregos em massa, está comprimindo vagas juniores e criando demanda por profissionais de segurança cibernética. Previsão indica aumento de vulnerabilidades a serem corrigidas em 2027.",
+      "subtema": "Tendências de Mercado",
+      "titulo": "IA ficará mais barata de usar, mas mais cara para desenvolver em 2027",
+      "resumo": "Investidores e fundadores preveem queda nos custos de usar IA, consolidação de infraestrutura e pressão nos preços de laboratórios de ponta. Mudanças vão redefinir competição no setor.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Impacto no Mercado de Trabalho",
+      "titulo": "IA pode gerar demanda por especialistas em segurança cibernética em 2027",
+      "resumo": "IA não causará apocalipse de empregos, mas está reduzindo oportunidades para programadores juniores. Potencial aumento na demanda por profissionais de defesa cibernética para lidar com brechas geradas por IA.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Modelos e Benchmarks",
-      "titulo": "Perplexidade como ferramenta para medir capacidades de modelos de IA",
-      "resumo": "OpenAI considera usar Perplexidade como método para medir com precisão as capacidades de modelos de IA de frontier. Jogo de adivinhação de palavras oferece métrica de avaliação, mas apresenta limitações.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Startups",
-      "titulo": "Cinco lições para startups de IA competirem em 2027",
-      "resumo": "OpenAI e Anthropic expandem para novos mercados, levantando desafios para startups. Venture capitalist e executivos compartilham estratégias para que fundadores mantenham competitividade em 2027.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "subtema": "Claude",
+      "titulo": "Claude descobre segredos ocultos em biologia com IA",
+      "resumo": "Claude revoluciona pesquisa biológica ao identificar padrões e conexões anteriormente desconhecidas em dados biológicos. Colaborações de Anthropic com área biológica expandem aplicações práticas de IA.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
       "idioma_original": "en"
     },
     {
       "tema": "Mercado Financeiro",
-      "subtema": "Câmbio",
-      "titulo": "Dólar fecha em leve alta a R$ 5,67 em meio à tensão com Cuba",
-      "resumo": "Dólar subiu 0,02% nesta segunda-feira (28), fechando a R$ 5,67. Ibovespa avançou apesar da tensão geopolítica após ataque dos EUA a Cuba.",
-      "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "subtema": "Economia Geral",
+      "titulo": "Calendário econômico de 2027: principais datas para investidores",
+      "resumo": "2027 terá foco em decisões de política monetária dos principais bancos centrais do mundo. Investidores devem acompanhar cronograma oficial com datas críticas para movimentação de mercados.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/",
       "idioma_original": "pt"
     },
     {
       "tema": "Mercado Financeiro",
-      "subtema": "Crédito",
-      "titulo": "Inadimplência e endividamento batem recorde; cartão rotativo atinge R$ 425 bilhões",
-      "resumo": "Taxa de inadimplência e indicador de endividamento de famílias atingiram recordes em 2026. Uso de cartão de crédito rotativo alcançou marca inédita de R$ 425 bilhões até novembro, superando todo ano anterior.",
+      "subtema": "Ações",
+      "titulo": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+      "resumo": "BB registra alta superior a 1% no pregão em meio a especulações de mudança na presidência do banco estatal. Papéis do banco obtêm melhor desempenho entre instituições financeiras do Ibovespa.",
       "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "Imposto Seletivo começará a vigorar em fevereiro; conheça produtos afetados",
-      "resumo": "Lei nº 15.588/2026 sancionada em 16 de dezembro define regras do Imposto Seletivo ('imposto do pecado'). Incidirá sobre cigarros, bebidas alcoólicas, refrigerantes e produtos prejudiciais à saúde ou meio ambiente.",
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Magazine Luiza desaba 11% após negar negociações com chinesa JD",
+      "resumo": "Ações da varejista caem drasticamente após empresa negar negociações de venda com gigante chinês JD.com. Papéis recuam de R$ 10,07 para R$ 8,87, pior desempenho do Ibovespa do dia.",
       "fonte": "G1 Economia",
-      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
       "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Leis Novas",
-      "titulo": "Pix terá novas regras para empréstimos, boletos e contas-salário em 2027",
-      "resumo": "Banco Central exige autorização prévia para ofertas de crédito via Pix e estabelece medidas contra pagamentos duplicados. Ampliação de controles do Pix Automático entra em vigor no próximo ano.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas/",
+      "tema": "Mercado Financeiro",
+      "subtema": "Economia Geral",
+      "titulo": "China prorroga subsídios a empréstimos até 2027 para estimular economia",
+      "resumo": "Medidas ampliam acesso ao crédito para empresas e consumidores chineses com aporte de 10 bilhões de yuans em fundo de garantias. Governo mantém estímulos econômicos como estratégia de recuperação.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Economia Geral",
+      "titulo": "Déficit das contas do governo é de R$ 9 bilhões em novembro",
+      "resumo": "Governo registra déficit primário de R$ 9,06 bilhões em novembro, melhor resultado para o mês em dois anos. Despesas superam receitas de tributos e impostos, mas demonstra melhora na trajetória fiscal.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Economia Geral",
+      "titulo": "Desemprego atinge menor taxa histórica de 5% em novembro",
+      "resumo": "Taxa de desemprego cai para 5% no trimestre até novembro, recorde mínimo desde 2012 (série histórica). Ocupação bate novo recorde, embora 5,5 milhões de brasileiros ainda estejam desempregados.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/desemprego-pnad-novembro.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Imposto de Renda",
-      "titulo": "Empresas podem parcelar impostos atrasados em até 60 vezes",
-      "resumo": "Receita Federal e PGFN oferecem modalidades de parcelamento para tributos em atraso. Empresas podem negociar débitos com possibilidade de transação com descontos.",
+      "titulo": "Lei nº 15.601 define FGTS de 2% a 6% no contrato de primeiro emprego",
+      "resumo": "Nova lei entra em vigor fixando alíquotas de FGTS entre 2% e 6% para contrato de primeiro emprego. Medida limita vagas pela média de folha de pagamento, com exceções para MEI e Simples.",
       "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81546/empresa-pode-parcelar-impostos-atrasados-veja-as-opcoes/",
+      "url_original": "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "ICMS",
+      "titulo": "Substituição tributária do ICMS: funcionamento e aplicação",
+      "resumo": "Substituição tributária concentra recolhimento do ICMS em um contribuinte da cadeia. Compreender papel da MVA (Margem de Valor Agregado) e CEST é essencial para cálculo correto do imposto.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81326/substituicao-tributaria-do-icms-entenda-como-funciona-e-quando-se-aplica/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
       "subtema": "Leis Novas",
-      "titulo": "Anuidade CFC 2027: confira valores e prazos de pagamento",
-      "resumo": "Conselho Federal de Contabilidade estabeleceu valores de anuidade para 2027 com descontos de até 15%. Prazo para pagamento e adesão ao Domicílio Eletrônico será em janeiro.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
+      "titulo": "Banco Central exige autorização prévia para oferecer empréstimo no PIX",
+      "resumo": "BC divulga novas regras para oferta de crédito via PIX com exigência de autorização prévia e informação clara do custo. Novas exigências entram em vigor em 1º de julho de 2027.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix/",
       "idioma_original": "pt"
     }
   ]
