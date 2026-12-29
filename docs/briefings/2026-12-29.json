@@ -1,0 +1,131 @@
+{
+  "data": "2026-12-29",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação e Segurança",
+      "titulo": "EUA ampliam controle sobre chips e equipamentos enviados à China",
+      "resumo": "Congresso americano aprovou projeto que prevê rastreamento de processadores de IA e restrições a fornecedores estrangeiros. Trump não assinará o texto, permitindo que se torne lei automaticamente. Medida aumenta fiscalização sobre exportações de tecnologia sensível.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Regulação e Segurança",
+      "titulo": "China avança para criar primeira lei nacional abrangente sobre IA",
+      "resumo": "Projeto apresentado ao Legislativo chinês contém 81 artigos e prevê classificação de sistemas por níveis de risco. Estabelece responsabilidades para empresas e indivíduos na criação e uso de modelos de IA.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Google adiciona guardrails para prevenir que Gemini enfraque criptografia",
+      "resumo": "Google está implementando restrições ao modelo Gemini para evitar que gere conteúdo que comprometa sistemas de criptografia. Decisão reflete o dilema das empresas de tech em balancear capacidades de IA com medidas de segurança.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Claude descobre segredos ocultos da biologia",
+      "resumo": "Claude está sendo utilizado para descobrir insights importantes em pesquisas biológicas. Modelo de IA da Anthropic demonstra aplicações práticas em análise de dados científicos complexos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI Skydive permite controlar computador por voz",
+      "resumo": "OpenAI lançou Skydive, ferramenta que permite aos usuários controlar seus computadores através de comandos de voz. Novo recurso automatiza tarefas cotidianas e melhora acessibilidade.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/openai-skydive-runs-your-computer-by-voice",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança e Impacto",
+      "titulo": "IA pode criar mais brechas de segurança que gerar apocalipse de empregos",
+      "resumo": "Enquanto IA não eliminou empregos em massa, está comprimindo vagas juniores e criando demanda por profissionais de segurança cibernética. Previsão indica aumento de vulnerabilidades a serem corrigidas em 2027.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Modelos e Benchmarks",
+      "titulo": "Perplexidade como ferramenta para medir capacidades de modelos de IA",
+      "resumo": "OpenAI considera usar Perplexidade como método para medir com precisão as capacidades de modelos de IA de frontier. Jogo de adivinhação de palavras oferece métrica de avaliação, mas apresenta limitações.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Startups",
+      "titulo": "Cinco lições para startups de IA competirem em 2027",
+      "resumo": "OpenAI e Anthropic expandem para novos mercados, levantando desafios para startups. Venture capitalist e executivos compartilham estratégias para que fundadores mantenham competitividade em 2027.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Dólar fecha em leve alta a R$ 5,67 em meio à tensão com Cuba",
+      "resumo": "Dólar subiu 0,02% nesta segunda-feira (28), fechando a R$ 5,67. Ibovespa avançou apesar da tensão geopolítica após ataque dos EUA a Cuba.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Crédito",
+      "titulo": "Inadimplência e endividamento batem recorde; cartão rotativo atinge R$ 425 bilhões",
+      "resumo": "Taxa de inadimplência e indicador de endividamento de famílias atingiram recordes em 2026. Uso de cartão de crédito rotativo alcançou marca inédita de R$ 425 bilhões até novembro, superando todo ano anterior.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Imposto Seletivo começará a vigorar em fevereiro; conheça produtos afetados",
+      "resumo": "Lei nº 15.588/2026 sancionada em 16 de dezembro define regras do Imposto Seletivo ('imposto do pecado'). Incidirá sobre cigarros, bebidas alcoólicas, refrigerantes e produtos prejudiciais à saúde ou meio ambiente.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Pix terá novas regras para empréstimos, boletos e contas-salário em 2027",
+      "resumo": "Banco Central exige autorização prévia para ofertas de crédito via Pix e estabelece medidas contra pagamentos duplicados. Ampliação de controles do Pix Automático entra em vigor no próximo ano.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/28/pro/pix-tera-novas-regras-para-emprestimos-boletos-e-contas-salario-em-2027-veja-mudancas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Empresas podem parcelar impostos atrasados em até 60 vezes",
+      "resumo": "Receita Federal e PGFN oferecem modalidades de parcelamento para tributos em atraso. Empresas podem negociar débitos com possibilidade de transação com descontos.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81546/empresa-pode-parcelar-impostos-atrasados-veja-as-opcoes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Anuidade CFC 2027: confira valores e prazos de pagamento",
+      "resumo": "Conselho Federal de Contabilidade estabeleceu valores de anuidade para 2027 com descontos de até 15%. Prazo para pagamento e adesão ao Domicílio Eletrônico será em janeiro.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81333/anuidade-cfc-2027-confira-os-valores-para-pagamento-em-janeiro/",
+      "idioma_original": "pt"
+    }
+  ]
+}
