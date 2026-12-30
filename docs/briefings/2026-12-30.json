@@ -1,0 +1,167 @@
+{
+  "data": "2026-12-30",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Claude",
+      "titulo": "Elon Musk teria usado IA da Anthropic para treinar Grok sem autorização",
+      "resumo": "Investigação aponta que a xAI copiou respostas do Claude para treinar o Grok, em prática conhecida como destilação. A Anthropic não autorizou o uso de seu modelo para este fim.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Como desabilitar pop-ups do Gemini no Google Docs",
+      "resumo": "Google Docs exibe pop-ups de \"escrever com Gemini\" que podem ser desativados. Tutorial prático para remover esses avisos de IA do editor.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Estudantes austríacos hackeiam antena Starlink e ganham R$ 568 mil",
+      "resumo": "Dupla descobriu e explorou falhas de software nas antenas Starlink. Vulnerabilidade já foi corrigida pela empresa de Elon Musk após relato dos pesquisadores.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/estudantes-hackeiam-antena-da-starlink-e-ganham-r-568-mil/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Meta tem discurso otimista sobre IA, mas chefe de IA revela cenário diferente em privado",
+      "resumo": "Comunicações privadas do chief AI officer da Meta contraem narrativa pública da empresa sobre avanços em inteligência artificial.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "CEO da XPeng prevê robôs humanoides mais lucrativos que carros em 3-4 anos",
+      "resumo": "Fundador He Xiaopeng afirma que negócio de robótica humanoides gerará mais lucro que divisão automotiva em médio prazo.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Nvidia investe em mais de 100 startups de IA desde 2023",
+      "resumo": "Gigante de semicondutores usa lucros crescentes para financiar ecossistema de startups em IA, robótica e tecnologias relacionadas.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança",
+      "titulo": "Itália registra aumento de 10x em incidentes cibernéticos contra empresas",
+      "resumo": "Entre outubro e dezembro foram identificados 1.422 episódios contra empresas, ante 137 no mesmo período do ano anterior. Tendência de crescimento significativo em ataques.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/30/seguranca/italia-registra-aumento-de-dez-vezes-em-incidentes-ciberneticos-contra-empresas/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Snapchat fará mudanças após acordo de até R$ 2,7 bilhões",
+      "resumo": "Plataforma implementará limites de tempo de uso e novas ferramentas de segurança como parte de acordo regulatório. Foco em proteção de menores.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2026/12/30/pro/snapchat-fara-mudancas-no-aplicativo-apos-acordo-de-ate-r-2-7-bilhoes/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Quatro estados processam laboratórios de IA por riscos de segurança",
+      "resumo": "Ação judicial levanta questões sobre responsabilidade de empresas de IA quanto a riscos potenciais e segurança de modelos generativos.",
+      "fonte": "The Rundown AI",
+      "url_original": "https://therundownai.beehiiv.com/p/four-states-sue-ai-labs-over-safety-risks",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Câmbio",
+      "titulo": "Dólar encerra 2026 a R$ 5,72, alta de 4,34% no ano",
+      "resumo": "Moeda americana fecha ano em alta após período volátil marcado por guerra, eleições e preocupações fiscais. Pressões inflacionárias e risco externo sustentaram valorização.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Commodities",
+      "titulo": "Petróleo cai pela quinta sessão com excesso de oferta nos EUA",
+      "resumo": "WTI recua 3,26% para US$ 76,36 e Brent cai 3,28% para US$ 84,32. Estoques crescentes nos EUA superam efeito de ataques Houthi à infraestrutura saudita.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado desde 2020",
+      "resumo": "Economia registrou primeiro mês de fechamento de vagas desde dezembro do ano anterior. Desemprego acelera com 1,909 milhão de contratações ante 1,922 milhão de demissões.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Ações",
+      "titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro",
+      "resumo": "Pior resultado da série histórica do Banco Central com rombo superior ao dobro do acumulado em 2025. Despesas superam receitas de forma significativa.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Nota Fiscal",
+      "titulo": "Nota fiscal: o que muda para empresas em 2027",
+      "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas. Empresas devem revisar procedimentos antes da virada do ano.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "SPED",
+      "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
+      "resumo": "Arquivo XML contém dados estruturados da NF-e e deve ser guardado conforme obrigações fiscais. Conhecer prazos de retenção é essencial para compliance.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Inventário de estoque: por que fazer antes do fim do ano",
+      "resumo": "Contagem de estoque permite identificar divergências, ajustar registros contábeis e fiscais e preparar empresa para fechamento anual.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81552/inventario-de-estoque-veja-por-que-fazer-antes-do-fim-do-ano/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "ASO de retorno ao trabalho é obrigatório?",
+      "resumo": "Atestado de Saúde Ocupacional de retorno possui regras específicas após afastamento. Empresas e profissionais de RH devem observar exigências legais.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81297/aso-de-retorno-ao-trabalho-e-obrigatorio/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "TIM paga multa de R$ 1,33 milhão por publicidade enganosa sobre 5G",
+      "resumo": "Senacon mantém condenação por campanhas que induziram consumidores a erro. Empresa conseguiu redução parcial da penalidade original.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/tim-consegue-reduzir-mas-ainda-tem-que-pagar-multa-de-r-133-milhao/",
+      "idioma_original": "pt"
+    }
+  ]
+}
