@@ -1,0 +1,122 @@
+{
+  "data": "2026-12-31",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Noventiq lança SOC no Brasil com tecnologia Microsoft",
+      "resumo": "Novo centro de operações de segurança utiliza Microsoft Sentinel para monitorar ambientes corporativos. Oferece monitoramento de ameaças digitais 24 horas por dia. Auxilia empresas a identificar e responder a ameaças em tempo real.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Outros",
+      "titulo": "Firefox ganhou 8 milhões de usuários com pressão da UE",
+      "resumo": "Mozilla registrou crescimento de 8 milhões de usuários em 2026. Crescimento atribuído à regulação europeia que exige oferecimento de navegadores concorrentes em iPhones e Androids. Demonstra impacto das políticas de concorrência da UE no mercado de tecnologia.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/firefox-ganhou-8-milhoes-de-usuarios-com-pressao-da-ue-sobre-google-e-apple/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Gemini",
+      "titulo": "Como desabilitar pop-ups de IA no Google Docs",
+      "resumo": "Google Docs apresenta pop-ups com sugestões de escrita via Gemini que podem ser desativados. Usuários relatam incômodo com aparições frequentes das sugestões de IA. Documento orienta passo-a-passo para desabilitar a funcionalidade.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Outros",
+      "titulo": "CEO da XPeng prevê robôs humanoides mais lucrativos que carros",
+      "resumo": "He Xiaopeng, fundador da XPeng, projeta que negócio de robótica humanoides gerará mais lucro que automóveis. Expectativa é que transição ocorra em 3 a 4 anos. Revela aposta estratégica da montadora chinesa em robotização.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Outros",
+      "titulo": "Nvidia investe em mais de 100 startups de IA desde 2023",
+      "resumo": "Nvidia realizou investimentos significativos em startups de IA e robótica. Portfólio inclui labs de IA, empresas de robôs e tecnologias emergentes. Levantamento mostra maior exposição da chipmaker ao ecossistema de IA.",
+      "fonte": "TechCrunch AI",
+      "url_original": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "Outros",
+      "titulo": "Amazon CEO discute investimento em IA e comércio autônomo",
+      "resumo": "Andy Jassy destacou IA como maior oportunidade que Amazon já viu. Discussão aborda estratégia de investimento em inteligência artificial. Inclui perspectivas sobre comércio agentico e transformação digital.",
+      "fonte": "Stratechery",
+      "url_original": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Governo reduz desoneração da gasolina em R$ 0,10 a partir de janeiro",
+      "resumo": "Ministério da Fazenda mantém desoneração do etanol até fim de janeiro de 2027. Subsídio da gasolina reduzido de R$ 0,89 para R$ 0,79 por litro. Decisão formalizada via decreto presidencial.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Split payment: sistema de tributação funciona em outros países",
+      "resumo": "Split payment para cobrança de tributos sobre consumo em tempo real já é realidade em outros países. Sistema alvo de críticas no Brasil por empresários. Visa reduzir sonegação fiscal em operações B2B.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "MEI terá contribuição mensal maior em 2027",
+      "resumo": "Contribuição do microempreendedor individual será reajustada em janeiro de 2027 conforme aumento do salário mínimo para R$ 1.743. MEI geral paga 5% do salário mínimo; caminhoneiro paga 12%. Reajuste acompanha política salarial.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "Resolução CGSN mantém tabelas do Simples até fevereiro",
+      "resumo": "Resolução CGSN nº 200 mantém tabelas do Simples em janeiro e fevereiro de 2027. Regime de caixa encerra em janeiro conforme reforma tributária. Mudanças incluem implementação de IBS e CBS.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "ICMS-ST: São Paulo retira produtos do regime em abril de 2027",
+      "resumo": "São Paulo anunciou redução na lista de produtos do ICMS-ST a partir de abril de 2027. Mudança impactará apuração de impostos e gestão de estoques. Rotina fiscal será alterada para empresas afetadas.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81319/icms-st-sp-retira-produtos-do-regime-a-partir-de-abril-de-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Leis Novas",
+      "titulo": "CLT: regras para trabalho no feriado de 1º de janeiro",
+      "resumo": "Algumas categorias podem trabalhar no feriado de 1º de janeiro de 2027 conforme CLT. Trabalho em feriado gera direito a pagamento em dobro ou folga compensatória. Comércio tem regras específicas para funcionamento.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81449/1o-de-janeiro-saiba-quem-deve-trabalhar-e-veja-as-regras-da-clt/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Outros",
+      "titulo": "Pedidos de auxílio-desemprego nos EUA sobem para 188 mil",
+      "resumo": "Pedidos de auxílio-desemprego nos EUA aumentaram 6 mil, chegando a 188 mil. Resultado ficou abaixo das previsões de analistas consultados pela FactSet. Dados indicam relativa estabilidade no mercado de trabalho americano.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mercados/pedidos-de-auxilio-desemprego-nos-eua-sobem-6-mil-e-chegam-a-188-mil/",
+      "idioma_original": "pt"
+    }
+  ]
+}
