@@ -3,137 +3,110 @@
   "noticias": [
     {
       "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Noventiq lança SOC no Brasil com tecnologia Microsoft",
-      "resumo": "Novo centro de operações de segurança utiliza Microsoft Sentinel para monitorar ambientes corporativos. Oferece monitoramento de ameaças digitais 24 horas por dia e resposta automática a incidentes.",
+      "subtema": "Segurança & Monitoramento",
+      "titulo": "Noventiq lança SOC no Brasil com Microsoft Sentinel",
+      "resumo": "Noventiq inaugurou centro de operações de segurança (SOC) no Brasil utilizando Microsoft Sentinel para monitoramento de ameaças digitais 24 horas. O serviço ajuda empresas a identificar e responder a ameaças em ambientes corporativos.",
       "fonte": "Tecnoblog",
       "url_original": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
       "idioma_original": "pt"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Legislação & Regulação",
-      "titulo": "Operadoras terão de enviar alerta de pessoas desaparecidas",
-      "resumo": "Lei do Alerta Pri obriga operadoras a enviar avisos gratuitos sobre desaparecimentos de crianças, adolescentes, idosos e pessoas com deficiência. Governo ainda define os coordenadores dos disparos.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/operadoras-terao-de-enviar-alerta-de-pessoas-desaparecidas/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Navegadores",
-      "titulo": "Firefox ganhou 8 milhões de usuários com pressão da UE",
-      "resumo": "Crescimento atribuído à regulação europeia que exige navegadores concorrentes em iPhones e Androids. Mozilla vê expansão de usuários devido à abertura forçada de alternativas.",
-      "fonte": "Tecnoblog",
-      "url_original": "https://tecnoblog.net/noticias/firefox-ganhou-8-milhoes-de-usuarios-com-pressao-da-ue-sobre-google-e-apple/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Regulação de IA",
-      "titulo": "China propõe lei para controlar riscos extremos da IA",
-      "resumo": "Projeto de lei autoriza governo a interromper funcionamento de ferramentas de IA consideradas perigosas, aplicar multas e destruir sistemas em situações críticas.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/china-propoe-lei-para-controlar-riscos-extremos-da-ia/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
-      "subtema": "Automação",
-      "titulo": "Robôs gigantes revolucionam a construção civil",
-      "resumo": "Tecnologia de robôs de grande porte promete aumentar produtividade, reduzir custos e contornar escassez de mão de obra na construção. Alternativa aos robôs humanoides em ambientes específicos.",
-      "fonte": "Olhar Digital",
-      "url_original": "https://olhardigital.com.br/2027/01/01/robotica/humanoides-que-nada-robos-gigantes-estao-revolucionando-a-construcao-civil/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "ChatGPT",
-      "titulo": "IA descobre matemática nova que perturba especialistas",
-      "resumo": "Modelos de IA estão gerando novas formas de operações matemáticas que desafiam até mesmo matemáticos experientes. Demonstra capacidade dos sistemas em criar conceitos originais.",
+      "titulo": "ChatGPT alerta polícia sobre ameaça a mulher em Mato Grosso",
+      "resumo": "OpenAI identificou mensagens potencialmente ameaçadoras em conversa do ChatGPT e comunicou o caso às autoridades. A ação resultou em investigação policial contra o usuário que escreveu as ameaças.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/alerta-do-chatgpt-sobre-possivel-ameaca-a-mulher-leva-policia-a-investigar-homem-em-mt/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "IA descobre novas formas de matemática consideradas estranhas por especialistas",
+      "resumo": "Modelos de inteligência artificial desenvolveram abordagens matemáticas inovadoras que desafiam a compreensão tradicional de especialistas. Os sistemas podem estar gerando ideias genuinamente originais em problemas complexos.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "ChatGPT",
-      "titulo": "Graveyard da IA: projetos e startups que fracassaram",
-      "resumo": "Análise dos projetos de IA que não decolaram, desde o Siri com atraso da Apple até o lançamento problemático do 'super app' da OpenAI. Documenta falhas de expectativas no setor.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "idioma_original": "en"
-    },
-    {
-      "tema": "IA & Tech",
       "subtema": "Gemini",
-      "titulo": "Como desabilitar pop-ups de IA no Google Docs",
-      "resumo": "Guia prático para remover as notificações intrusivas 'escrever com Gemini' do Google Docs. Instrações simples para desativar o recurso de IA no editor de documentos.",
+      "titulo": "Como desabilitar pop-ups 'Escrever com Gemini' no Google Docs",
+      "resumo": "Google Docs apresenta pop-ups da funcionalidade Gemini que podem ser desabilitados. O guia orienta usuários sobre como remover essas notificações.",
       "fonte": "TechCrunch AI",
       "url_original": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "idioma_original": "en"
     },
     {
       "tema": "IA & Tech",
-      "subtema": "Impacto Estratégico",
-      "titulo": "Meta pinta quadro otimista sobre IA, mas chefe pinta quadro diferente em privado",
-      "resumo": "Executivo-chefe de IA da Meta teria expresso preocupações em particular que divergem da narrativa pública da empresa sobre IA. Revela possível desalinhamento entre comunicação externa e realidade interna.",
-      "fonte": "TechCrunch AI",
-      "url_original": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "idioma_original": "en"
+      "subtema": "IA Geral",
+      "titulo": "Firefox ganhou 8 milhões de usuários com regulamentação europeia",
+      "resumo": "CEO da Mozilla atribui crescimento do navegador a regras da UE que exigem alternativas a Google e Apple em iPhones e Androids. Mudança regulatória favoreceu competidores de grandes plataformas.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/noticias/firefox-ganhou-8-milhoes-de-usuarios-com-pressao-da-ue-sobre-google-e-apple/",
+      "idioma_original": "pt"
     },
     {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Carreira e Mercado",
-      "titulo": "Carreira contábil em 2027: áreas em alta e desafios",
-      "resumo": "Reforma Tributária, inteligência artificial e análise de dados transformam a profissão contábil. Identificadas oportunidades e novas competências exigidas no mercado.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
+      "tema": "IA & Tech",
+      "subtema": "Automação",
+      "titulo": "Robôs Tesla Optimus realizam tarefas complexas em novos vídeos",
+      "resumo": "Tesla divulgou vídeos da nova geração do robô Optimus jogando futebol e carregando sofás. A autonomia demonstrada não foi verificada de forma independente.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2027/01/01/robotica/robos-optimus-da-tesla-jogam-futebol-e-carregam-sofa-em-videos/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "EUA aprovam novas restrições a chips para China",
+      "resumo": "Washington aprovou restrições adicionais à exportação de chips para a China, intensificando tensões comerciais. Pequim sinalizou possibilidade de medidas de retaliação.",
+      "fonte": "Olhar Digital",
+      "url_original": "https://olhardigital.com.br/2027/01/01/pro/eua-aprovam-novas-restricoes-a-chips-para-china-e-arriscam-tensao-comercial/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA Geral",
+      "titulo": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA",
+      "resumo": "Hakeem Jeffries defende desacelerar desenvolvimento de modelos IA avançados até que segurança seja prioridade. Político também acompanha preocupações sobre possível bolha em investimentos.",
+      "fonte": "InfoMoney",
+      "url_original": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "Empreendedorismo",
-      "titulo": "Abrir empresa em 2027: o que avaliar antes do CNPJ",
-      "resumo": "Guia sobre pontos essenciais antes de formalizar empresa: regime tributário, custos, registros e licenças necessárias. Preparação para mudanças tributárias do ano.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81559/abrir-empresa-em-2027-o-que-avaliar-antes-do-cnpj/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "eSocial",
-      "titulo": "Afastamento pelo INSS: obrigações da empresa",
-      "resumo": "Orientações sobre responsabilidades empresariais em afastamento por INSS: quem paga primeiros 15 dias, registros no eSocial, emissão de CAT e conformidade legal.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Agenda Tributária",
-      "titulo": "Agenda tributária de janeiro de 2027 divulgada pela RFB",
-      "resumo": "RFB libera prazos e vencimentos tributários de janeiro para pessoas jurídicas. Inclui declarações obrigatórias e datas-limite para opção pelo Simples Nacional.",
-      "fonte": "Contábeis",
-      "url_original": "https://www.contabeis.com.br/noticias/81409/rfb-libera-agenda-tributaria-de-janeiro-de-2027-organize-o-comeco-de-ano/",
-      "idioma_original": "pt"
-    },
-    {
-      "tema": "Contabilidade & Legislação",
-      "subtema": "Reforma Tributária",
-      "titulo": "O que muda em 2027 para MEIs, pequenas empresas e autônomos",
-      "resumo": "Entram em vigor mudanças relacionadas à Reforma Tributária, reajuste do salário mínimo, nova lei para MEI e calendário gradual da Reforma Previdenciária. Afeta microempreendedores e profissionais liberais.",
+      "subtema": "Leis Novas",
+      "titulo": "Mudanças tributárias e previdenciárias entram em vigor em janeiro de 2027",
+      "resumo": "MEIs, pequenas empresas e autônomos enfrentam alterações relacionadas à reforma tributária, reajuste do salário mínimo e nova lei para MEI. Calendário gradual da Reforma da Previdência de 2019 também avança.",
       "fonte": "G1 Economia",
       "url_original": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
       "idioma_original": "pt"
     },
     {
       "tema": "Contabilidade & Legislação",
-      "subtema": "FGTS",
-      "titulo": "Sete situações em que sacar FGTS sem ter sido demitido",
-      "resumo": "Legislação prevê circunstâncias especiais que permitem saque do FGTS sem desligamento: compra de imóvel, aposentadoria, doença grave, entre outros. Orientação sobre direitos do trabalhador.",
-      "fonte": "InfoMoney",
-      "url_original": "https://www.infomoney.com.br/minhas-financas/7-situacoes-sacar-o-fgts-sem-ter-sido-demitido/",
+      "subtema": "Leis Novas",
+      "titulo": "Cuidados fiscais prioritários em janeiro de 2027",
+      "resumo": "Contadores devem observar principais prazos fiscais de janeiro e mudanças tributárias que exigem atenção no início do ano. Planejamento preventivo é essencial.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81555/cuidados-fiscais-para-empresas-em-janeiro-de-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "eSocial",
+      "titulo": "Procedimentos para afastamento pelo INSS no eSocial",
+      "resumo": "Empresa deve informar afastamento INSS no eSocial, emitir CAT quando necessário e pagar primeiros 15 dias. Guia orienta sobre obrigações empresariais em casos de afastamento.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81329/afastamento-pelo-inss-o-que-a-empresa-precisa-fazer/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Carreira contábil em 2027: Reforma Tributária como foco principal",
+      "resumo": "Reforma Tributária, inteligência artificial e análise de dados transformarão a profissão contábil em 2027. Mercado valoriza competências em tecnologia e consultoria estratégica.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
       "idioma_original": "pt"
     }
   ]
