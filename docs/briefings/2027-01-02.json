@@ -1,0 +1,113 @@
+{
+  "data": "2027-01-02",
+  "noticias": [
+    {
+      "tema": "IA & Tech",
+      "subtema": "Segurança & Infraestrutura",
+      "titulo": "Noventiq lança SOC no Brasil com monitoramento 24/7 usando Microsoft Sentinel",
+      "resumo": "A Noventiq inaugurou um centro de operações de segurança (SOC) no Brasil utilizando tecnologia Microsoft Sentinel. O serviço oferece monitoramento contínuo de ambientes corporativos para identificar e responder a ameaças digitais em tempo real.",
+      "fonte": "Tecnoblog",
+      "url_original": "https://tecnoblog.net/publieditoriais/noventiq-lanca-soc-no-brasil-com-tecnologia-microsoft-e-monitoramento-de-ameacas-24-horas-por-dia/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA em Produtos",
+      "titulo": "Como desabilitar pop-ups do Gemini no Google Docs",
+      "resumo": "Google Docs está exibindo pop-ups com sugestão de escrita assistida por IA (Gemini). Tutorial disponível para desabilitar essas notificações diretamente na plataforma.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA & Pesquisa",
+      "titulo": "IA descobre novas formas de matemática consideradas estranhas por especialistas",
+      "resumo": "Modelos de IA estão gerando conceitos matemáticos inovadores que desafiam a compreensão de especialistas. Os sistemas aparentemente desenvolvem suas próprias abordagens para resolver problemas complexos.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "ChatGPT",
+      "titulo": "OpenAI lida com fracasso do lançamento de 'super app' e outras falhas de IA",
+      "resumo": "OpenAI e outras empresas de IA tiveram projetos que não atingiram expectativas ou foram descontinuados. O artigo mapeia o 'cemitério de IA', incluindo o Siri melhorado da Apple e iniciativas fracassadas da OpenAI.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "IA & Tech",
+      "subtema": "IA em Produtos",
+      "titulo": "Meta oculta desafios reais de IA enquanto promove história otimista publicamente",
+      "resumo": "Discrepâncias emergiram entre a narrativa pública de Meta sobre IA e o cenário descrito em privado por seu diretor de IA. Informações vazadas revelam visão mais crítica internamente.",
+      "fonte": "TechCrunch",
+      "url_original": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "idioma_original": "en"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Reforma Tributária",
+      "titulo": "Reforma tributária: regras para nanoempreendedores, MEIs e CNPJ técnico",
+      "resumo": "Com a reforma tributária iniciando em março, diferentes categorias de empresas enfrentam obrigações distintas. Entenda as regras para nanoempreendedores, microempreendedores individuais e profissionais liberais conforme seu enquadramento.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2027/01/02/reforma-tributaria-veja-as-regras-para-nano-microempreendedores-empresas-do-simples-e-saiba-quem-precisa-de-cnpj-tecnico.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Planejamento Tributário",
+      "titulo": "Planejamento tributário 2027: como preparar a empresa",
+      "resumo": "Contadores e empresas devem revisar regimes tributários, avaliar impactos da Reforma Tributária e reorganizar finanças para 2027. Guia prático sobre estratégias de planejamento fiscal para o novo ano.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81564/planejamento-tributario-2027-como-preparar-a-empresa/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "Imposto de Renda",
+      "titulo": "Cuidados fiscais para empresas em janeiro de 2027",
+      "resumo": "Janeiro traz principais prazos fiscais e mudanças tributárias que exigem atenção das empresas. Resumo dos compromissos obrigatórios e alterações regulatórias do mês.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81555/cuidados-fiscais-para-empresas-em-janeiro-de-2027/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Contabilidade & Legislação",
+      "subtema": "FGTS",
+      "titulo": "Saque-aniversário do FGTS 2027: primeira rodada liberada na semana",
+      "resumo": "Calendário do saque-aniversário FGTS 2027 já está em andamento com primeira rodada liberada. Confira quem pode sacar, como calcular valores e regras de antecipação.",
+      "fonte": "Contábeis",
+      "url_original": "https://www.contabeis.com.br/noticias/81433/saque-aniversario-do-fgts-2027-primeira-rodada-liberada-nesta-semana/",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Petróleo & Energia",
+      "titulo": "Conflito no Oriente Médio eleva risco de recessão global, alerta economista",
+      "resumo": "A escalada de tensões entre EUA, Israel e Irã aumentará pressão sobre custos de energia, juros hipotecários e inflação. Economista Mohamed El-Erian avalia que o cenário aproxima a economia mundial de recessão.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Petróleo & Energia",
+      "titulo": "Novos ataques ao Irã reacendem temor de petróleo acima de US$ 100",
+      "resumo": "Ofensiva de EUA e Israel contra o Irã elevou risco de interrupção no fornecimento de petróleo do Oriente Médio. Mercados temem que tensões escalem para novo pico de preços acima de US$ 100 por barril.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+      "idioma_original": "pt"
+    },
+    {
+      "tema": "Mercado Financeiro",
+      "subtema": "Combustíveis",
+      "titulo": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+      "resumo": "Petrobras cortou em 20,9% o preço médio de venda do querosene de aviação (QAV) às distribuidoras a partir de 1º de janeiro. Redução representa queda de R$ 1,41 por litro em relação a dezembro.",
+      "fonte": "G1 Economia",
+      "url_original": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
+      "idioma_original": "pt"
+    }
+  ]
+}
